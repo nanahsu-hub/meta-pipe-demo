@@ -80,7 +80,7 @@ analysis_plan:
     windows: ["6mo:13-39:26", "12mo:39-65:52", "24mo:78-117:104"]
     rule: closest
     sensitivity_rules: [latest]
-  sensitivity_analyses: ["exclude quasi-randomised trials", "exclude ORAL_BP connector node", "exclude overall high risk of bias"]
+    sensitivity_analyses: ["exclude quasi-randomised trials", "exclude ORAL_BP connector node", "exclude overall high risk of bias"]
     reason: "CTX and BMD are measured repeatedly; rebound peaks around 9-15 months after the last injection"
   harms_outcomes: ["acute-phase reaction", "hypocalcaemia", "serious adverse events"]
   restrictions: [prior_bisphosphonate_only, men_included]
