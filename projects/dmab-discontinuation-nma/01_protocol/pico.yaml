@@ -1,0 +1,90 @@
+population:
+  description: "Adults with osteoporosis or low bone mass who stop denosumab 60 mg every 6 months"
+  age_range: ">=18 years"
+  condition: "Denosumab discontinuation (rebound bone turnover)"
+  subgroups: ["denosumab duration >=2 years vs <2 years", "prior bisphosphonate exposure", "postmenopausal women vs men"]
+intervention:
+  description: "Zoledronic acid transition strategies after the last denosumab injection"
+  nodes:
+    ZOL6: "Single IV zoledronate 5 mg at ~6 months after the last denosumab injection (when the next dose is due)"
+    ZOL_DELAY: "Single IV zoledronate given >=9 months after the last injection, or triggered by rising bone turnover markers"
+    ZOL_REPEAT: "Scheduled or BTM-triggered second zoledronate infusion within 24 months"
+    ORAL_BP: "Oral bisphosphonate (alendronate or risedronate) - connector node; excluded in a sensitivity analysis"
+comparison:
+  description: "No transition therapy (placebo or calcium/vitamin D only) and continued denosumab"
+  nodes:
+    NO_TX: "Placebo or no antiresorptive (reference)"
+    DMAB_CONT: "Continued denosumab"
+outcomes:
+  primary:
+    - name: "Serum CTX at 12 months after the last denosumab injection"
+      type: continuous
+      unit: "ng/L (analysed as log ratio of means)"
+  secondary:
+    - "Proportion with CTX above the premenopausal reference range at 12 and 24 months"
+    - "Serum P1NP at 12 months"
+    - "Percentage change in lumbar spine and total hip BMD at 12-24 months"
+    - "Incident vertebral fractures and multiple vertebral fractures"
+    - "Acute-phase reaction after zoledronate"
+setting:
+  timeframe: "Time zero = last denosumab injection; follow-up to 24 months"
+  geography: "Any"
+study_types:
+  include: ["Randomised controlled trials (parallel), including extensions and randomised sub-studies"]
+  exclude: ["Non-randomised and observational studies", "Single-arm studies", "Case reports and series",
+            "Denosumab for oncology dosing (120 mg monthly) or giant cell tumour"]
+analysis_type:
+  preliminary: nma_candidate
+  confirmed: ""
+  confirmation_stage: ""
+  rationale: "6 nodes; head-to-head ZOL timing trials plus ZOL vs no-therapy / continued denosumab; ~6-8 RCTs expected, so pairwise is the fallback if the network is disconnected"
+  single_arm_proportion: "0% (excluded)"
+  transitivity_plausible: uncertain
+  network_connected: unknown
+registration:
+  status: pending
+  registry: PROSPERO
+  id: ""
+  date: ""
+estimand:
+  target_population: "Adults stopping long-term denosumab in randomised trial populations"
+  summary_measure: "Ratio of means for CTX/P1NP (log scale); MD for % BMD change; RR for fractures and acute-phase reaction"
+  intercurrent_events: "Treatment policy (as randomised); rescue therapy recorded"
+  scale_of_interpretation: "Relative effect vs NO_TX; absolute risk per 1,000 for fractures"
+  mid:
+    value: "CTX ratio of means 1.30 (to confirm)"
+    source: "Least significant change of serum CTX (~30%) - citation to verify before registration"
+  pre_specified_effect_modifiers: ["denosumab duration", "prior bisphosphonate use", "baseline CTX at cessation"]
+analysis_plan:
+  reference: NO_TX
+  outcomes:
+    - name: "CTX at 12 months"
+      measure: "ratio of means"
+      mid: "1.30"
+      mid_source: "CTX least significant change (~30%) - to verify"
+    - name: "Lumbar spine BMD % change"
+      measure: MD
+      mid: "2.0 percentage points (to confirm)"
+      mid_source: "ISCD least significant change guidance - to verify"
+    - name: "Total hip BMD % change"
+      measure: MD
+      mid: "2.0 percentage points (to confirm)"
+      mid_source: "ISCD least significant change guidance - to verify"
+    - name: "Vertebral fracture"
+      measure: RR
+      mid: "1.25"
+      mid_source: "GRADE default ratio threshold"
+  timepoints:
+    applicable: true
+    windows: ["6mo:13-39:26", "12mo:39-65:52", "24mo:78-117:104"]
+    rule: closest
+    sensitivity_rules: [latest]
+    reason: "CTX and BMD are measured repeatedly; rebound peaks around 9-15 months after the last injection"
+  harms_outcomes: ["acute-phase reaction", "hypocalcaemia", "serious adverse events"]
+  restrictions: [prior_bisphosphonate_only, men_included]
+  software: "R: netmeta, gemtc, meta"
+certainty:
+  framework: "CINeMA"
+  nma_conclusions: "minimally contextualised"
+  rob_tool: "RoB 2"
+  rob_me: true

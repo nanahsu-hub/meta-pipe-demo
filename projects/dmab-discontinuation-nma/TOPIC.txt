@@ -1,0 +1,43 @@
+ID: NMA-058
+Specialty: Endocrinology, Diabetes & Metabolic Bone Disease（內分泌、代謝與骨鬆科）
+
+Title (EN): Sequential transition regimens for preventing rebound bone loss and vertebral fractures after denosumab discontinuation: a network meta-analysis
+Title (ZH): 停用denosumab後銜接各類雙磷酸鹽與romosozumab預防反彈性骨流失與骨折之比較：網狀統合分析
+
+Population: Adults discontinuing denosumab therapy after >=2 years of treatment
+Interventions (5):
+  1. Single-dose intravenous zoledronate at 6 months
+  2. Delayed or repeat-dose intravenous zoledronate (9 months or BTM-guided)
+  3. Weekly oral alendronate
+  4. Oral risedronate
+  5. Transition to romosozumab
+Comparator: Placebo, no transition therapy, or continued denosumab
+Primary outcome: Percentage change in lumbar spine and total hip BMD at 12 to 24 months after denosumab cessation
+Secondary outcomes: Incident multiple vertebral fractures; serum CTX rebound magnitude; acute-phase reaction
+Category: Specific Subpopulation; pharm
+
+Rationale: 停用denosumab引發之反彈性多發性脊椎骨折為骨鬆科最大難題，整合ZOLARMAB與各項銜接時機及藥物隨機試驗可建立精準停藥策略。
+
+Selected: TRUE (topic sheet, re-confirmed by user 2026-12-19)
+Prior screening (from topic sheet, 2026-12-09): PubMed RCT hits 21; competitor counts 1/0/0/0/0; status VERIFIED_CLEAR
+  (to be re-confirmed by topic_competitor_scan.py — Stage 00 gate)
+
+PubMed NMA query:
+("denosumab discontinuation"[tiab] OR "denosumab cessation"[tiab] OR "rebound vertebral fracture"[tiab]) AND ("zoledronate"[tiab] OR "alendronate"[tiab] OR "risedronate"[tiab] OR "romosozumab"[tiab] OR "denosumab"[tiab] OR "sequential therapy"[tiab] OR "bisphosphonates"[tiab]) AND ("network meta-analysis"[tiab] OR "network meta analysis"[tiab] OR "network meta-analyses"[tiab] OR "indirect treatment comparison"[tiab] OR "mixed treatment comparison"[tiab] OR "multiple treatment comparison"[tiab])
+
+PubMed RCT query:
+("denosumab discontinuation"[tiab] OR "denosumab cessation"[tiab] OR "rebound vertebral fracture"[tiab]) AND ("zoledronate"[tiab] OR "alendronate"[tiab] OR "risedronate"[tiab] OR "romosozumab"[tiab] OR "denosumab"[tiab] OR "sequential therapy"[tiab] OR "bisphosphonates"[tiab]) AND (randomized controlled trial[pt] OR "randomized controlled trial"[tiab] OR "randomised controlled trial"[tiab] OR "randomized trial"[tiab] OR "randomised trial"[tiab] OR "phase 3"[tiab] OR "phase III"[tiab] OR "phase 2"[tiab] OR "phase II"[tiab])
+
+==== RE-SCOPED 2026-12-19 (after competitor scan; see 01_protocol/decision-log.md) ====
+Reason: CRD420261446477 (ongoing NMA of post-denosumab strategies) already covers bisphosphonates/raloxifene,
+timing and dose, with BMD and vertebral fracture outcomes. It does not cover bone turnover markers.
+
+New title (EN): Zoledronate transition strategies and bone turnover rebound after denosumab discontinuation:
+  a systematic review and network meta-analysis of randomised trials
+New title (ZH): 停用denosumab後zoledronate銜接策略對骨代謝指標反彈之影響：隨機試驗之網狀統合分析
+Population: adults with osteoporosis/low bone mass stopping denosumab (any duration; >=2 y as subgroup)
+Nodes: ZOL at 6 mo; ZOL delayed (>=9 mo or BTM-triggered); ZOL repeated; oral bisphosphonate (connector);
+       no transition (placebo/Ca+D); continued denosumab
+Primary outcome: serum CTX at 12 months after the last denosumab injection (ratio of means)
+Secondary: CTX above premenopausal reference range; P1NP; LS/TH BMD % change; vertebral and multiple vertebral
+           fractures; acute-phase reaction

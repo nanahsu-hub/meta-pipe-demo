@@ -1,0 +1,2593 @@
+{
+  "meta": {
+    "scanned_at": "2026-12-19T07:12:09+00:00",
+    "positive_control": {
+      "ok": true,
+      "accession": "CRD420251083802",
+      "title": "Comparative Efficacy and Safety of Immunotherapeutic Strategies for Cervical Cancer: A Network Meta-Analysis of Randomized Controlled Trials"
+    },
+    "inplasy_control": {
+      "ok": true,
+      "accession": "INPLASY202030017",
+      "error": null
+    },
+    "osf_control": {
+      "ok": true,
+      "accession": "OSF:apwef",
+      "error": null
+    },
+    "registry_since_year": 2024,
+    "review_since": "2023-12-19",
+    "candidates_file": "../../projects/dmab-discontinuation-nma/01_protocol/competitor-scan/candidates.yaml",
+    "similar": false
+  },
+  "results": [
+    {
+      "id": "dmab-discontinuation-nma",
+      "title": "Zoledronate transition strategies and bone turnover rebound after denosumab discontinuation: a systematic review and network meta-analysis of randomised trials",
+      "decision": "HOLD_OR_REJECT",
+      "reasons": [
+        "active overlapping protocol CRD420261478592 (2026): Sequential treatment strategies after denosumab discontinuation for osteoporosis: a systematic review and meta-analysis",
+        "active overlapping protocol CRD420251151695 (2025): Sequential Therapy After Denosumab Discontinuation: Evidence-Based Strategies from a Systematic Review and Meta-Analysis"
+      ],
+      "checks": {
+        "prospero": [
+          {
+            "label": "condition AND intervention, all years",
+            "query": "(\"denosumab discontinuation\" OR \"denosumab cessation\" OR \"discontinuation of denosumab\" OR \"cessation of denosumab\" OR \"stopping denosumab\" OR \"denosumab withdrawal\" OR \"after denosumab\" OR \"following denosumab\" OR \"rebound vertebral fracture\" OR \"rebound vertebral fractures\" OR \"post-denosumab\" OR \"post denosumab\" OR \"denosumab continuation\") AND (zoledronate OR \"zoledronic acid\" OR bisphosphonate OR bisphosphonates OR \"sequential therapy\" OR \"transition therapy\" OR \"sequential treatment\")",
+            "filters": [],
+            "ok": true,
+            "total_hits": 67,
+            "retrieved": 67,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "query": "(\"denosumab discontinuation\" OR \"denosumab cessation\" OR \"discontinuation of denosumab\" OR \"cessation of denosumab\" OR \"stopping denosumab\" OR \"denosumab withdrawal\" OR \"after denosumab\" OR \"following denosumab\" OR \"rebound vertebral fracture\" OR \"rebound vertebral fractures\" OR \"post-denosumab\" OR \"post denosumab\" OR \"denosumab continuation\")",
+            "filters": [
+              {
+                "name": "yearfirstpublished",
+                "value": [
+                  "2024",
+                  "2025",
+                  "2026"
+                ]
+              }
+            ],
+            "ok": true,
+            "total_hits": 70,
+            "retrieved": 70,
+            "truncated": false
+          }
+        ],
+        "inplasy": [
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab discontinuation",
+              "zoledronate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab discontinuation",
+              "zoledronic acid"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab discontinuation",
+              "bisphosphonate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab discontinuation",
+              "bisphosphonates"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab discontinuation",
+              "sequential therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab discontinuation",
+              "transition therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab discontinuation",
+              "sequential treatment"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab cessation",
+              "zoledronate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab cessation",
+              "zoledronic acid"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab cessation",
+              "bisphosphonate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab cessation",
+              "bisphosphonates"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab cessation",
+              "sequential therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab cessation",
+              "transition therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab cessation",
+              "sequential treatment"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "discontinuation of denosumab",
+              "zoledronate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "discontinuation of denosumab",
+              "zoledronic acid"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "discontinuation of denosumab",
+              "bisphosphonate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "discontinuation of denosumab",
+              "bisphosphonates"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "discontinuation of denosumab",
+              "sequential therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "discontinuation of denosumab",
+              "transition therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "discontinuation of denosumab",
+              "sequential treatment"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "cessation of denosumab",
+              "zoledronate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "cessation of denosumab",
+              "zoledronic acid"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "cessation of denosumab",
+              "bisphosphonate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "cessation of denosumab",
+              "bisphosphonates"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "cessation of denosumab",
+              "sequential therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "cessation of denosumab",
+              "transition therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "cessation of denosumab",
+              "sequential treatment"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "stopping denosumab",
+              "zoledronate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "stopping denosumab",
+              "zoledronic acid"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "stopping denosumab",
+              "bisphosphonate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "stopping denosumab",
+              "bisphosphonates"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "stopping denosumab",
+              "sequential therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "stopping denosumab",
+              "transition therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "stopping denosumab",
+              "sequential treatment"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab withdrawal",
+              "zoledronate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab withdrawal",
+              "zoledronic acid"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab withdrawal",
+              "bisphosphonate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab withdrawal",
+              "bisphosphonates"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab withdrawal",
+              "sequential therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab withdrawal",
+              "transition therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab withdrawal",
+              "sequential treatment"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "after denosumab",
+              "zoledronate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "after denosumab",
+              "zoledronic acid"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "after denosumab",
+              "bisphosphonate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "after denosumab",
+              "bisphosphonates"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "after denosumab",
+              "sequential therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "after denosumab",
+              "transition therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "after denosumab",
+              "sequential treatment"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "following denosumab",
+              "zoledronate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "following denosumab",
+              "zoledronic acid"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "following denosumab",
+              "bisphosphonate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "following denosumab",
+              "bisphosphonates"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "following denosumab",
+              "sequential therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "following denosumab",
+              "transition therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "following denosumab",
+              "sequential treatment"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "rebound vertebral fracture",
+              "zoledronate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "rebound vertebral fracture",
+              "zoledronic acid"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "rebound vertebral fracture",
+              "bisphosphonate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "rebound vertebral fracture",
+              "bisphosphonates"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "rebound vertebral fracture",
+              "sequential therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "rebound vertebral fracture",
+              "transition therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "rebound vertebral fracture",
+              "sequential treatment"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "rebound vertebral fractures",
+              "zoledronate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "rebound vertebral fractures",
+              "zoledronic acid"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "rebound vertebral fractures",
+              "bisphosphonate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "rebound vertebral fractures",
+              "bisphosphonates"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "rebound vertebral fractures",
+              "sequential therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "rebound vertebral fractures",
+              "transition therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "rebound vertebral fractures",
+              "sequential treatment"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "post-denosumab",
+              "zoledronate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "post-denosumab",
+              "zoledronic acid"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "post-denosumab",
+              "bisphosphonate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "post-denosumab",
+              "bisphosphonates"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "post-denosumab",
+              "sequential therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "post-denosumab",
+              "transition therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "post-denosumab",
+              "sequential treatment"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "post denosumab",
+              "zoledronate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "post denosumab",
+              "zoledronic acid"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "post denosumab",
+              "bisphosphonate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "post denosumab",
+              "bisphosphonates"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "post denosumab",
+              "sequential therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "post denosumab",
+              "transition therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "post denosumab",
+              "sequential treatment"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab continuation",
+              "zoledronate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab continuation",
+              "zoledronic acid"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab continuation",
+              "bisphosphonate"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab continuation",
+              "bisphosphonates"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab continuation",
+              "sequential therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab continuation",
+              "transition therapy"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "denosumab continuation",
+              "sequential treatment"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "denosumab discontinuation"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "denosumab cessation"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "discontinuation of denosumab"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "cessation of denosumab"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "stopping denosumab"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "denosumab withdrawal"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "after denosumab"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "following denosumab"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "rebound vertebral fracture"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "rebound vertebral fractures"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "post-denosumab"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "post denosumab"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "denosumab continuation"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          }
+        ],
+        "osf": [
+          {
+            "title": "denosumab discontinuation",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "denosumab cessation",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "discontinuation of denosumab",
+            "since": "2024-01-01",
+            "total_hits": 1,
+            "retrieved": 1,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "cessation of denosumab",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "stopping denosumab",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "denosumab withdrawal",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "after denosumab",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "following denosumab",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "rebound vertebral fracture",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "rebound vertebral fractures",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "post-denosumab",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "post denosumab",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "denosumab continuation",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          }
+        ],
+        "duplicate_groups": 0,
+        "pubmed": {
+          "query": "(\"denosumab discontinuation\"[tiab] OR \"denosumab cessation\"[tiab] OR \"discontinuation of denosumab\"[tiab] OR \"cessation of denosumab\"[tiab] OR \"stopping denosumab\"[tiab] OR \"denosumab withdrawal\"[tiab] OR \"after denosumab\"[tiab] OR \"following denosumab\"[tiab] OR \"rebound vertebral fracture\"[tiab] OR \"rebound vertebral fractures\"[tiab] OR \"post-denosumab\"[tiab] OR \"post denosumab\"[tiab] OR \"denosumab continuation\"[tiab]) AND (\"zoledronate\"[tiab] OR \"zoledronic acid\"[tiab] OR \"bisphosphonate\"[tiab] OR \"bisphosphonates\"[tiab] OR \"sequential therapy\"[tiab] OR \"transition therapy\"[tiab] OR \"sequential treatment\"[tiab]) AND (\"network meta-analysis\"[tiab] OR \"meta-analysis\"[tiab] OR \"systematic review\"[tiab] OR meta-analysis[pt] OR systematic review[pt])",
+          "since": "2023-12-19",
+          "ok": true,
+          "total_hits": 6,
+          "retrieved": 6,
+          "truncated": false
+        },
+        "manual_gates": {
+          "connected_rct_network": null,
+          "transitivity": null,
+          "substantive_novelty": null
+        }
+      },
+      "prospero_hits": [
+        {
+          "accession_number": "CRD420261559376",
+          "title": "Sequential zoledronate after denosumab discontinuation in osteoporosis: a systematic review and single-arm meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1559376",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261559376",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "denosumab discontinuation",
+            "after denosumab",
+            "zoledronate"
+          ],
+          "adjudication": "different",
+          "group": "CRD420261559376",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261478592",
+          "title": "Sequential treatment strategies after denosumab discontinuation for osteoporosis: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1478592",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261478592",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "denosumab discontinuation",
+            "after denosumab",
+            "sequential treatment"
+          ],
+          "adjudication": "overlap",
+          "group": "CRD420261478592",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251151695",
+          "title": "Sequential Therapy After Denosumab Discontinuation: Evidence-Based Strategies from a Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1151695",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251151695",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "denosumab discontinuation",
+            "after denosumab",
+            "sequential therapy"
+          ],
+          "adjudication": "overlap",
+          "group": "CRD420251151695",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251052121",
+          "title": "The Efficacy of Zoledronate sequential therapy following discontinuation of denosumab Treatment in osteoporosis patients: A systematic review and meta-analysis of Randomized Controlled trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1052121",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251052121",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "discontinuation of denosumab",
+            "zoledronate",
+            "sequential therapy"
+          ],
+          "adjudication": "different",
+          "group": "CRD420251052121",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251017027",
+          "title": "Use of zoledronate after denosumab in treatment of osteoporosis: A meta-analysis and systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1017027",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251017027",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "after denosumab",
+            "zoledronate"
+          ],
+          "adjudication": "different",
+          "group": "CRD420251017027",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261324473",
+          "title": "Rebound Hypercalcaemia After Denosumab Discontinuation Across the Lifespan: A Systematic Review and Evidence-Informed Monitoring Framework",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1324473",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261324473",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "denosumab discontinuation",
+            "after denosumab"
+          ],
+          "adjudication": null,
+          "group": "CRD420261324473",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261575462",
+          "title": "Prognostic factors for vertebral fracture after discontinuation of denosumab in adults with osteoporosis: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1575462",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261575462",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "discontinuation of denosumab"
+          ],
+          "adjudication": null,
+          "group": "CRD420261575462",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261567162",
+          "title": "Hypocalcemia Following Denosumab Treatment for Osteoporosis: Incidence and Risk Factors—A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1567162",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261567162",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "following denosumab"
+          ],
+          "adjudication": null,
+          "group": "CRD420261567162",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261539133",
+          "title": "Sequential Antiresorptive Therapy After Denosumab Discontinuation: A Systematic Review and Meta-analysis of Randomized Controlled Trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1539133",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261539133",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "denosumab discontinuation",
+            "after denosumab"
+          ],
+          "adjudication": null,
+          "group": "CRD420261539133",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261534148",
+          "title": "Incidence and prognostic factors of multiple vertebral fractures following denosumab discontinuation: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1534148",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261534148",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "denosumab discontinuation",
+            "following denosumab"
+          ],
+          "adjudication": null,
+          "group": "CRD420261534148",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261517046",
+          "title": "Denosumab discontinuation in unresectable giant cell tumour of bone: a systematic review of relapse risk, time to relapse, and response to retreatment",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1517046",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261517046",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "denosumab discontinuation"
+          ],
+          "adjudication": null,
+          "group": "CRD420261517046",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261510630",
+          "title": "Twelve-month lumbar spine bone mineral density gains with standard-dose romosozumab after denosumab versus treatment-naive status in primary osteoporosis: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1510630",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261510630",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "after denosumab"
+          ],
+          "adjudication": "different",
+          "group": "CRD420261510630",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261483558",
+          "title": "Association Between the Timing of Tooth Extraction After Denosumab Administration and the Risk of Medication-Related Osteonecrosis of the Jaw in Patients With Osteoporosis: A Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1483558",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261483558",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "after denosumab"
+          ],
+          "adjudication": null,
+          "group": "CRD420261483558",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261475589",
+          "title": "Balancing Fracture Management and Skeletal Protection After Denosumab-Associated Atypical Femoral Fracture: A Systematic Review",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1475589",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261475589",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "after denosumab"
+          ],
+          "adjudication": null,
+          "group": "CRD420261475589",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261446477",
+          "title": "Comparative effectiveness of denosumab continuation and post-denosumab treatment strategies for osteoporosis: a systematic review and network meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1446477",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261446477",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "post-denosumab",
+            "post denosumab",
+            "denosumab continuation"
+          ],
+          "adjudication": "overlap",
+          "group": "CRD420261446477",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261429752",
+          "title": "Efficacy and safety of sequential alendronate following denosumab discontinuation for maintaining bone mineral density: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1429752",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261429752",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "denosumab discontinuation",
+            "following denosumab"
+          ],
+          "adjudication": "different",
+          "group": "CRD420261429752",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261420172",
+          "title": "Pharmacologic Management After Denosumab Discontinuation in Adults With Osteoporosis or Low Bone Mass: A Systematic Review and Meta-analysis",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1420172",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261420172",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "denosumab discontinuation",
+            "after denosumab"
+          ],
+          "adjudication": null,
+          "group": "CRD420261420172",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261342089",
+          "title": "Sequential Antiresorptive Therapy versus Abrupt Discontinuation Following Denosumab Treatment in Osteoporosis: A Systematic Review, Pairwise and Network Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1342089",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261342089",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "following denosumab"
+          ],
+          "adjudication": null,
+          "group": "CRD420261342089",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261306125",
+          "title": "Sequential Antiresorptive Therapy After Denosumab Discontinuation and Bone Mineral Density Outcomes: A Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1306125",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261306125",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "denosumab discontinuation",
+            "after denosumab"
+          ],
+          "adjudication": null,
+          "group": "CRD420261306125",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261282189",
+          "title": "Incidence of Malignant Transformation in Giant Cell Tumor of Bone Following Denosumab Therapy: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1282189",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261282189",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "following denosumab"
+          ],
+          "adjudication": null,
+          "group": "CRD420261282189",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251166058",
+          "title": "The effect of sequential antiresorptive therapy after denosumab discontinuation on fracture risk: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1166058",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251166058",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "denosumab discontinuation",
+            "after denosumab"
+          ],
+          "adjudication": null,
+          "group": "CRD420251166058",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261628918",
+          "title": "Genotype-stratified efficacy decoupling and sequential safety of zoledronic acid in pediatric osteogenesis imperfecta: a systematic review and partial meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1628918",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261628918",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261603118",
+          "title": "Impact of Prior Antiresorptive Therapy on Response to Romosozumab Treatment: A Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1603118",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261603118",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261587503",
+          "title": "Incidence and Comparative Risk of Osteonecrosis of the Jaw Among Patients Treated with Romosozumab: Protocol for a Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1587503",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261587503",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261533932",
+          "title": "Pharmacological Prevention of Subsequent Vertebral Fractures After Kyphoplasty: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1533932",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261533932",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261574315",
+          "title": "Efficacy and Safety of Prophylactic Intravenous Zoledronic Acid for the Prevention of Bone Loss After Bariatric Surgery: A Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1574315",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261574315",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261528785",
+          "title": "Incidence of atypical femoral fracture in adults receiving denosumab for osteoporosis: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1528785",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261528785",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261519483",
+          "title": "Efficacy and Safety of Antiresorptive Therapies for Bone Loss in People Living with HIV: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1519483",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261519483",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261557059",
+          "title": "Early In-Hospital Zoledronic Acid After Hip Fracture in Older Adults: Effects on Mortality, Hospitalization, Fracture-related Morbidity and Renal Outcomes.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1557059",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261557059",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261564098",
+          "title": "Timing and comparative effectiveness of bone health optimization therapies in adults aged 60 years and older undergoing primary joint arthroplasty: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1564098",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261564098",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261549746",
+          "title": "Prior antiresorptive type and duration as modifiers of the site-specific bone mineral density response to romosozumab: a systematic review and meta-regression of real-world cohorts",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1549746",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261549746",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261548394",
+          "title": "Body mass index as a modifier of denosumab response in osteoporosis: a systematic review with dose-response meta-analysis and triangulation against pharmacokinetic-pharmacodynamic model predictions",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1548394",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261548394",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261545611",
+          "title": "Antiresorptive agents for preventing bone loss after spinal cord injury: a systematic review, meta-analysis and trial sequential analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1545611",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261545611",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261537704",
+          "title": "Preserving Bone After Gastrectomy: Bisphosphonates for the Prevention of Bone Loss After Gastric Resection, with a Focus on Gastric Cancer Survivors: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1537704",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261537704",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261494803",
+          "title": "Does discontinuation of bone-modifying agents prior to oral invasive surgery reduce the risk of medication-related osteonecrosis of the jaw? A systematic review and meta analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1494803",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261494803",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261521712",
+          "title": "Time-course of bone mineral density response to anabolic, antiresorptive and sequential osteoporosis therapies and its relationship with fracture reduction: a systematic review with Bayesian and model-based network meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1521712",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261521712",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261517309",
+          "title": "Anabolic-First Versus Antiresorptive Therapy After Osteoporotic Vertebral Fracture: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1517309",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261517309",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261516031",
+          "title": "Comparative Effectiveness of Denosumab versus Bisphosphonates for Reducing Subsequent Vertebral Fracture Risk After Vertebral Augmentation: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1516031",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261516031",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261502890",
+          "title": "Comparative Safety of Antiresorptive and Osteoanabolic Agents in Glucocorticoid-Induced Osteoporosis: A Network Meta-Analysis of Randomized Controlled Trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1502890",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261502890",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261497223",
+          "title": "Comparative risk of medication-related osteonecrosis of the jaw associated with different anti-osteoporosis drugs in patients with osteoporosis or osteopenia: a systematic review and network meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1497223",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261497223",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261496442",
+          "title": "Incidence of Medication-Related Osteonecrosis of the Jaw Following Tooth Extraction in Patients Treated With Bisphosphonates or Denosumab A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1496442",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261496442",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261493404",
+          "title": "Dental Care and Continuity of Osteoporosis Pharmacotherapy: A Systematic Review and Meta-analysis of Treatment Disruption and Skeletal Outcomes",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1493404",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261493404",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261489681",
+          "title": "Antiresorptive drugs to prevent fragility fractures: a Bayesian network meta-analysis and economic evaluation",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1489681",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261489681",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261478248",
+          "title": "Randomized Zoledronate Exposure Intensity in Postmenopausal Skeletal Fragility: A Systematic Review and Meta-analysis of Dose, Infusion Number, and Treatment-Continuation Strategies",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1478248",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261478248",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261483870",
+          "title": "Comparative effectiveness and safety of anti-osteoporosis pharmacotherapy after percutaneous vertebral augmentation in patients with osteoporotic vertebral compression fractures: a systematic review and network meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1483870",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261483870",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261468372",
+          "title": "Pharmacologic interventions to prevent acute-phase reactions after zoledronic acid infusion in adults with osteoporosis: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1468372",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261468372",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261392200",
+          "title": "Effectiveness and safety of bone-modifying agents for preventing cancer treatment-induced bone loss in premenopausal women with early breast cancer: a living systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1392200",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261392200",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261455680",
+          "title": "Comparative efficacy and safety of contemporary anti-osteoporotic agents in postmenopausal osteoporosis: a network meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1455680",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261455680",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261453574",
+          "title": "Infrequent zoledronate for fracture prevention in postmenopausal women without hip BMD-defined osteoporosis: a risk- and dosing-interval-stratified systematic review and meta-analysis of randomized trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1453574",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261453574",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261451795",
+          "title": "Efficacy of Denosumab (RANKL Inhibition) on Semen Parameters in Infertile Men",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1451795",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261451795",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261441504",
+          "title": "Osteoanabolic Therapies for Osteoporosis in Advanced Chronic Kidney Disease and Dialysis: A Systematic Review with Structured Synthesis Without Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1441504",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261441504",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261434991",
+          "title": "Comparative efficacy of anti-osteoporosis medications for preventing refracture after vertebral augmentation in osteoporotic vertebral compression fracture: a systematic review and network meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1434991",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261434991",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261430902",
+          "title": "Efficacy and Safety of Antiresorptive Therapy for the Prevention of Bone Loss After Bariatric Surgery: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1430902",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261430902",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261423311",
+          "title": "Antiresorptive agents for the prevention and treatment of bone loss after gastrectomy for gastric cancer: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1423311",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261423311",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261373827",
+          "title": "Effectiveness of Temporary Discontinuation of Antiresorptive Therapy (\"Drug Holiday\") in Preventing Medication-Related Osteonecrosis of the Jaw Following Dentoalveolar Surgery: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1373827",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261373827",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261394810",
+          "title": "Comparative Safety of Denosumab Versus Commonly Used Anti-Osteoporosis Medications Regarding Serious Infection Risk in Patients with Osteoporosis: A Meta-Analysis of Randomized Controlled Trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1394810",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261394810",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261383863",
+          "title": "Effects of Anti-Osteoporotic Pharmacotherapy on Musculoskeletal Outcomes in Osteosarcopenia: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1383863",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261383863",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261380607",
+          "title": "Tonifying the Spleen and Nourishing the Kidney: A Systematic Review of Traditional Chinese Medicine Formulations for Osteoporosis — Mechanisms, Evidence, and Future Directions",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1380607",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261380607",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261374961",
+          "title": "Perioperative osteoporosis pharmacotherapy and mechanical complications after adult spinal deformity and long-segment thoracolumbar fusion: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1374961",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261374961",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261346764",
+          "title": "Denosumab versus bisphosphonates in osteogenesis imperfecta: a systematic review and study-level quantitative synthesis of efficacy and metabolic safety",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1346764",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261346764",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261346789",
+          "title": "Sequential osteoporosis therapy with denosumab as consolidation treatment: a systematic review of efficacy, safety, and transition outcomes",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1346789",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261346789",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251249955",
+          "title": "The Impact of Osteoporosis Pharmacotherapies on Patient-Reported Quality of Life and Treatment Satisfaction in Post-Menopausal Women: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1249955",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251249955",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261365899",
+          "title": "Incidence, Timing, and Predictors of Malignant Transformation in IDH-Mutant Diffuse Gliomas: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1365899",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261365899",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261352286",
+          "title": "Risk, Severity, and Timing of Denosumab-Induced Hypocalcemia in Advanced Chronic Kidney Disease and Dialysis Patients: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1352286",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261352286",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261288840",
+          "title": "Denosumab in giant cell tumor of bone: a systematic review and single-arm meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1288840",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261288840",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251246109",
+          "title": "Sequential non-hormonal pharmacological interventions for postmenopausal osteoporosis: a network meta-analysis evaluating efficacy and safety",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1246109",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251246109",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251234859",
+          "title": "Influence of Bisphosphonate Pretreatment on Anabolic Response to Teriparatide: A Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1234859",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251234859",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251185687",
+          "title": "Efficacy of Teriparatide Combination Therapies on Bone Mineral Density in Postmenopausal Osteoporosis: A Network Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1185687",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251185687",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251136936",
+          "title": "What is the long-term efficacy and safety of denosumab for osteoporosis in preventing fragility fractures: a systematic review and meta-analysis of 2020–2025 clinical trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1136936",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251136936",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024597376",
+          "title": "Risk of MRONJ caused by dental implants in osteoporosis patients treated with denosumab",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "597376",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024597376",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42023415791",
+          "title": "The efficacy of Denosumab drug holiday before dental extraction in reducing the risk of MRONJ; a systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2023,
+          "record_id": "415791",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42023415791",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42023398622",
+          "title": "Effects of zoledronate on bone loss in osteoporosis patients who discontinued denosumab therapy :A systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2023,
+          "record_id": "398622",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42023398622",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        }
+      ],
+      "inplasy_hits": [],
+      "osf_hits": [],
+      "pubmed_hits": [
+        {
+          "pmid": "40838228",
+          "title": "Rethinking the role of bisphosphonates after denosumab treatment in locally advanced or unresectable aneurysmal bone cysts: A meta-analysis.",
+          "journal": "World J Orthop",
+          "pubdate": "2025/08/18 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40838228/",
+          "overlap": "high",
+          "matched_terms": [
+            "after denosumab",
+            "bisphosphonates"
+          ],
+          "is_nma": false,
+          "adjudication": "different"
+        },
+        {
+          "pmid": "42700089",
+          "title": "Potent bisphosphonate therapy for preventing fractures after denosumab discontinuation in osteoporosis: A GRADE-assessed systematic review and meta-analysis.",
+          "journal": "Medicine (Baltimore)",
+          "pubdate": "2026/09/04 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42700089/",
+          "overlap": "high",
+          "matched_terms": [
+            "denosumab discontinuation",
+            "after denosumab",
+            "bisphosphonate"
+          ],
+          "is_nma": false,
+          "adjudication": "different"
+        },
+        {
+          "pmid": "39529981",
+          "title": "Rebound hypercalcemia after denosumab cessation during follow-up after surgical treatment for parathyroid carcinoma: case report and literature review.",
+          "journal": "Arch Endocrinol Metab",
+          "pubdate": "2024/10/17 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39529981/",
+          "overlap": "partial",
+          "matched_terms": [
+            "denosumab cessation",
+            "after denosumab"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "41571922",
+          "title": "Hypercalcemia after denosumab discontinuation in patients with osteoporosis: a systematic review and case report.",
+          "journal": "Osteoporos Int",
+          "pubdate": "2026/03/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41571922/",
+          "overlap": "partial",
+          "matched_terms": [
+            "denosumab discontinuation",
+            "after denosumab"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "43140950",
+          "title": "Pharmacologic management after denosumab discontinuation in osteoporosis: A systematic review and meta-analysis.",
+          "journal": "Ther Adv Musculoskelet Dis",
+          "pubdate": "2026/10/29 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140950/",
+          "overlap": "partial",
+          "matched_terms": [
+            "denosumab discontinuation",
+            "after denosumab"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "41955566",
+          "title": "The use of denosumab in rare bone diseases in adults: a systematic review from the ECTS Rare Bone Disease Action Group.",
+          "journal": "J Clin Endocrinol Metab",
+          "pubdate": "2026/06/17 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41955566/",
+          "overlap": "low",
+          "matched_terms": [],
+          "is_nma": false,
+          "adjudication": null
+        }
+      ],
+      "similar_reviews": [],
+      "active_competitors": [
+        {
+          "accession_number": "CRD420261478592",
+          "title": "Sequential treatment strategies after denosumab discontinuation for osteoporosis: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1478592",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261478592",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "denosumab discontinuation",
+            "after denosumab",
+            "sequential treatment"
+          ],
+          "adjudication": "overlap",
+          "group": "CRD420261478592",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251151695",
+          "title": "Sequential Therapy After Denosumab Discontinuation: Evidence-Based Strategies from a Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1151695",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251151695",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "denosumab discontinuation",
+            "after denosumab",
+            "sequential therapy"
+          ],
+          "adjudication": "overlap",
+          "group": "CRD420251151695",
+          "also_registered_as": []
+        }
+      ],
+      "equivalent_reviews": [],
+      "needs_adjudication": [],
+      "latest_review": null
+    }
+  ]
+}

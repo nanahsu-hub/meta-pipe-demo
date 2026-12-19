@@ -1,0 +1,32 @@
+scan:
+  registry_years: 3
+  review_years: 3
+  positive_control: CRD420251083802
+
+candidates:
+  - id: dmab-discontinuation-nma
+    title: "Zoledronate transition strategies and bone turnover rebound after denosumab discontinuation: a systematic review and network meta-analysis of randomised trials"
+    review_question: "Which zoledronate strategy (timing at 6 months, delayed or BTM-triggered, repeated) best suppresses the CTX rebound after stopping denosumab, compared with no therapy, oral bisphosphonate or continued denosumab?"
+    analysis: nma
+    pico:
+      condition: ["denosumab discontinuation", "denosumab cessation", "discontinuation of denosumab", "cessation of denosumab",
+                  "stopping denosumab", "denosumab withdrawal", "after denosumab", "following denosumab",
+                  "rebound vertebral fracture", "rebound vertebral fractures", "post-denosumab", "post denosumab", "denosumab continuation"]
+      population: ["adults stopping denosumab (any duration; >=2 years as subgroup)"]
+      intervention: ["zoledronate", "zoledronic acid", "bisphosphonate", "bisphosphonates", "sequential therapy", "transition therapy", "sequential treatment"]
+      comparator: ["placebo", "no transition therapy", "continued denosumab", "oral bisphosphonate"]
+      outcomes: ["CTX", "C-terminal telopeptide", "bone turnover", "bone turnover markers", "P1NP", "bone mineral density"]
+    key_trials:
+      - {name: "ZOLARMAB (zoledronate after denosumab RCT) - date to verify", date: "2024-01"}
+    assessments: {connected_rct_network: null, transitivity: null, substantive_novelty: null}
+    adjudications:
+      CRD420261510630: {verdict: different, note: "romosozumab-after-denosumab vs treatment-naive BMD gain; not a transition-regimen comparison"}
+      CRD420261559376: {verdict: different, note: "single-arm zoledronate only; no comparison between regimens"}
+      CRD420261429752: {verdict: different, note: "alendronate only, pairwise"}
+      CRD420251052121: {verdict: different, note: "zoledronate only, pairwise"}
+      CRD420251017027: {verdict: different, note: "zoledronate only, pairwise"}
+      "PMID:40838228": {verdict: different, note: "aneurysmal bone cysts, not osteoporosis"}
+      "PMID:42700089": {verdict: different, note: "pairwise potent BP vs none/SERM, mostly observational, fracture outcomes; no NMA of regimen/timing, no romosozumab"}
+      CRD420261446477: {verdict: overlap, note: "2026 ongoing NMA: denosumab continuation and post-denosumab treatment strategies - same network question"}
+      CRD420261478592: {verdict: overlap, note: "2026 ongoing NMA; bisphosphonates + romosozumab after Dmab; bone turnover markers in review question AND outcomes (field-level PROSPERO probe)"}
+      CRD420251151695: {verdict: overlap, note: "2025 ongoing NMA; zoledronate, alendronate, romosozumab, timing; BMD + fracture (no BTM terms)"}

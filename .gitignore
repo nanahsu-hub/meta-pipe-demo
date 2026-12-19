@@ -137,6 +137,7 @@ projects/*
 !projects/ici-breast-cancer/
 !projects/dlbcl-frontline-nma/
 !projects/tdxd-neoadjuvant-bc/
+!projects/dmab-discontinuation-nma/
 !projects/legacy/README.md
 worktrees/
 

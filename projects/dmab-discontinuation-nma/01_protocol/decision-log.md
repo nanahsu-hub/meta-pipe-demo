@@ -1,0 +1,43 @@
+# Decision Log — dmab-discontinuation-nma
+
+## 2026-12-19 — Project start
+- Topic imported from topic sheet row NMA-058 (sheet status VERIFIED_CLEAR, checked 2026-12-09).
+- Preliminary analysis type: `nma_candidate` (5 transition regimens + control). Confirm at the screening gate.
+- Stage 00 competitor scan: candidates file written (`competitor-scan/candidates.yaml`). Scan NOT yet run:
+  PubMed (eutils.ncbi.nlm.nih.gov), PROSPERO (www.crd.york.ac.uk), INPLASY (inplasy.com) and OSF (api.osf.io)
+  are blocked by this cloud session's network. Decision = UNKNOWN until the scan runs. No protocol writing before GO.
+- Key-trial date for ZOLARMAB is a placeholder; verify against PubMed before relying on the "equivalent review" check.
+
+## 2026-12-19 — Stage 00 competitor scan result: HOLD (manual decision)
+- Network opened (PubMed, PROSPERO, INPLASY, OSF); all three registry positive controls OK.
+- Tool decision: PENDING_REVIEW (open: CRD420261478592, CRD420251151695 — PROSPERO API returns titles only).
+- Manual PROSPERO full-text search ("denosumab" AND "network meta-analysis") found a direct competitor the tool's
+  title-based query missed (its title names no drug):
+  - **CRD420261446477** (2026, Ongoing) — "Comparative effectiveness of denosumab continuation and post-denosumab
+    treatment strategies for osteoporosis: a systematic review and network meta-analysis" → **overlap**.
+- Further related ongoing/completed reviews: CRD420261539133 (sequential antiresorptive after Dmab, RCT MA),
+  CRD420251166058 (sequential antiresorptive after Dmab, fracture), CRD420261420172 (completed, pharmacologic
+  management after Dmab discontinuation), CRD420261478592, CRD420251151695; published PMID 42700089 (2026-09, pairwise).
+- **Decision: HOLD_OR_REJECT.** Do not write the protocol as planned. Options: re-scope to a question the overlapping
+  NMA does not cover, or drop NMA-058 and pick another topic.
+
+## 2026-12-19 — Re-scope to zoledronate strategies × bone turnover (CTX), then re-scan
+- Protocol drafts written for the re-scoped question (pico.yaml, eligibility.md, outcomes.md, search-plan.md);
+  `make check-stage STAGE=01`: methods gate pass.
+- PROSPERO: no registration with CTX/BTM as the primary outcome of a zoledronate-strategy comparison.
+- Field-level PROSPERO probes of the two records left open:
+  - **CRD420261478592** (2026, Ongoing): network meta-analysis; interventions bisphosphonates + romosozumab;
+    "bone turnover markers" in the review question and outcomes; no "timing" term → **overlap** (BTM outcome).
+  - **CRD420251151695** (2025, Ongoing): network meta-analysis; zoledronate, alendronate, romosozumab, timing;
+    BMD + fracture; no BTM terms → **overlap** (zoledronate timing).
+- Together with CRD420261446477 (NMA, bisphosphonate timing/dose, BMD + fracture), three ongoing NMAs cover this
+  network. The re-scoped niche is only "zoledronate timing × CTX as primary outcome".
+- **Tool decision: HOLD_OR_REJECT.** Recommendation to the user: drop NMA-058; at most a narrow pairwise/
+  dose-timing analysis of ZOL RCTs with CTX as primary, accepting high reviewer-overlap risk.
+
+## 2026-12-19 — User decision: proceed with the narrowed scope
+- User accepted the overlap risk (CRD420261446477, CRD420261478592, CRD420251151695) and chose to continue.
+- Scope: zoledronate strategies after denosumab, CTX at 12 months as primary outcome; RCTs only.
+- Analysis type stays `nma_candidate`; pairwise (ZOL vs comparator, with timing as subgroup/meta-regression) is the
+  pre-specified fallback if the network is disconnected at the screening gate.
+- Discussion must state how this review differs from the three ongoing NMAs.
