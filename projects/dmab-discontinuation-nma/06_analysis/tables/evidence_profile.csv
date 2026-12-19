@@ -1,0 +1,3 @@
+treatment,effect_vs_reference,k_direct,percent_direct,percent_indirect,restricted_populations,mid_category,flags
+DMAB_CONT,0.78 (0.59 to 1.04),1,100,0,,point estimate below MID; CI includes null,only 1 direct trial; below MID
+ZOL_DELAY,1.02 (0.74 to 1.42),1,100,0,,point estimate below MID; CI includes null,only 1 direct trial; below MID

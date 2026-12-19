@@ -67,3 +67,13 @@
 - Trigger: 42366269 Ferrari 2026 (6M / 9M / OBS arms by enrolment sequence) → **included** (OBS-BPs arm excluded).
 - Updated: eligibility.md, pico.yaml (study_types.include, analysis_plan.timepoints.sensitivity_analyses).
 - Full-text includes so far: 39527056 (Lee 2024), 42366269 (Ferrari 2026).
+
+## 2026-12-19 — CLASSROOM PRACTICE RUN: Stages 05-08 on 2 trials (user request)
+- User asked to continue past Stage 04 with the 2 included trials for teaching; 14 full texts still pending.
+- Stage 05: single AI extractor, every number quoted verbatim and machine-checked against the text
+  (dual extraction NOT done). Assertions 05 PASS.
+- Stage 06: R 4.3.3 + metafor 4.4 (Ubuntu packages; netmeta/meta not available offline from CRAN). ROM from
+  median/IQR (Wan 2014; sensitivity Luo/Wan). Line network DMAB_CONT-ZOL6-ZOL_DELAY, reference ZOL6 (NO_TX absent).
+  Methods gate 06 PASS (evidence profile + harms table).
+- Stage 08: RoB 2 (single AI reviewer) and CINeMA-style certainty: all CTX comparisons very low. Assertions 08 PASS.
+- All outputs are labelled PRACTICE RUN and are not the review's findings.

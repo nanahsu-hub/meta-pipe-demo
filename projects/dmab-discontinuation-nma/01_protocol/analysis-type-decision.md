@@ -138,3 +138,11 @@ Transitivity requires that study populations across different comparisons are si
 |------|-------|----------|-----|--------|
 | [date] | Preliminary | — | [decision] | Initial assessment from PICO |
 | [date] | Confirmation | [preliminary] | [confirmed] | [reason for change or confirmation] |
+
+---
+### Stage 2 outcome — CLASSROOM PRACTICE RUN (2026-12-19)
+- Included so far: Lee 2024 (DMAB_CONT vs ZOL6, n=25/76), Ferrari 2026 (ZOL6 vs ZOL_DELAY; quasi-randomised).
+- Network: DMAB_CONT — ZOL6 — ZOL_DELAY (line, connected, no closed loops → no inconsistency check possible;
+  NMA estimate = Bucher indirect comparison). NO_TX absent → ZOL6 used as reference for this run.
+- Decision for the practice run: `nma` (common-effect; heterogeneity not estimable with one trial per comparison).
+- To be revisited after the 14 pending full texts are screened.

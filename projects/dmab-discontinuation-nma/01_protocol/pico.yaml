@@ -36,12 +36,12 @@ study_types:
             "Denosumab for oncology dosing (120 mg monthly) or giant cell tumour"]
 analysis_type:
   preliminary: nma_candidate
-  confirmed: ""
-  confirmation_stage: ""
+  confirmed: nma
+  confirmation_stage: "05_extraction (classroom practice run, 2 trials)"
   rationale: "6 nodes; head-to-head ZOL timing trials plus ZOL vs no-therapy / continued denosumab; ~6-8 RCTs expected, so pairwise is the fallback if the network is disconnected"
   single_arm_proportion: "0% (excluded)"
   transitivity_plausible: uncertain
-  network_connected: unknown
+  network_connected: "yes (line network DMAB_CONT-ZOL6-ZOL_DELAY, no closed loops; practice run)"
 registration:
   status: pending
   registry: PROSPERO
