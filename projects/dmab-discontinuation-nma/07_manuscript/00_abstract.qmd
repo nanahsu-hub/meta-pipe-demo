@@ -1,0 +1,9 @@
+# Abstract {.unnumbered}
+
+**Purpose:** To compare zoledronic acid transition strategies for preventing the rebound in bone turnover after denosumab discontinuation (classroom practice run).
+
+**Methods:** PubMed was searched on 19 December 2026 (Scopus pending). Randomised and quasi-randomised trials of adults stopping denosumab were eligible. Serum C-terminal telopeptide of type 1 collagen (CTX) at fixed windows after the last denosumab injection was the primary outcome. Ratios of means (ROMs) were estimated from medians and interquartile ranges and combined in a common-effect network meta-analysis. Risk of bias was assessed with RoB 2 and certainty with CINeMA.
+
+**Results:** Of 472 records, 24 reports were sought, 10 were assessed and 2 trials were included (121 participants in the analyses). In the 12-month window, delayed vs 6-month zoledronic acid gave a ROM of 1.19 (95% CI, 0.81-1.75). In the 24-month window, the ROM for continued denosumab vs zoledronic acid at 6 months was 0.78 (95% CI, 0.59-1.05), for delayed vs 6-month zoledronic acid was 1.02 (95% CI, 0.74-1.42), and for delayed zoledronic acid vs continued denosumab (indirect) was 1.30 (95% CI, 0.84-2.01). Lumbar spine BMD changed by −2.34 percentage points (95% CI, −4.33 to −0.34) with zoledronic acid at 6 months vs continued denosumab. Certainty was very low for all CTX estimates.
+
+**Conclusions:** In this practice run, no zoledronic acid strategy clearly prevented the CTX rebound, and infusion timing made little difference after infusion. Trials that measure CTX from the last denosumab injection are needed. Fourteen full texts and the Scopus search are outstanding, so these estimates are not the findings of the review.

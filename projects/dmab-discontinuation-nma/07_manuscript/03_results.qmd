@@ -1,0 +1,57 @@
+# Results
+
+## Study Selection
+
+Of 472 records screened, 448 were excluded and 24 reports were sought for retrieval (@fig-prisma). Ten full texts were assessed; 8 were excluded (single-arm or non-randomised design, 4; ineligible comparator, 2; ineligible population, 2) and 2 trials were included. Fourteen reports were awaiting retrieval. Agreement between the 2 title and abstract reviewers was 98.5% (Cohen κ, 0.883).
+
+![PRISMA 2020 flow diagram (practice run).](figures/prisma_flow.png){#fig-prisma width=85%}
+
+## Study Characteristics
+
+Lee et al[@lee2024] randomised 101 adults in Taiwan (95 women; median age, 72.0 years) who had received denosumab for a median of 2.0 years to continued denosumab (n = 25) or a single zoledronic acid infusion 6 months after the last injection (n = 76). Nearly all participants had a previous fracture. Ferrari et al[@ferrari2026] allocated 34 postmenopausal women in Switzerland without previous bisphosphonate exposure (mean denosumab exposure, 4.9 years; T-score above −2.0) by enrolment sequence to zoledronic acid at 6 months (n = 12), at 9 months (n = 11) or when CTX exceeded 644 ng/L or BMD fell by 5% or more (n = 11). In the latter trial, zoledronic acid was readministered in all arms when the same thresholds were crossed. The analyses included 121 participants (98 from Lee et al and 23 from Ferrari et al; the 11 participants allocated by CTX or BMD trigger had no assessment in a fixed window). The network comprised 3 nodes (@fig-network).
+
+![Network of the CTX comparisons in the 24-month window. Line width reflects the number of participants.](figures/network_graph.png){#fig-network width=80%}
+
+## Risk of Bias
+
+The trial by Lee et al was judged to raise some concerns (open-label design and a positive-control comparator without an untreated arm). The trial by Ferrari et al was judged at high risk of bias because allocation followed the enrolment sequence (Supplementary Table S4).
+
+## Bone Turnover
+
+In the 12-month window (primary outcome), only the trial by Ferrari et al contributed. The ratio of mean CTX for delayed vs 6-month zoledronic acid was 1.19 (95% CI, 0.81-1.75; very low certainty).
+
+In the 24-month window, the ratio of mean CTX for continued denosumab vs zoledronic acid at 6 months was 0.78 (95% CI, 0.59-1.05), and for delayed vs 6-month zoledronic acid was 1.02 (95% CI, 0.74-1.42) (@fig-forest). The indirect estimate for delayed zoledronic acid vs continued denosumab was 1.30 (95% CI, 0.84-2.01). All 3 estimates were of very low certainty (@tbl-results). Before the first infusion, median CTX was 790 ng/L in the 9-month arm and 875.5 ng/L in the CTX-triggered arm, compared with 88 ng/L in the 6-month arm, in which the infusion was given at baseline.[@ferrari2026]
+
+![Ratio of mean CTX in the 24-month window (practice run, 2 trials). Values below 1 indicate lower CTX than with zoledronic acid at 6 months.](figures/forest_ctx_24mo.png){#fig-forest width=90%}
+
+## Bone Mineral Density
+
+In the trial by Lee et al, lumbar spine BMD changed by a mean of −2.34 percentage points (95% CI, −4.33 to −0.34; low certainty) with zoledronic acid at 6 months compared with continued denosumab, and total hip BMD by −0.88 percentage points (95% CI, −1.79 to 0.03). In the trial by Ferrari et al, median lumbar spine BMD changes 12 months after the first infusion ranged from −3.15% to −4.77% across arms, without significant differences; interquartile ranges were reported only in the supplement and were not pooled.
+
+## Harms
+
+Vertebral fractures occurred in 3 of 76 participants with zoledronic acid and 0 of 25 with continued denosumab in year 1 of the trial by Lee et al (risk ratio, 2.36; 95% CI, 0.13-44.25; very low certainty). No vertebral or clinical fractures occurred in the trial by Ferrari et al, in which a flu-like syndrome was reported by 34.1% of participants overall (@tbl-harms).
+
+: Effect estimates and certainty of evidence (practice run) {#tbl-results}
+
+| Outcome and comparison | Estimate (95% CI) | Evidence | Certainty |
+|---|---|---|---|
+| CTX, 12-mo window: ZOL_DELAY vs ZOL6 | ROM 1.19 (0.81-1.75) | 1 quasi-RCT, n = 23 | Very low |
+| CTX, 24-mo window: DMAB_CONT vs ZOL6 | ROM 0.78 (0.59-1.05) | 1 RCT, n = 98 | Very low |
+| CTX, 24-mo window: ZOL_DELAY vs ZOL6 | ROM 1.02 (0.74-1.42) | 1 quasi-RCT, n = 23 | Very low |
+| CTX, 24-mo window: ZOL_DELAY vs DMAB_CONT | ROM 1.30 (0.84-2.01) | Indirect only | Very low |
+| LS BMD: ZOL6 vs DMAB_CONT | MD −2.34 pp (−4.33 to −0.34) | 1 RCT, n = 98 | Low |
+| TH BMD: ZOL6 vs DMAB_CONT | MD −0.88 pp (−1.79 to 0.03) | 1 RCT, n = 98 | Not graded |
+| Vertebral fracture: ZOL6 vs DMAB_CONT | RR 2.36 (0.13-44.25) | 1 RCT, n = 101 | Very low |
+
+: Harms (practice run) {#tbl-harms}
+
+| Outcome | Lee et al | Ferrari et al |
+|---|---|---|
+| Vertebral fracture | ZOL6 3/76 vs DMAB_CONT 0/25 | 0 events in all arms |
+| Acute-phase reaction | Not reported | Flu-like syndrome, 34.1% of all participants |
+| Osteonecrosis of the jaw or atypical femoral fracture | None | None |
+
+## Sensitivity Analyses
+
+With the sample size–weighted conversion, the ratio of mean CTX for continued denosumab vs zoledronic acid at 6 months was 0.79 (95% CI, 0.58-1.07) and for delayed vs 6-month zoledronic acid was 1.01 (95% CI, 0.70-1.46). Excluding the quasi-randomised trial left only the trial by Lee et al (ratio of means, 0.78; 95% CI, 0.59-1.05). Subgroup analyses, assessment of small-study effects and assessment of inconsistency were not possible.

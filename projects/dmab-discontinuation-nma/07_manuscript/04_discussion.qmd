@@ -1,0 +1,25 @@
+# Discussion
+
+## Principal Findings
+
+In this practice run of a network meta-analysis based on 2 trials, a single zoledronic acid infusion 6 months after the last denosumab injection did not clearly keep serum CTX at the level observed with continued denosumab. Delaying the infusion to 9 months, or until CTX rose, gave CTX levels similar to infusion at 6 months when both were measured 12 months after the infusion. Lumbar spine BMD decreased more with zoledronic acid than with continued denosumab in the only randomised trial, whereas total hip BMD was similar. The certainty of all CTX estimates was very low.
+
+## Time Zero and the Meaning of Equal CTX After Infusion
+
+The apparent equivalence of infusion timing depends on when CTX is measured. Ferrari et al reported CTX relative to the infusion, so the delayed arm was measured 13 weeks later after the last denosumab injection than the 6-month arm.[@ferrari2026] Before infusion, median CTX in the delayed arms was about 9 to 10 times higher than in the 6-month arm, which indicates that participants in the delayed arms were exposed to several months of rebound resorption that a post-infusion comparison does not capture. We therefore consider that comparisons of timing strategies should be anchored to the last injection rather than to the infusion. In addition, most participants in that trial received 2 or more infusions under CTX-triggered retreatment, so the estimand corresponds to a treatment policy that starts with a given timing rather than to a single infusion.
+
+## Comparison With Previous Work
+
+Shah et al pooled 6 studies, most of them observational, and found fewer vertebral fractures with potent bisphosphonates than with no subsequent therapy.[@shah2026] Our CTX findings do not contradict that result: partial suppression of the rebound may still lower fracture risk compared with no transition. Fassio et al meta-analysed randomised trials of sequential antifracture treatment;[@fassio2024] its overlap with the present question will be assessed when the full text is read. Three network meta-analyses registered in PROSPERO (CRD420261446477, CRD420261478592 and CRD420251151695) address post-denosumab strategies with BMD and fracture outcomes; the present review differs in its primary outcome (CTX) and in fixing time windows to the last denosumab injection. Trials of zoledronic acid timing that were not yet retrieved, such as those by Anastasilakis et al and Sølling et al,[@anastasilakis2021; @solling2023] are expected to add direct evidence on the timing comparison.
+
+## Limitations
+
+At the study level, both trials were small and open label, and the trial by Ferrari et al used quasi-random allocation. Lee et al compared zoledronic acid with continued denosumab rather than with no therapy, which limits inference about the size of the rebound that zoledronic acid prevents.[@lee2024] At the review level, this practice run included only 2 of 24 candidate reports, Scopus was not searched, and data were extracted by a single reviewer. At the outcome level, CTX was reported as medians and interquartile ranges of skewed distributions, and the conversion to means is approximate; the 2 trials also used different laboratories and time anchors. Statistically, each comparison rested on 1 trial, so a common-effect model was the only option, and heterogeneity, inconsistency and small-study effects could not be assessed.
+
+## Implications
+
+For clinical practice, these data suggest that a single infusion should not be assumed to prevent the rebound in bone turnover, that CTX monitoring after transition is reasonable, and that early infusion may be preferable where monitoring is not feasible. For research, randomised trials should compare CTX-guided repeat zoledronic acid with a fixed single infusion, CTX should be reported at fixed intervals after the last denosumab injection, and individual participant data from the timing trials should be pooled.
+
+## Conclusions
+
+In 2 small trials, no zoledronic acid transition strategy clearly prevented the CTX rebound after denosumab discontinuation, and infusion timing made little difference when CTX was measured after the infusion. The certainty of this evidence is very low, and trials that measure CTX from the last denosumab injection are needed.

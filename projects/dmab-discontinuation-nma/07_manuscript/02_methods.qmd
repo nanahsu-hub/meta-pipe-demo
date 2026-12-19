@@ -1,0 +1,33 @@
+# Methods
+
+::: {.callout-warning}
+**Classroom practice run.** This manuscript was assembled from 2 of 24 candidate reports to teach the pipeline. Fourteen full texts and the Scopus search are outstanding. The estimates below are not the findings of the review.
+:::
+
+## Protocol and Registration
+
+The review followed the PRISMA 2020 statement and its extension for network meta-analysis.[@page2021; @hutton2015] The protocol (population, nodes, outcomes, time windows and analysis plan) was written before the search and has not yet been registered in PROSPERO. On 19 December 2026, before registration and before any outcome data were extracted, the protocol was amended to admit quasi-randomised trials, with a prespecified sensitivity analysis that excluded them.
+
+## Eligibility Criteria
+
+Eligible participants were adults with osteoporosis or low bone mass who stopped denosumab 60 mg every 6 months. Randomised controlled trials, including extension phases and randomised substudies, were eligible, as were quasi-randomised trials (allocation by enrolment sequence, alternation, date or record number); in quasi-randomised trials, only arms allocated by the quasi-random scheme were analysed. Trials had to compare at least 2 of the following nodes: zoledronic acid at about 6 months after the last denosumab injection (ZOL6); zoledronic acid delayed to 9 months or later, or triggered by rising bone turnover markers (ZOL_DELAY); scheduled repeat zoledronic acid (ZOL_REPEAT); oral bisphosphonate (ORAL_BP); placebo or no antiresorptive therapy (NO_TX); and continued denosumab (DMAB_CONT). Trials had to report serum C-terminal telopeptide of type 1 collagen (CTX) or bone mineral density (BMD) 6 months or more after the last injection. Non-randomised designs, oncology dosing of denosumab and transitions to anabolic agents alone were excluded. No language or date limits were applied.
+
+## Information Sources and Search Strategy
+
+PubMed was searched on 19 December 2026 with a strategy that combined denosumab discontinuation terms, bisphosphonate terms and the Cochrane highly sensitive search strategy for randomised trials (Supplementary Table S1). The search returned 472 records. The protocol requires Scopus as a second database; the Scopus search was not run because the application programming interface key lacked institutional entitlement, and it will be added before submission. A manual export from the Cochrane Central Register of Controlled Trials is planned.
+
+## Study Selection
+
+Records were deduplicated by digital object identifier, PubMed identifier and title. Abstracts were retrieved for 471 of 472 records (99.8%). Two independent large language model reviewers screened titles and abstracts against the eligibility criteria, and a third reviewer adjudicated disagreements and records that both reviewers marked as uncertain. Full texts were screened in the same way. Full texts were obtained from PubMed Central for 10 of 24 reports; the remaining 14 were awaiting retrieval at the time of this practice run.
+
+## Data Extraction
+
+Arm-level data were extracted from the full texts by a single reviewer (an artificial intelligence model), and every number was stored with a verbatim source quotation that was matched by program against the article text. The protocol's dual independent extraction was not performed for this practice run. Time zero was the last denosumab injection. Two windows were prespecified: 12 months (39 to 65 weeks) and 24 months (78 to 117 weeks), and the assessment closest to the window target was selected. Assessments reported relative to the zoledronic acid infusion were converted to weeks after the last injection. Conversions and assumptions are listed in the extraction log.
+
+## Risk of Bias Assessment
+
+Risk of bias was assessed with the Cochrane RoB 2 tool for each trial and outcome.[@sterne2019] Domain 1 was rated at high risk for quasi-randomised allocation, as prespecified in the protocol amendment.
+
+## Statistical Analysis
+
+Because both trials reported medians and interquartile ranges, means and standard deviations were estimated with the method of Wan et al,[@wan2014] and the ratio of means (ROM) was analysed on the log scale. A sensitivity analysis used the sample size–weighted estimator of Luo et al.[@luo2018] A contrast-based network meta-analysis with a common-effect model was fitted with the metafor package, version 4.4, in R version 4.3.3.[@viechtbauer2010] ZOL6 was used as the reference node because no trial included the protocol reference (NO_TX). Between-study heterogeneity and inconsistency could not be estimated because each comparison was informed by 1 trial and the network contained no closed loops; the indirect estimate is therefore equivalent to an adjusted indirect comparison. Lumbar spine and total hip BMD were analysed as mean differences in percentage points, and vertebral fractures as risk ratios with a 0.5 continuity correction. Trials with zero events in all arms were excluded from relative effect estimates. Confidence in the network estimates was assessed with the CINeMA framework,[@nikolakopoulou2020] with a minimal important difference of 1.30 for the CTX ratio of means (to be verified). Prespecified sensitivity analyses repeated the network analysis with the alternative conversion method and without quasi-randomised trials.

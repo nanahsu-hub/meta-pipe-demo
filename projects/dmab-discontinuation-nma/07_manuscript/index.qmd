@@ -1,0 +1,41 @@
+---
+title: "Zoledronic Acid Transition Strategies and Bone Turnover Rebound After Denosumab Discontinuation: Systematic Review and Network Meta-Analysis (Classroom Practice Run)"
+author:
+  - name: "Course participant"
+date: last-modified
+keywords: [denosumab, zoledronic acid, bone turnover markers, network meta-analysis]
+format:
+  html:
+    toc: true
+    number-sections: true
+    embed-resources: true
+  docx:
+    number-sections: true
+bibliography: references.bib
+csl: style.csl
+---
+
+{{< include 00_abstract.qmd >}}
+
+{{< include 01_introduction.qmd >}}
+
+{{< include 02_methods.qmd >}}
+
+{{< include 03_results.qmd >}}
+
+{{< include 04_discussion.qmd >}}
+
+# Statements {.unnumbered}
+
+**Data and code availability.** The data are available in the project repository on GitHub (github.com, repository meta-pipe-demo, folder projects/dmab-discontinuation-nma): the arm-level extraction with verbatim source quotations (05_extraction/extraction.csv), the screening decisions (03_screening/round-01/decisions.csv) and the analysis code (06_analysis/practice_analysis.R).
+
+**Use of artificial intelligence.** Large language models screened records, extracted data and drafted this manuscript under human direction. Prompts and model calls are logged in 00_overview/ai_use_log.jsonl.
+
+**Funding.** None; this is a classroom exercise.
+
+**Competing interests.** None declared.
+
+# References {.unnumbered}
+
+::: {#refs}
+:::
