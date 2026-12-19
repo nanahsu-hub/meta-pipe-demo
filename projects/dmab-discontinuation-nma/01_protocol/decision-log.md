@@ -60,3 +60,10 @@
   is still prospective).
 - Note: CARD sub-study (41143157) excluded C1 (alendronate vs raloxifene; raloxifene is not a node). The main CARD
   papers (37798320, 39112628) will likely fail the same rule → the ORAL_BP node may have no eligible trial.
+
+## 2026-12-19 — Protocol amendment: quasi-randomised trials (user decision)
+- Before registration: quasi-randomised trials are eligible. Only quasi-randomly allocated arms are used;
+  self-selected arms excluded. RoB 2 domain 1 = high; pre-specified sensitivity analysis excluding them.
+- Trigger: 42366269 Ferrari 2026 (6M / 9M / OBS arms by enrolment sequence) → **included** (OBS-BPs arm excluded).
+- Updated: eligibility.md, pico.yaml (study_types.include, analysis_plan.timepoints.sensitivity_analyses).
+- Full-text includes so far: 39527056 (Lee 2024), 42366269 (Ferrari 2026).
