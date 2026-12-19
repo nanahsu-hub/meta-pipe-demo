@@ -1,0 +1,791 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="jbmr4737" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Bone Miner Res</journal-id><journal-id journal-id-type="iso-abbrev">J Bone Miner Res</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8610640</journal-id><journal-id journal-id-type="publisher-id">JBMR</journal-id><journal-title-group><journal-title>Journal of Bone and Mineral Research</journal-title></journal-title-group><issn pub-type="ppub">0884-0431</issn><issn pub-type="epub">1523-4681</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10098948</article-id><article-id pub-id-type="pmcid-ver">PMC10098948.1</article-id><article-id pub-id-type="pmcaid">10098948</article-id><article-id pub-id-type="pmcaiid">10098948</article-id><article-id pub-id-type="pmid">36333954</article-id><article-id pub-id-type="doi">10.1002/jbmr.4737</article-id><article-id pub-id-type="publisher-id">JBMR4737</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Clinical Trial</subject></subj-group><subj-group subj-group-type="heading"><subject>Clinical Trials</subject></subj-group></article-categories><title-group><article-title>The Effect of Zoledronic Acid on Bone Microarchitecture and Strength after Denosumab and Teriparatide Administration: <styled-content style="fixed-case" toggle="no">DATA‐HD Study</styled-content> Extension</article-title><alt-title alt-title-type="right-running-head">ZOL EFFECT ON BONE MICROARCHITECTURE &amp; STRENGTH AFTER DENOSUMAB &amp; TERIPARATIDE</alt-title><alt-title alt-title-type="left-running-head">Ramchand et al.</alt-title></title-group><contrib-group><contrib id="jbmr4737-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Ramchand</surname><given-names initials="SK">Sabashini K.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6755-8469</contrib-id><xref rid="jbmr4737-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jbmr4737-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>sramchand@mgh.harvard.edu</email></address></contrib><contrib id="jbmr4737-cr-0002" contrib-type="author"><name name-style="western"><surname>David</surname><given-names initials="NL">Natalie L.</given-names></name><xref rid="jbmr4737-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jbmr4737-cr-0003" contrib-type="author"><name name-style="western"><surname>Lee</surname><given-names initials="H">Hang</given-names></name><xref rid="jbmr4737-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jbmr4737-cr-0004" contrib-type="author"><name name-style="western"><surname>Bruce</surname><given-names initials="M">Michael</given-names></name><xref rid="jbmr4737-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jbmr4737-cr-0005" contrib-type="author"><name name-style="western"><surname>Bouxsein</surname><given-names initials="ML">Mary L.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7027-7414</contrib-id><xref rid="jbmr4737-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="jbmr4737-cr-0006" contrib-type="author"><name name-style="western"><surname>Tsai</surname><given-names initials="JN">Joy N.</given-names></name><xref rid="jbmr4737-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jbmr4737-cr-0007" contrib-type="author"><name name-style="western"><surname>Leder</surname><given-names initials="BZ">Benjamin Z.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2051-0505</contrib-id><xref rid="jbmr4737-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="jbmr4737-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine, Endocrine Unit</named-content>
+<institution>Massachusetts General Hospital, Harvard University</institution>
+<city>Boston</city>
+<named-content content-type="country-part">MA</named-content>
+<country country="US">USA</country>
+</aff><aff id="jbmr4737-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine, Endocrine Unit</named-content>
+<institution>Austin Hospital, The University of Melbourne</institution>
+<named-content content-type="country-part">Victoria</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="jbmr4737-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Biostatistics Center</named-content>
+<institution>Massachusetts General Hospital</institution>
+<city>Boston</city>
+<named-content content-type="country-part">MA</named-content>
+<country country="US">USA</country>
+</aff><aff id="jbmr4737-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Orthopedic Surgery</named-content>
+<institution>Harvard Medical School, Beth Israel Deaconess Medical Center</institution>
+<city>Boston</city>
+<named-content content-type="country-part">MA</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+Address correspondence to: Sabashini Ramchand, MBBS, FRACP, Department of Medicine, Endocrine Unit, Massachusetts General Hospital, Harvard University, MA 02138, USA. E‐mail: <email>sramchand@mgh.harvard.edu</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>23</day><month>11</month><year>2022</year></pub-date><pub-date pub-type="ppub"><month>1</month><year>2023</year></pub-date><volume>38</volume><issue seq="70">1</issue><issue-id pub-id-type="pmc-issue-id">433423</issue-id><issue-id pub-id-type="doi">10.1002/jbmr.v38.1</issue-id><fpage>26</fpage><lpage>34</lpage><history><date date-type="rev-recd"><day>12</day><month>10</month><year>2022</year></date><date date-type="received"><day>07</day><month>7</month><year>2022</year></date><date date-type="accepted"><day>01</day><month>11</month><year>2022</year></date></history><pub-history><event event-type="pmc-release"><date><day>13</day><month>04</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>14</day><month>04</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-08-18 15:25:16.153"><day>18</day><month>08</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2022 The Authors. <italic toggle="yes">Journal of Bone and Mineral Research</italic> published by Wiley Periodicals LLC on behalf of American Society for Bone and Mineral Research (ASBMR).</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JBMR-38-26.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JBMR-38-26.pdf"/><abstract><title>ABSTRACT</title><p>The combination of denosumab and teriparatide is an effective treatment strategy in postmenopausal osteoporosis, though skeletal gains are promptly lost when these agents are discontinued. In the DATA‐HD study, we reported that a single dose of zoledronic acid (ZOL) maintains the increases in areal spine and hip bone mineral density (BMD) achieved with this combination for at least 12 months. The capacity of ZOL to maintain corresponding improvements in peripheral volumetric BMD and microarchitecture, however, has not been reported. In the 15‐month DATA‐HD study, 76 postmenopausal osteoporotic women were randomized to receive 9 months of teriparatide (20‐μg or 40‐μg daily) overlapped with denosumab (60 mg at months 3 and 9). In the Extension study, 53 participants received a single dose of ZOL (5 mg intravenously) 24–35 weeks after the last denosumab dose. We measured volumetric BMD and microarchitecture at the distal radius and tibia using high‐resolution peripheral quantitative computed tomography at months 27 and 42. Despite ZOL administration, total and cortical BMD gradually decreased over 27 months resulting in values similar to baseline at the radius but still significantly above baseline at the tibia. At both sites, cortical porosity decreased to values below pretreatment baseline at month 27 but then increased from month 27 to 42. There were no significant changes in trabecular parameters throughout the 27‐month post‐ZOL observation period. Stiffness and failure load, at both sites, decreased progressively from month 15 42 though remained above baseline at the tibia. These findings suggest that in contrast to the largely maintained gains in dual‐energy X‐ray absorptiometry (DXA)‐derived spine and hip BMD, a single dose of ZOL was not as effective in maintaining the gains in volumetric peripheral bone density and microarchitecture produced by 15 months of overlapping treatment with denosumab and teriparatide. Alternative therapeutic approaches that can fully maintain improvements in peripheral bone parameters require further study. © 2022 The Authors. <italic toggle="yes">Journal of Bone and Mineral Research</italic> published by Wiley Periodicals LLC on behalf of American Society for Bone and Mineral Research (ASBMR).</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jbmr4737-kwd-0001">CLINICAL TRIALS</kwd><kwd id="jbmr4737-kwd-0002">OSTEOPOROSIS</kwd><kwd id="jbmr4737-kwd-0003">DISEASES AND DISORDERS OF/RELATED TO BONE</kwd><kwd id="jbmr4737-kwd-0004">ANABOLICS THERAPEUTICS</kwd><kwd id="jbmr4737-kwd-0005">ANTIRESORPTIVES THERAPEUTICS</kwd><kwd id="jbmr4737-kwd-0006">ANALYSIS/QUANTITATION OF BONE</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>National Institute of Arthritis and Musculoskeletal and Skin Diseases
+</institution><institution-id institution-id-type="doi">10.13039/100000069</institution-id></institution-wrap></funding-source><award-id>K23AR068447</award-id><award-id>K24AR067847</award-id><award-id>R21AR069871</award-id></award-group></funding-group><counts><fig-count count="5"/><table-count count="1"/><page-count count="9"/><word-count count="7004"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>January 2023</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.2.7 mode:remove_FC converted:13.04.2023</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="jbmr4737-body-0001"><sec id="jbmr4737-sec-0001"><title>Introduction</title><p>The combination of denosumab, a monoclonal antibody that inhibits receptor activator of nuclear factor κB ligand (RANKL), and teriparatide, a synthetic analog of parathyroid hormone 1‐34, is an effective short‐term therapeutic strategy in postmenopausal women with osteoporosis.<sup>(</sup>
+<xref rid="jbmr4737-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="jbmr4737-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="jbmr4737-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="jbmr4737-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="jbmr4737-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+<sup>)</sup> A limitation to the use of these two drugs, however, is the loss of bone mineral density (BMD) that occurs when they are stopped.<sup>(</sup>
+<xref rid="jbmr4737-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="jbmr4737-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="jbmr4737-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>)</sup> Although bone loss after teriparatide is gradual and some anti‐fracture efficacy remains for up to 18 months after the drug has been stopped, discontinuing denosumab results in rapid bone loss to pretreatment baseline levels within 1–2 years and an increased risk of multiple vertebral fractures.<sup>(</sup>
+<xref rid="jbmr4737-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="jbmr4737-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="jbmr4737-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="jbmr4737-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+<sup>)</sup> Therefore, an optimal follow‐on strategy to maintain the beneficial skeletal effects derived from this therapeutic approach needs to be defined.</p><p>Antiresorptives are effective in preventing post‐teriparatide bone loss, with further gains in hip and spine BMD observed after the transition from teriparatide to an antiresorptive drug.<sup>(</sup>
+<xref rid="jbmr4737-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="jbmr4737-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="jbmr4737-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="jbmr4737-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="jbmr4737-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>)</sup> However, studies that have assessed the capacity of antiresorptives to prevent post‐denosumab bone loss have reported varying results.<sup>(</sup>
+<xref rid="jbmr4737-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="jbmr4737-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="jbmr4737-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="jbmr4737-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="jbmr4737-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="jbmr4737-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="jbmr4737-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="jbmr4737-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="jbmr4737-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="jbmr4737-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="jbmr4737-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="jbmr4737-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+<sup>)</sup> We have previously reported that a single 5‐mg dose of zoledronic acid effectively maintains the gains in dual‐energy X‐ray absorptiometry (DXA)‐derived areal BMD (aBMD) at the spine and hip for at least 12 months in women who previously received 15 months of overlapping treatment with denosumab 60 mg every 6 months and teriparatide (either 20 μg or 40 μg daily).<sup>(</sup>
+<xref rid="jbmr4737-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>)</sup> Now we seek to evaluate the effects of this maintenance approach on peripheral bone density, microarchitecture, and strength of the distal radius and distal tibia, as assessed by high‐resolution peripheral quantitative computed tomography (HR‐pQCT). Compartmental (cortical and trabecular) assessment of bone structure may provide further insights in our understanding of the effectiveness of follow‐on therapies in preventing denosumab withdrawal induced bone loss. HR‐pQCT parameters have also been shown to improve overall fracture risk prediction, beyond conventional measurements of aBMD by DXA,<sup>(</sup>
+<xref rid="jbmr4737-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+<sup>)</sup> though further work is needed to determine how changes in these HR‐pQCT measurements in response to therapy/ therapy withdrawal will affect future fracture risk.</p></sec><sec id="jbmr4737-sec-0002"><title>Patients and Methods</title><sec id="jbmr4737-sec-0003"><title>Study design and participants</title><p>A detailed description of the DATA‐HD Study Extension study design and participant characteristics have been reported previously.<sup>(</sup>
+<xref rid="jbmr4737-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>)</sup> In brief, participants who completed the main DATA‐HD study,<sup>(</sup>
+<xref rid="jbmr4737-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+<sup>)</sup> a 15‐month randomized controlled trial assessing the effects of standard (20‐μg) versus high (40‐μg) dose teriparatide overlapped with denosumab on skeletal outcomes, were invited to participate in a single‐arm, open‐label extension study to evaluate the efficacy of follow‐on treatment with zoledronic acid in maintaining bone density and microarchitecture. In the extension study, study participants were followed for 27 months after receiving a single dose of zoledronic acid 5 mg 24–35 weeks after their last dose of denosumab. Measurements of areal and volumetric bone density, microarchitecture, and bone turnover markers were evaluated 12 and 27 months after exit from the main study (Fig. <xref rid="jbmr4737-fig-0001" ref-type="fig">1</xref>). The study was approved by the Institutional Review Board at Mass General Brigham and registered with <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://clinicaltrials.gov" ext-link-type="uri">ClinicalTrials.gov</ext-link>, number <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:clinical-trial" xlink:href="NCT02176382">NCT02176382</ext-link>. All study participants provided written informed consent prior to enrollment in the study.</p><fig position="float" fig-type="Fig." id="jbmr4737-fig-0001" orientation="portrait"><label>Fig. 1</label><caption><p>Treatment schedule of the main 15‐month DATA‐HD study and the 27‐month extension study. Intravenous zoledronic acid 5 mg was administered to study participants who enrolled in the extension study, 24–35 weeks after the last dose of denosumab. DMAB = denosumab; HR‐pQCT = high‐resolution peripheral quantitative computed tomography; TPTD = teriparatide; ZOL = zoledronic acid.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JBMR-38-26-g002.jpg"/></fig><p>In the original DATA‐HD study, 60 postmenopausal women aged 45 years or older with a high risk of fracture were recruited at a single clinical site (Massachusetts General Hospital, Boston, MA, USA). High risk of fracture was defined as: (i) aBMD spine or hip <italic toggle="yes">T</italic>‐score of −2.5 or lower; (ii) <italic toggle="yes">T</italic>‐score of −2.0 or lower with one or more BMD‐independent risk factors (fracture aged 50 years or older, parental hip fracture aged 50 years or older, history of hyperthyroidism, inability to rise from a chair with arms elevated, or current smoking);<sup>(</sup>
+<xref rid="jbmr4737-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+<sup>)</sup> or (iii) <italic toggle="yes">T</italic>‐score of −1.0 or lower with a prevalent fragility fracture. Participants were excluded if they reported any prior use of strontium or parenteral antiresorptives; use within 6 months of oral antiresorptives or glucocorticoids; or use within 3 months of calcitonin, estrogens, or selective estrogen receptor modulators.</p></sec><sec id="jbmr4737-sec-0004"><title>Assessments</title><p>Three‐dimensional (3D) images of the nondominant distal radius and corresponding distal tibia were acquired using HR‐pQCT (XtremeCT; Scanco Medical AG, Brüttisellen, Switzerland)<sup>(</sup>
+<xref rid="jbmr4737-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>
+<sup>)</sup> at 12 and 27 months after participants completed the main study and received a single dose of zoledronic acid. A fixed offset distance of 9.5 mm and 22.5 mm proximal to a manually placed reference line at the inflection point on the endplate of the distal radius and distal tibia, respectively, was used to define the beginning of the scan region. The scan region then extends proximally over a 9.02‐mm axial length (110 slices) from this point. An isotropic voxel size of 82 μm<sup>3</sup> was used for all scans. The root‐mean‐square coefficients of variation for short term reproducibility, based on repeated measurements, were 0.3% to 1.9% for density values, 1.1% to 2.3% for cortical thickness, 5.7% to 16.2% for cortical porosity, 2.4% to 2.7% for cortical tissue mineral density, 0.6% to 1.5% for trabecular microarchitecture parameters (number, thickness, and separation), and 0.8% to 2.3% for micro–finite element analysis (μFEA) measures. These values are similar to other published reports.</p><p>Scans were excluded from the analysis if they had significant motion artifact (rated 4 or 5 on a 5‐point scale) or a fracture in the region of interest. The standard two‐dimensional (2D) sliced‐based registration technique was used to match serial volumes of interest using the total bone cross‐sectional areas of paired baseline and follow‐up scans. The average overlap was 87% at the distal radius and 93% at the distal tibia. There were no serial data sets with less than the recommended 75% overlap.<sup>(</sup>
+<xref rid="jbmr4737-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>
+<sup>)</sup>
+</p><p>A semiautomated software was then applied to the shared volume of interest to delineate cortical and trabecular regions using a threshold‐based algorithm. Total, cortical, and trabecular volumetric densities (milligrams hydroxyapatite per cubic centimeter [mg HA/cm<sup>3</sup>]) were determined in addition to trabecular microarchitecture parameters of thickness (Tb.Th, mm), number (Tb.N, mm<sup>−1</sup>), and separation (Tb.Sp, mm).</p><p>Assessment of cortical thickness (Ct.Th, mm), cortical porosity (Ct.Po, %), and cortical tissue mineral density (Ct.TMD, mg HA/cm<sup>3</sup>) was achieved by extended analysis of the cortical compartment. For this assessment, the cortical compartment was defined by an autocontouring process that uses a dual threshold segmentation technique to generate the periosteal and endocortical contours.<sup>(</sup>
+<xref rid="jbmr4737-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>
+<sup>)</sup> These contours were then visually inspected by the operator and manual corrections were applied as necessary. Once the cortical compartment was defined, extended cortical analysis was used to measure Ct.Th, Ct.Po, and Ct. TMD.</p><p>Estimates of bone strength (stiffness and failure load) at the distal radius and tibia were achieved by FEA of the HR‐pQCT images, using published methods.<sup>(</sup>
+<xref rid="jbmr4737-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="jbmr4737-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="jbmr4737-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>
+<sup>)</sup> Finite element models were created by using a voxel conversion technique to convert the image data set to a mesh of isotropic hexahedral elements. All elements were assigned a Young's modulus of 10 GPa and a Poisson's ratio of 0.3 was specified. Estimated stiffness (N/mm) was calculated from an axial compression test with an applied strain of 1% and failure load was estimated by a back calculation of the reaction force at which 2% of the elements are strained beyond a critical limit of 7000 μstrain.<sup>(</sup>
+<xref rid="jbmr4737-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="jbmr4737-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>
+<sup>)</sup>
+</p></sec><sec id="jbmr4737-sec-0005"><title>Statistical analysis</title><p>All study participants who enrolled in the extension phase of the study were included in the final analysis as they had completed at least one of the two extension study visits. To compare within‐group changes in bone density, microarchitecture, and μFEA, we used paired <italic toggle="yes">t</italic> tests for normally distributed parameters and Wilcoxon signed‐rank tests for non‐normally distributed parameters. For continuous variables, data are presented as mean (95% confidence interval [CI]) for variables that follow a normal distribution or as median (interquartile range [IQR]) for variables that do not follow a normal distribution. For discrete variables, data are presented as number (percent). Data are presented as percentage change (95% CI) in figures. A two‐sided <italic toggle="yes">p</italic> value of &lt;0.05 was considered statistically significant. The <italic toggle="yes">p</italic> values were not adjusted for multiplicity. Statistical analysis was performed with GraphPad Prism (version 9.3.1; GraphPad Software, Inc., La Jolla, CA, USA).</p></sec><sec id="jbmr4737-sec-0006"><title>Role of the funding source</title><p>The funding sources did not have any role in the study design, conduct, analysis, or writing of the report.</p></sec></sec><sec sec-type="results" id="jbmr4737-sec-0007"><title>Results</title><sec id="jbmr4737-sec-0008"><title>Cohort characteristics</title><p>Of the 60 participants who completed the DATA‐HD study, 53 (88%) enrolled in the extension study (Fig. <xref rid="jbmr4737-fig-0002" ref-type="fig">2</xref>). Five were ineligible for the extension (three required urgent dental work, one had a decrease in renal function, and one had a new cancer diagnosis) and two were not interested in participating. All participants received zoledronic acid 5 mg by intravenous injection except for one study participant who had moderate renal impairment (estimated glomerular filtration rate [eGFR] 43 mL/min/1.73 m<sup>2</sup>) and therefore received 2 mg as a dose adjustment. The demographics and baseline clinical characteristics of the “DATA‐HD Extension” cohort are shown in Table <xref rid="jbmr4737-tbl-0001" ref-type="table">1</xref>.<sup>(</sup>
+<xref rid="jbmr4737-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>)</sup> The average age was 65.7 ± 7.1 years (mean ± SD), 49% had a history of at least one clinical fracture prior to enrollment, and 53% had previously received oral bisphosphonate therapy, with a median period of discontinuation of 54 months (IQR 36–60 months) at the time of enrollment in the main DATA‐HD study.</p><fig position="float" fig-type="Fig." id="jbmr4737-fig-0002" orientation="portrait"><label>Fig. 2</label><caption><p>DATA‐HD subject disposition.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="JBMR-38-26-g003.jpg"/></fig><table-wrap position="float" id="jbmr4737-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Demographic and Clinical Characteristics of Women Enrolled in DATA‐HD Extension</p></caption><table frame="hsides" rules="cols"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th style="border-right:solid 1px #000000" align="left" valign="bottom" rowspan="1" colspan="1">Characteristic</th><th style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" valign="bottom" rowspan="1" colspan="1">DATA‐HD Main study Baseline <italic toggle="yes">n</italic> = 53</th><th style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" valign="bottom" rowspan="1" colspan="1">DATA‐HD Main study Month‐15 <italic toggle="yes">n</italic> = 53</th></tr></thead><tbody valign="top"><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Age (years), mean ± SD</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1">65.7 ± 7.1</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Body mass index (kg/m<sup>2</sup>), mean ± SD</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1">22.9 ± 3.2</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Race, white, <italic toggle="yes">n</italic> (%)</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1">52 (98)</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Clinical fracture at age &gt; 40 years</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1">26 (49)</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Previous oral bisphosphonate use</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1">28 (53)</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000; padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Duration of use (months)</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1">54 (33–77)</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000; padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Time since discontinuation (months)</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1">54 (36–60)</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Bone remodeling markers</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1"/><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000; padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Serum PINP (ng/mL)</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1">49.8 ± 16.9</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1">15.5 ± 6.3</td></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000; padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Serum CTX (ng/L)</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1">443 ± 171</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1">88 ± 58</td></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Areal bone mineral density by DXA (g/cm<sup>2</sup>), mean ± SD</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1"/><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000; padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Posterior‐anterior lumbar spine</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1">0.81 ± 0.11</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1">0.92 ± 0.12</td></tr><tr><td style="border-right:solid 1px #000000; padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Total hip</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1">0.75 ± 0.09</td><td style="border-right:solid 1px #000000" align="center" valign="top" rowspan="1" colspan="1">0.78 ± 0.10</td></tr></tbody></table><table frame="hsides" rules="cols"><col align="left" span="1"/><col align="char" char="±" span="1"/><col align="char" char="±" span="1"/><col align="char" char="±" span="1"/><col align="char" char="±" span="1"/><thead valign="bottom"><tr><th style="border-bottom:solid 1px #000000; border-right:solid 1px #000000" align="left" valign="bottom" rowspan="1" colspan="1">HR‐pQCT parameters</th><th colspan="2" style="border-right:solid 1px #000000" align="center" valign="bottom" rowspan="1">Radius</th><th colspan="2" style="border-right:solid 1px #000000" align="center" valign="bottom" rowspan="1">Tibia</th></tr><tr><th style="border-right:solid 1px #000000" align="left" valign="bottom" rowspan="1" colspan="1"/><th style="border-right:solid 1px #000000" align="char" valign="bottom" rowspan="1" colspan="1">Baseline</th><th style="border-right:solid 1px #000000" align="char" valign="bottom" rowspan="1" colspan="1">Month‐15</th><th style="border-right:solid 1px #000000" align="char" valign="bottom" rowspan="1" colspan="1">Baseline</th><th style="border-right:solid 1px #000000" align="char" valign="bottom" rowspan="1" colspan="1">Month‐15</th></tr></thead><tbody valign="top"><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Total BMD (mg HA/cm<sup>3</sup>)</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">257 ± 51</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">264 ± 49</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">238 ± 49</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">247 ± 49</td></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Cortical BMD (mg HA/cm<sup>3</sup>)</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">785 ± 67</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">795 ± 64</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">739 ± 70</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">751 ± 67</td></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Trabecular BMD (mg HA/cm<sup>3</sup>)</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">131 ± 31</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">133 ± 31</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">152 ± 35</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">154 ± 35</td></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Cortical thickness (mm)</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">0.71 ± 0.13</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">0.73 ± 0.12</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">1.02 ± 0.19</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">1.06 ± 0.19</td></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Cortical porosity (%)</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">3.82 ± 1.83</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">3.57 ± 1.71</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">12.33 ± 5.19</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">12.05 ± 5.10</td></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Cortical tissue mineral density (mg HA/cm<sup>3</sup>)</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">954 ± 43</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">959 ± 39</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">900 ± 43</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">913 ± 41</td></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Trabecular thickness (mm)</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">0.064 ± 0.009</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">0.064 ± 0.008</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">0.073 ± 0.014</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">0.079 ± 0.016</td></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Trabecular number (1/mm)</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">1.69 ± 0.30</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">1.71 ± 0.27</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">1.75 ± 0.31</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">1.66 ± 0.32</td></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Trabecular separation (mm), mean ± SD</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">0.55 ± 0.12</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">0.54 ± 0.11</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">0.52 ± 0.14</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">0.55 ± 0.15</td></tr><tr style="border-bottom:solid 1px #000000"><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Estimated stiffness (N/m), mean ± SD</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">61,909 ± 10,282</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">63,577 ± 10,974</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">164,296 ± 24,650</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">175,010 ± 25,070</td></tr><tr><td style="border-right:solid 1px #000000" align="left" valign="top" rowspan="1" colspan="1">Estimated failure load (N)</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">2743 ± 371</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">2831 ± 391</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">7833 ± 1110</td><td style="border-right:solid 1px #000000" align="char" valign="top" rowspan="1" colspan="1">8283 ± 1115</td></tr></tbody></table><table-wrap-foot id="jbmr4737-ntgp-0002"><fn id="jbmr4737-note-0001"><p>
+<italic toggle="yes">Note</italic>: Data are presented as mean ± SD, median (IQR), or <italic toggle="yes">n</italic> (%), as indicated.</p></fn><fn id="jbmr4737-note-0002"><p>Abbreviation: BMD = bone mineral density, CTX = serum C‐ telopeptide of type I collagen, DXA = dual X‐ray absorptiometry, HR‐pQCT = high resolution peripheral quantitative computed tomography, PINP = serum procollagen type I N‐terminal propeptide.</p></fn></table-wrap-foot></table-wrap></sec><sec id="jbmr4737-sec-0009"><title>Volumetric BMD</title><p>The longitudinal changes in total, cortical, and trabecular volumetric BMD (vBMD) at the distal radius and distal tibia 12 and 27 months after completion of the main DATA‐HD study and transition to a single dose of zoledronic acid 5 mg are shown in Fig. <xref rid="jbmr4737-fig-0003" ref-type="fig">3</xref>. At the distal radius, the gain in total BMD (Tt.BMD) during the 15‐month main DATA‐HD study period (1.6%; 95% CI, 0.3 to 3.0; <italic toggle="yes">p</italic> = 0.05) was not maintained with zoledronic acid. After the transition, Tt.BMD at the distal radius decreased by 1.5% (95% CI, −2.6 to −0.5; <italic toggle="yes">p</italic> = 0.01) at month 27 and by 2.6% (95% CI, −4.0 to −1.3; <italic toggle="yes">p</italic> ≤ 0.001) at month 42, to values comparable to pretreatment baseline at both time points. By comparison, at the distal tibia, the gain in Tt.BMD (3.9%; 95% CI, 3.1 to 4.8; <italic toggle="yes">p</italic> &lt; 0.0001) was partially maintained after the transition. Specifically, Tt.BMD decreased by 1.0% (95% CI, −1.3 to 0.6; <italic toggle="yes">p</italic> &lt; 0.0001) at month 27 and by 2.7% (95% CI, −3.3 to −2.0; <italic toggle="yes">p</italic> &lt; 0.0001) at month 42 (remaining significantly above baseline values at both time points).</p><fig position="float" fig-type="Fig." id="jbmr4737-fig-0003" orientation="portrait"><label>Fig. 3</label><caption><p>Mean percent change from baseline in volumetric bone mineral density at the distal radius (top panel) and distal tibia (bottom panel). Data are presented as mean (95% CI). *<italic toggle="yes">p</italic> &lt; 0.05 within‐group difference compared to baseline and ✣<italic toggle="yes">p</italic> &lt; 0.05 within group difference compared with month 15.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="JBMR-38-26-g004.jpg"/></fig><p>At both the distal radius and distal tibia, cortical BMD (Ct.BMD) increased during the 15‐month main DATA‐HD study (0.5%; 95% CI, 0.1 to 1.0; <italic toggle="yes">p</italic> = 0.04; and 1.8%; 95% CI, 1.4 to 2.2; <italic toggle="yes">p</italic> &lt; 0.0001; respectively). At the distal radius, Ct.BMD decreased by 0.6% (95% CI, −1.2 to 0.1; <italic toggle="yes">p</italic> = 0.1) at month 27 and by 1.6% (95% CI, −2.3 to −0.9; <italic toggle="yes">p</italic> &lt; 0.0001) at month 42. At the distal tibia, the gains in Ct.BMD were partially maintained after the transition. Cortical BMD decreased by 0.4% (95% CI, −0.9 to 0.1; <italic toggle="yes">p</italic> = 0.12) at month 27 and by 1.5% (95% CI, −2.1 to −0.8; <italic toggle="yes">p</italic> &lt; 0.0001) at month 42.</p><p>Conversely, gains in radius and tibia trabecular BMD (Tb.BMD) were maintained at both sites for at least 27 months after the transition to zoledronic acid.</p></sec><sec id="jbmr4737-sec-0010"><title>Cortical microstructure</title><p>At both the distal radius and distal tibia, cortical thickness (Ct.Th) decreased progressively after the transition to zoledronic acid (Fig. <xref rid="jbmr4737-fig-0004" ref-type="fig">4</xref>). At the distal radius, Ct.Th decreased by 2.6% (95% CI, −3.8 to −1.4; <italic toggle="yes">p</italic> &lt; 0.001) at month 27 and by 3.9% (95% CI, −5.3 to −2.4; <italic toggle="yes">p</italic> &lt; 0.0001) at month 42 (and was significantly below baseline at month 42). At the distal tibia, Ct.Th decreased by 3.0% (95% CI, −5.5 to −0.5; <italic toggle="yes">p</italic> = 0.02) at month 27 and by 3.3 (95% CI, −5.0 to −1.7; <italic toggle="yes">p</italic> &lt; 0.001) at month 42. At both sites, Ct.Th decreased by a greater magnitude between month 15 and 27 compared with month 27 and 42.</p><fig position="float" fig-type="Fig." id="jbmr4737-fig-0004" orientation="portrait"><label>Fig. 4</label><caption><p>Mean percent change from baseline in cortical thickness, cortical porosity, and tissue mineral density at the distal radius (top panel) and distal tibia (bottom panel). Data are presented as mean (95% CI). *<italic toggle="yes">p</italic> &lt; 0.05 within group difference compared to baseline and ✣<italic toggle="yes">p</italic> &lt; 0.05 within group difference compared with month 15.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="JBMR-38-26-g001.jpg"/></fig><p>Cortical porosity (Ct.Po) decreased between month 15 and 27 and then increased between month 27 and 42 at both the distal radius and distal tibia. At the distal radius, Ct.Po decreased by 8.6% (95% CI, −15.0 to −2.2; <italic toggle="yes">p</italic> = 0.006) at month 27 and then increased by 12.6% (95% CI, 6.7 to 18.6; <italic toggle="yes">p</italic> &lt; 0.001) between month 27 and 42. Cortical porosity was below baseline at month 27 and then increased to a value comparable with baseline at month 42. At the distal tibia, Ct.Po decreased by 3.6% (95% CI, −7.9 to 0.6; <italic toggle="yes">p</italic> = 0.07) and increased by 4.5% (95% CI, 2.1 to 7.0; <italic toggle="yes">p</italic> = 0.002) at month 42. Similar to the distal radius, Ct.Po at the distal tibia was below baseline at month 27 and then increased to a value comparable to baseline at month 42. Overall, cortical tissue mineral density (Ct.TMD) remained stable from month 15 to 27, and then decreased from month 27 to 42.</p></sec><sec id="jbmr4737-sec-0011"><title>Trabecular microarchitecture</title><p>The mean percent changes from baseline in trabecular microarchitecture are summarized in Table <xref rid="jbmr4737-supitem-0002" ref-type="supplementary-material">S1</xref>. At the distal radius, overall changes in trabecular microarchitecture were minimal and not significantly different from baseline at all time points. At the distal tibia, changes in trabecular microarchitecture observed at 15 months were maintained for at least 27 months after the transition to zoledronic acid.</p></sec><sec id="jbmr4737-sec-0012"><title>Estimated bone strength by μFEA</title><p>At both sites, there was a progressive decrease in estimated stiffness, though the decrease was only statistically significant at month 42 (27 months after the zoledronic acid infusion) (Fig. <xref rid="jbmr4737-fig-0005" ref-type="fig">5</xref>). At the distal radius, estimated stiffness decreased by 0.6% (95% CI, −2.2 to 0.9; <italic toggle="yes">p</italic> = 0.29) at month 27 and by 2.0% (95% CI, −4.1 to 0.0; <italic toggle="yes">p</italic> = 0.05) at month 42. At the distal tibia, estimated stiffness decreased by 1.0% (95% CI, −2.2 to 0.2; <italic toggle="yes">p</italic> = 0.09) at month 27 and by 3.0% (95% CI, −4.3 to −1.8; <italic toggle="yes">p</italic> &lt; 0.0001) at month 42. Although stiffness at the radius did not differ from the original baseline by the end of the study, it remained above baseline at the distal tibia. Changes in failure load showed a similar pattern.</p><fig position="float" fig-type="Fig." id="jbmr4737-fig-0005" orientation="portrait"><label>Fig. 5</label><caption><p>Mean percent change from baseline in estimated stiffness and failure load by FEA at the distal radius (top panel) and distal tibia (bottom panel). Data are presented as mean (95% CI). *<italic toggle="yes">p</italic> &lt; 0.05 within group difference compared with baseline, ✣<italic toggle="yes">p</italic> &lt; 0.05 within group difference compared to month 15 and #<italic toggle="yes">p</italic> = 0.05 within group difference compared with month 15. FEA = finite element analysis.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="JBMR-38-26-g005.jpg"/></fig><p>The changes in vBMD, bone microarchitecture, and estimated bone strength, at both the distal radius and distal tibia, were qualitatively similar in the groups that received 20 μg and 40 μg of teriparatide in the original DATA‐HD study (Fig. <xref rid="jbmr4737-supitem-0001" ref-type="supplementary-material">S1–S3</xref>).</p></sec></sec><sec sec-type="discussion" id="jbmr4737-sec-0013"><title>Discussion</title><p>In this study, we report that, in contrast to aBMD at the hip and spine,<sup>(</sup>
+<xref rid="jbmr4737-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>)</sup> a single dose of zoledronic acid was unable to fully maintain the gains in peripheral bone density and microarchitecture produced by 15 months of overlapping treatment with teriparatide and denosumab in postmenopausal women with osteoporosis. In general, this inability to maintain improvements was more pronounced at the radius than at the tibia. The underlying mechanism for these observed differences in the treatment effect between the radius and tibia sites is uncertain but could partially be explained by differences in weight‐bearing between these two sites as well as more precise HR‐pQCT measurements at the tibia.</p><p>Discontinuation of denosumab results in a rapid reversal of its inhibition on bone remodeling with a transitory overshoot of serum bone turnover markers above baseline,<sup>(</sup>
+<xref rid="jbmr4737-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="jbmr4737-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="jbmr4737-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>, <xref rid="jbmr4737-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>
+<sup>)</sup> whereas with discontinuation of teriparatide, there is an observed decrease in serum bone turnover markers toward pretreatment baseline levels.<sup>(</sup>
+<xref rid="jbmr4737-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+<sup>)</sup> Given that in DATA‐HD, the final 6 months of the study involved the administration of denosumab alone, one would expect that the changes in bone turnover markers would more closely resemble post‐denosumab changes. Indeed, after the transition at month 15, serum bone turnover markers (CTX and PINP) did increase though no overshoot above pretreatment baseline levels was observed.<sup>(</sup>
+<xref rid="jbmr4737-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>)</sup> The rise in remodeling markers observed after the transition to zoledronic acid is likely due to the effects of both denosumab discontinuation and transition to a weaker antiresorptive drug.<sup>(</sup>
+<xref rid="jbmr4737-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>, <xref rid="jbmr4737-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+<sup>)</sup>
+</p><p>The post‐transition decrease in total volumetric bone density at both the radius and tibia is likely due to accelerating bone resorption due to the effects of denosumab cessation, transition to a weaker antiresorptive, and possible concomitant loss of the pro‐modeling effects of teriparatide (though this is less likely given teriparatide was stopped 6 months prior to the transition). These observations contrast with our findings at the spine and hip,<sup>(</sup>
+<xref rid="jbmr4737-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>)</sup> where aBMD, assessed by DXA, was maintained for at least 12 months post–zoledronic acid at the lumbar spine and at least 27 months at the hip. A possible explanation for this discrepancy could be that HR‐pQCT measurements are very sensitive to changes in bone matrix volume, so a small deterioration in bone microstructure during treatment with zoledronate may remain below the detection level achieved by DXA measurements.</p><p>Our assessment of compartmental changes in vBMD showed a progressive decrease in cortical vBMD but no significant change in trabecular vBMD. This is similar to the observations reported by Sølling and colleagues,<sup>(</sup>
+<xref rid="jbmr4737-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+<sup>)</sup> who assessed HR‐pQCT changes in postmenopausal women and men, at baseline and 12 months after transitioning from long‐term denosumab (mean 4.6 years) to zoledronic acid. The lack of trabecular bone loss observed in our study may be due to the difficulty in accurately identifying the endocortical boundary when there is trabecularization of the cortex. Distinguishing between the cortical and trabecular compartments is challenging due to the lack of a clear border delineating these two compartments.<sup>(</sup>
+<xref rid="jbmr4737-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>
+<sup>)</sup> This becomes even more challenging when there is accelerated and unbalanced remodeling, which fragments the inner cortex adjacent to the medullary canal, resulting in thinning of the cortex and increased cortical porosity. This “trabecularization” of the cortex results in the porosity of the inner cortex being “seen” as medullary void volume with fragments of cortical bone now assigned as trabecular bone, thereby potentially overestimating trabecular density and underestimating cortical porosity and the loss in cortical vBMD.<sup>(</sup>
+<xref rid="jbmr4737-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>
+<sup>)</sup>
+</p><p>At month 42 (27 months after the single dose of zoledronic acid), there was an increase in cortical porosity and a reciprocal decrease in cortical tissue mineral density, associated with a continued increase in serum bone turnover markers and ongoing loss of bone and microstructural deterioration. This is likely due to loss of the anti‐resorptive effect of the single dose of zoledronic acid given 27 months prior and suggests that more frequent re‐dosing of zoledronic acid may be required. This relatively short‐term effect of zoledronic acid when used in sequence with denosumab contrasts with the longer duration of anti‐remodeling effect reported with the sole use of zoledronic acid in other clinical settings, such as in postmenopausal women with osteopenia where zoledronic acid 5 mg given at 18‐month intervals maintained spine and hip BMD and suppression of serum bone turnover markers for 6 years; or in men infected with human immunodeficiency virus (HIV) where two annual 4‐mg doses of zoledronic acid had persistent effects on BMD and bone turnover markers for at least 11 years after the second dose.<sup>(</sup>
+<xref rid="jbmr4737-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, <xref rid="jbmr4737-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>
+<sup>)</sup>
+</p><p>The findings of this study should be considered in the context of its limitations. The absence of a placebo group does not allow us to draw conclusions regarding bone density or structural changes that would have occurred in the absence of treatment with zoledronic acid. However, due to compelling evidence from BMD studies of a rapid decline in bone density and increased vertebral fracture risk soon after denosumab cessation,<sup>(</sup>
+<xref rid="jbmr4737-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>
+<sup>)</sup> we felt it was unethical to include a placebo arm. Our results may not pertain to women who have received a longer duration of denosumab monotherapy as our study participants received a relatively short duration of treatment with teriparatide overlapped with denosumab. Additionally, because combination therapy was used, the separate effects of stopping teriparatide from stopping denosumab cannot be discerned though the teriparatide was stopped 6 months prior to the transition, so the effects observed are likely attributable to denosumab cessation predominantly. Finally, the finite element analysis to estimate bone strength applied in our study assumes fixed, homogenous material properties so that the observed changes in estimated strength are based on changes in geometry and microstructure, and do not reflect changes in mineralization.</p><p>Taken together, these results demonstrate that while a single dose of zoledronic acid may be an effective strategy in maintaining the large gains in aBMD achieved with teriparatide and denosumab, it is not as effective at maintaining the gains in peripheral volumetric BMD and bone microarchitecture. Further work is needed to determine how these observed changes will affect fracture risk when transitioning from denosumab to zoledronic acid. The increase in cortical porosity after 27 months and the ongoing bone loss and microstructural deterioration observed suggests that more frequent re‐dosing of zoledronic acid, or another therapeutic approach is required. Alternative treatment regimens must be developed that are more effective at maintaining the substantial improvements in skeletal microarchitecture that can be achieved with this combined anabolic/antiresorptive approach.</p></sec><sec id="jbmr4737-sec-0018"><title>Author Contributions</title><p>
+<bold>Sabashini K. Ramchand:</bold> Data curation; formal analysis; writing – original draft; writing – review and editing. <bold>Natalie L. David:</bold> Data curation; project administration; writing – review and editing. <bold>Hang Lee:</bold> Conceptualization; formal analysis; methodology; writing – review and editing. <bold>Michael Bruce:</bold> Data curation; software. <bold>Mary L. Bouxsein:</bold> Methodology; writing – review and editing. <bold>Joy Tsai:</bold> Conceptualization; data curation; methodology; project administration; visualization; writing – review and editing. <bold>Benjamin Z Leder:</bold> Conceptualization; data curation; funding acquisition; investigation; methodology; project administration; resources; supervision; visualization; writing – review and editing.</p></sec><sec id="jbmr4737-sec-0015"><title>Disclosures</title><p>SKR was supported by the ANZBMS Christine &amp; T. Jack Martin Research Travel Grant. JNT has a financial interest in Amgen. JNT's interests were reviewed and are managed by MGH and Partners HealthCare in accordance with their conflict‐of‐interest policies. BZL served on an advisory board for Amgen. All other authors have nothing to declare.</p></sec><sec id="jbmr4737-sec-0016"><sec disp-level="2" id="jbmr4737-sec-0019"><title>Peer Review</title><p>The peer review history for this article is available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://publons.com/publon/10.1002/jbmr.4737" ext-link-type="uri">https://publons.com/publon/10.1002/jbmr.4737</ext-link>.</p></sec></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="jbmr4737-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Fig. S1.</bold> Mean percent change from baseline in volumetric bone mineral density at the distal radius (top panel) and distal tibia (bottom panel) in the standard‐dose (20 μg) teriparatide group, high‐dose (40 μg) teriparatide group, and both groups combined. Data are presented as mean (95% CI). *<italic toggle="yes">p</italic> &lt; 0.05 within group difference compared to baseline and <sup>✣</sup>
+<italic toggle="yes">p</italic> &lt; 0.05 within group difference compared with month 15. All comparisons refer to the combined standard‐dose and high‐dose groups.</p><p>
+<bold>Fig. S2.</bold> Mean percent change from baseline in cortical thickness, cortical porosity, and tissue mineral density at the distal radius (top panel) and distal tibia (bottom panel) in the standard‐dose (20 μg) teriparatide group, high‐dose (40 μg) teriparatide group, and both groups combined. Data are presented as mean (95% CI). *<italic toggle="yes">p</italic> &lt; 0.05 within group difference compared with baseline and <sup>✣</sup>
+<italic toggle="yes">p</italic> &lt; 0.05 within group difference compared with month 15. All comparisons refer to the combined standard‐dose and high‐dose group.</p><p>
+<bold>Fig. S3.</bold> Mean percent change from baseline in estimated stiffness and failure load by finite element analysis (FEA) at the distal radius (top panel) and distal tibia (bottom panel) in the standard‐dose (20 μg) teriparatide group, high‐dose (40 μg) teriparatide group, and both groups combined. Data are presented as mean (95% CI). *<italic toggle="yes">p</italic> &lt; 0.05 within group difference compared with baseline, <sup>✣</sup>
+<italic toggle="yes">p</italic> &lt; 0.05 within group difference compared with month 15 and <sup>#</sup>
+<italic toggle="yes">p</italic> = 0.05 within group difference compared with month 15. All comparisons refer to the combined standard‐dose and high‐dose groups.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JBMR-38-26-s001.pptx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="jbmr4737-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1.</bold> Absolute Change from Baseline and from Month 15 in Trabecular Microarchitecture</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JBMR-38-26-s002.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="jbmr4737-sec-0014"><title>Acknowledgments</title><p>We sincerely thank our study volunteers for their participation. HR‐pQCT measurements were made possible by a Shared Equipment Grant from the National Center for Research Resources (S10RR023405). This project was supported by NIH NIAMS K23AR068447 (JNT), NIH NIAMS K24AR067847 (BZL), and NIH NIAMS R21AR069871 (BZL).</p><p>Authors' roles: Study design: HL, JNT, and BZL; study conduct: NLD, JNT, and BZL; data collection: SKR, NLD, MB, JNT, and BZL; data analysis: SKR and HL; data interpretation: SKR, HL, MLB, JNT, and BZL; drafting manuscript: SKR; revising manuscript: SKR, MLB, JNT, and BZL. Approving final version of the manuscript: All authors. SKR, HL, JNT, and BZL take responsibility for the integrity of data analysis. Open access publishing facilitated by The University of Melbourne, as part of the Wiley ‐ The University of Melbourne agreement via the Council of Australian University Librarians.</p></ack><sec sec-type="data-availability" id="jbmr4737-sec-0017"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="jbmr4737-bibl-0001" content-type="cited-references"><title>References</title><ref id="jbmr4737-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0001">
+<string-name name-style="western">
+<surname>Tsai</surname>
+<given-names>JN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uihlein</surname>
+<given-names>AV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Teriparatide and denosumab, alone or combined, in women with postmenopausal osteoporosis: the DATA study randomised trial</article-title>. <source>Lancet</source>. <year>2013</year>;<volume>382</volume>(<issue>9886</issue>):<fpage>50</fpage>‐<lpage>56</lpage>.<pub-id pub-id-type="pmid">23683600</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(13)60856-9</pub-id><pub-id pub-id-type="pmcid">PMC4083737</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0002">
+<string-name name-style="western">
+<surname>Leder</surname>
+<given-names>BZ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsai</surname>
+<given-names>JN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uihlein</surname>
+<given-names>AV</given-names>
+</string-name>, et al. <article-title>Two years of Denosumab and teriparatide administration in postmenopausal women with osteoporosis (the DATA extension study): a randomized controlled trial</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2014</year>;<volume>99</volume>(<issue>5</issue>):<fpage>1694</fpage>‐<lpage>1700</lpage>.<pub-id pub-id-type="pmid">24517156</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/jc.2013-4440</pub-id><pub-id pub-id-type="pmcid">PMC4010689</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0003">
+<string-name name-style="western">
+<surname>Tsai</surname>
+<given-names>JN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uihlein</surname>
+<given-names>AV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burnett‐Bowie</surname>
+<given-names>SM</given-names>
+</string-name>, et al. <article-title>Effects of two years of teriparatide, denosumab, or both on bone microarchitecture and strength (DATA‐HRpQCT study)</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2016</year>;<volume>101</volume>(<issue>5</issue>):<fpage>2023</fpage>‐<lpage>2030</lpage>.<pub-id pub-id-type="pmid">26964731</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/jc.2016-1160</pub-id><pub-id pub-id-type="pmcid">PMC4870854</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0004">
+<string-name name-style="western">
+<surname>Tsai</surname>
+<given-names>JN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uihlein</surname>
+<given-names>AV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burnett‐Bowie</surname>
+<given-names>SA</given-names>
+</string-name>, et al. <article-title>Comparative effects of teriparatide, denosumab, and combination therapy on peripheral compartmental bone density, microarchitecture, and estimated strength: the DATA‐HRpQCT study</article-title>. <source>J Bone Miner Res</source>. <year>2015</year>;<volume>30</volume>(<issue>1</issue>):<fpage>39</fpage>‐<lpage>45</lpage>.<pub-id pub-id-type="pmid">25043459</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jbmr.2315</pub-id><pub-id pub-id-type="pmcid">PMC4396184</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0005">
+<string-name name-style="western">
+<surname>Tsai</surname>
+<given-names>JN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>David</surname>
+<given-names>NL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eastell</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leder</surname>
+<given-names>BZ</given-names>
+</string-name>. <article-title>Combination denosumab and high dose teriparatide for postmenopausal osteoporosis (DATA‐HD): a randomised, controlled phase 4 trial</article-title>. <source>Lancet Diabetes Endocrinol</source>. <year>2019</year>;<volume>7</volume>(<issue>10</issue>):<fpage>767</fpage>‐<lpage>775</lpage>.<pub-id pub-id-type="pmid">31447409</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2213-8587(19)30255-4</pub-id><pub-id pub-id-type="pmcid">PMC6980341</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0006">
+<string-name name-style="western">
+<surname>Leder</surname>
+<given-names>BZ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neer</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wyland</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>HW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burnett‐Bowie</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Finkelstein</surname>
+<given-names>JS</given-names>
+</string-name>. <article-title>Effects of teriparatide treatment and discontinuation in postmenopausal women and eugonadal men with osteoporosis</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2009</year>;<volume>94</volume>(<issue>8</issue>):<fpage>2915</fpage>‐<lpage>2921</lpage>.<pub-id pub-id-type="pmid">19435827</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/jc.2008-2630</pub-id><pub-id pub-id-type="pmcid">PMC2730878</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0007">
+<string-name name-style="western">
+<surname>Miller</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wagman</surname>
+<given-names>RB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peacock</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Effect of denosumab on bone mineral density and biochemical markers of bone turnover: six‐year results of a phase 2 clinical trial</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2011</year>;<volume>96</volume>(<issue>2</issue>):<fpage>394</fpage>‐<lpage>402</lpage>.<pub-id pub-id-type="pmid">21159841</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/jc.2010-1805</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0008">
+<string-name name-style="western">
+<surname>Bone</surname>
+<given-names>HG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bolognese</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yuen</surname>
+<given-names>CK</given-names>
+</string-name>, et al. <article-title>Effects of denosumab treatment and discontinuation on bone mineral density and bone turnover markers in postmenopausal women with low bone mass</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2011</year>;<volume>96</volume>(<issue>4</issue>):<fpage>972</fpage>‐<lpage>980</lpage>.<pub-id pub-id-type="pmid">21289258</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/jc.2010-1502</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0009">
+<string-name name-style="western">
+<surname>Lindsay</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scheele</surname>
+<given-names>WH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neer</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Sustained vertebral fracture risk reduction after withdrawal of teriparatide in postmenopausal women with osteoporosis</article-title>. <source>Arch Intern Med</source>. <year>2004</year>;<volume>164</volume>(<issue>18</issue>):<fpage>2024</fpage>‐<lpage>2030</lpage>.<pub-id pub-id-type="pmid">15477438</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/archinte.164.18.2024</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0010">
+<string-name name-style="western">
+<surname>Napoli</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Langdahl</surname>
+<given-names>BL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ljunggren</surname>
+<given-names>O</given-names>
+</string-name>, et al. <article-title>Effects of teriparatide in patients with osteoporosis in clinical practice: 42‐month results during and after discontinuation of treatment from the European extended Forsteo(R) observational study (ExFOS)</article-title>. <source>Calcif Tissue Int</source>. <year>2018</year>;<volume>103</volume>(<issue>4</issue>):<fpage>359</fpage>‐<lpage>371</lpage>.<pub-id pub-id-type="pmid">29909449</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00223-018-0437-x</pub-id><pub-id pub-id-type="pmcid">PMC6153867</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0011">
+<string-name name-style="western">
+<surname>Prince</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sipos</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hossain</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Sustained nonvertebral fragility fracture risk reduction after discontinuation of teriparatide treatment</article-title>. <source>J Bone Miner Res</source>. <year>2005</year>;<volume>20</volume>(<issue>9</issue>):<fpage>1507</fpage>‐<lpage>1513</lpage>.<pub-id pub-id-type="pmid">16059622</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1359/JBMR.050501</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0012">
+<string-name name-style="western">
+<surname>Cummings</surname>
+<given-names>SR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferrari</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eastell</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Vertebral fractures after discontinuation of denosumab: a post hoc analysis of the randomized placebo‐controlled FREEDOM trial and its extension</article-title>. <source>J Bone Miner Res</source>. <year>2018</year>;<volume>33</volume>(<issue>2</issue>):<fpage>190</fpage>‐<lpage>198</lpage>.<pub-id pub-id-type="pmid">29105841</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jbmr.3337</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0013">
+<string-name name-style="western">
+<surname>Leder</surname>
+<given-names>BZ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsai</surname>
+<given-names>JN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uihlein</surname>
+<given-names>AV</given-names>
+</string-name>, et al. <article-title>Denosumab and teriparatide transitions in postmenopausal osteoporosis (the DATA‐switch study): extension of a randomised controlled trial</article-title>. <source>Lancet</source>. <year>2015</year>;<volume>386</volume>(<issue>9999</issue>):<fpage>1147</fpage>‐<lpage>1155</lpage>.<pub-id pub-id-type="pmid">26144908</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(15)61120-5</pub-id><pub-id pub-id-type="pmcid">PMC4620731</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0014">
+<string-name name-style="western">
+<surname>Rittmaster</surname>
+<given-names>RS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bolognese</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ettinger</surname>
+<given-names>MP</given-names>
+</string-name>, et al. <article-title>Enhancement of bone mass in osteoporotic women with parathyroid hormone followed by alendronate</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2000</year>;<volume>85</volume>(<issue>6</issue>):<fpage>2129</fpage>‐<lpage>2134</lpage>.<pub-id pub-id-type="pmid">10852440</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/jcem.85.6.6614</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0015">
+<string-name name-style="western">
+<surname>Kurland</surname>
+<given-names>ES</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heller</surname>
+<given-names>SL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Diamond</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McMahon</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cosman</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bilezikian</surname>
+<given-names>JP</given-names>
+</string-name>. <article-title>The importance of bisphosphonate therapy in maintaining bone mass in men after therapy with teriparatide [human parathyroid hormone(1‐34)]</article-title>. <source>Osteoporos Int</source>. <year>2004</year>;<volume>15</volume>(<issue>12</issue>):<fpage>992</fpage>‐<lpage>997</lpage>.<pub-id pub-id-type="pmid">15175844</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00198-004-1636-z</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0016">
+<string-name name-style="western">
+<surname>Black</surname>
+<given-names>DM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bilezikian</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ensrud</surname>
+<given-names>KE</given-names>
+</string-name>, et al. <article-title>One year of alendronate after one year of parathyroid hormone (1‐84) for osteoporosis</article-title>. <source>N Engl J Med</source>. <year>2005</year>;<volume>353</volume>(<issue>6</issue>):<fpage>555</fpage>‐<lpage>565</lpage>.<pub-id pub-id-type="pmid">16093464</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMoa050336</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0017">
+<string-name name-style="western">
+<surname>Ebina</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hashimoto</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kashii</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>The effects of switching daily teriparatide to oral bisphosphonates or denosumab in patients with primary osteoporosis</article-title>. <source>J Bone Miner Metab</source>. <year>2017</year>;<volume>35</volume>(<issue>1</issue>):<fpage>91</fpage>‐<lpage>98</lpage>.<pub-id pub-id-type="pmid">26762133</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00774-015-0731-x</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0018">
+<string-name name-style="western">
+<surname>Reid</surname>
+<given-names>IR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Horne</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mihov</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gamble</surname>
+<given-names>GD</given-names>
+</string-name>. <article-title>Bone loss after denosumab: only partial protection with zoledronate</article-title>. <source>Calcif Tissue Int</source>. <year>2017</year>;<volume>101</volume>(<issue>4</issue>):<fpage>371</fpage>‐<lpage>374</lpage>.<pub-id pub-id-type="pmid">28500448</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00223-017-0288-x</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0019">
+<string-name name-style="western">
+<surname>Leder</surname>
+<given-names>BZ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsai</surname>
+<given-names>JN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>LA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Importance of prompt antiresorptive therapy in postmenopausal women discontinuing teriparatide or denosumab: the denosumab and teriparatide follow‐up study (DATA‐follow‐up)</article-title>. <source>Bone</source>. <year>2017</year>;<volume>98</volume>:<fpage>54</fpage>‐<lpage>58</lpage>.<pub-id pub-id-type="pmid">28286299</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bone.2017.03.006</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0020">
+<string-name name-style="western">
+<surname>Lehmann</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aeberli</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Possible protective effect of switching from denosumab to zoledronic acid on vertebral fractures</article-title>. <source>Osteoporos Int</source>. <year>2017</year>;<volume>28</volume>(<issue>10</issue>):<fpage>3067</fpage>‐<lpage>3068</lpage>.<pub-id pub-id-type="pmid">28589418</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00198-017-4108-y</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0021">
+<string-name name-style="western">
+<surname>McClung</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wagman</surname>
+<given-names>RB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miller</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lewiecki</surname>
+<given-names>EM</given-names>
+</string-name>. <article-title>Observations following discontinuation of long‐term denosumab therapy</article-title>. <source>Osteoporos Int</source>. <year>2017</year>;<volume>28</volume>(<issue>5</issue>):<fpage>1723</fpage>‐<lpage>1732</lpage>.<pub-id pub-id-type="pmid">28144701</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00198-017-3919-1</pub-id><pub-id pub-id-type="pmcid">PMC5391373</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0022">
+<string-name name-style="western">
+<surname>Horne</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mihov</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reid</surname>
+<given-names>IR</given-names>
+</string-name>. <article-title>Bone loss after romosozumab/denosumab: effects of bisphosphonates</article-title>. <source>Calcif Tissue Int</source>. <year>2018</year>;<volume>103</volume>(<issue>1</issue>):<fpage>55</fpage>‐<lpage>61</lpage>.<pub-id pub-id-type="pmid">29445836</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00223-018-0404-6</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0023">
+<string-name name-style="western">
+<surname>Horne</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mihov</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reid</surname>
+<given-names>IR</given-names>
+</string-name>. <article-title>Effect of zoledronate on bone loss after romosozumab/denosumab: 2‐year follow‐up</article-title>. <source>Calcif Tissue Int</source>. <year>2019</year>;<volume>105</volume>(<issue>1</issue>):<fpage>107</fpage>‐<lpage>108</lpage>.<pub-id pub-id-type="pmid">31087124</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00223-019-00553-w</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0024">
+<string-name name-style="western">
+<surname>Anastasilakis</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Papapoulos</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polyzos</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Appelman‐Dijkstra</surname>
+<given-names>NM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Makras</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Zoledronate for the prevention of bone loss in women discontinuing denosumab treatment. A prospective 2‐year clinical trial</article-title>. <source>J Bone Miner Res</source>. <year>2019</year>;<volume>34</volume>(<issue>12</issue>):<fpage>2220</fpage>‐<lpage>2228</lpage>.<pub-id pub-id-type="pmid">31433518</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jbmr.3853</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0025">
+<string-name name-style="western">
+<surname>Makras</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Papapoulos</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polyzos</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Appelman‐Dijkstra</surname>
+<given-names>NM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anastasilakis</surname>
+<given-names>AD</given-names>
+</string-name>. <article-title>The three‐year effect of a single zoledronate infusion on bone mineral density and bone turnover markers following denosumab discontinuation in women with postmenopausal osteoporosis</article-title>. <source>Bone</source>. <year>2020</year>;<volume>138</volume>:<fpage>115478</fpage>.<pub-id pub-id-type="pmid">32534221</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bone.2020.115478</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0026">
+<string-name name-style="western">
+<surname>Everts‐Graber</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reichenbach</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ziswiler</surname>
+<given-names>HR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Studer</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lehmann</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>A single infusion of zoledronate in postmenopausal women following denosumab discontinuation results in partial conservation of bone mass gains</article-title>. <source>J Bone Miner Res</source>. <year>2020</year>;<volume>35</volume>(<issue>7</issue>):<fpage>1207</fpage>‐<lpage>1215</lpage>.<pub-id pub-id-type="pmid">31991007</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jbmr.3962</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0027">
+<string-name name-style="western">
+<surname>Kendler</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chines</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clark</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>Bone mineral density after transitioning from denosumab to alendronate</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2020</year>;<volume>105</volume>(<issue>3</issue>):<fpage>e255</fpage>‐<lpage>e264</lpage>.<pub-id pub-id-type="pmid">31665314</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/clinem/dgz095</pub-id><pub-id pub-id-type="pmcid">PMC7112973</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0028">
+<string-name name-style="western">
+<surname>Solling</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harslof</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Langdahl</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Treatment with zoledronate subsequent to denosumab in osteoporosis: a randomized trial</article-title>. <source>J Bone Miner Res</source>. <year>2020</year>;<volume>35</volume>(<issue>10</issue>):<fpage>1858</fpage>‐<lpage>1870</lpage>.<pub-id pub-id-type="pmid">32459005</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jbmr.4098</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0029">
+<string-name name-style="western">
+<surname>Sølling</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harsløf</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Langdahl</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Treatment with zoledronate subsequent to denosumab in osteoporosis: a 2‐year randomized study</article-title>. <source>J Bone Miner Res</source>. <year>2021</year>;<volume>36</volume>(<issue>7</issue>):<fpage>1245</fpage>‐<lpage>1254</lpage>.<pub-id pub-id-type="pmid">33813753</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jbmr.4305</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0030">
+<string-name name-style="western">
+<surname>Ramchand</surname>
+<given-names>SK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>David</surname>
+<given-names>NL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eastell</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsai</surname>
+<given-names>JN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leder</surname>
+<given-names>BZ</given-names>
+</string-name>. <article-title>Efficacy of zoledronic acid in maintaining areal and volumetric bone density after combined denosumab and teriparatide administration: DATA‐HD study extension</article-title>. <source>J Bone Miner Res</source>. <year>2021</year>;<volume>36</volume>(<issue>5</issue>):<fpage>921</fpage>‐<lpage>930</lpage>.<pub-id pub-id-type="pmid">33507574</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jbmr.4259</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0031">
+<string-name name-style="western">
+<surname>Samelson</surname>
+<given-names>EJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Broe</surname>
+<given-names>KE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Cortical and trabecular bone microarchitecture as an independent predictor of incident fracture risk in older women and men in the bone microarchitecture international consortium (BoMIC): a prospective study</article-title>. <source>Lancet Diabetes Endocrinol</source>. <year>2019</year>;<volume>7</volume>(<issue>1</issue>):<fpage>34</fpage>‐<lpage>43</lpage>.<pub-id pub-id-type="pmid">30503163</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2213-8587(18)30308-5</pub-id><pub-id pub-id-type="pmcid">PMC6354581</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0032">
+<string-name name-style="western">
+<surname>Black</surname>
+<given-names>DM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steinbuch</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palermo</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>An assessment tool for predicting fracture risk in postmenopausal women</article-title>. <source>Osteoporos Int</source>. <year>2001</year>;<volume>12</volume>(<issue>7</issue>):<fpage>519</fpage>‐<lpage>528</lpage>.<pub-id pub-id-type="pmid">11527048</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s001980170072</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0033">
+<string-name name-style="western">
+<surname>Boutroy</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bouxsein</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Munoz</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Delmas</surname>
+<given-names>PD</given-names>
+</string-name>. <article-title>In vivo assessment of trabecular bone microarchitecture by high‐resolution peripheral quantitative computed tomography</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2005</year>;<volume>90</volume>(<issue>12</issue>):<fpage>6508</fpage>‐<lpage>6515</lpage>.<pub-id pub-id-type="pmid">16189253</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/jc.2005-1258</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0034">
+<string-name name-style="western">
+<surname>Whittier</surname>
+<given-names>DE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boyd</surname>
+<given-names>SK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burghardt</surname>
+<given-names>AJ</given-names>
+</string-name>, et al. <article-title>Guidelines for the assessment of bone density and microarchitecture in vivo using high‐resolution peripheral quantitative computed tomography</article-title>. <source>Osteoporos Int</source>. <year>2020</year>;<volume>31</volume>(<issue>9</issue>):<fpage>1607</fpage>‐<lpage>1627</lpage>.<pub-id pub-id-type="pmid">32458029</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00198-020-05438-5</pub-id><pub-id pub-id-type="pmcid">PMC7429313</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0035">
+<string-name name-style="western">
+<surname>Burghardt</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kazakia</surname>
+<given-names>GJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramachandran</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Link</surname>
+<given-names>TM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Majumdar</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Age‐ and gender‐related differences in the geometric properties and biomechanical significance of intracortical porosity in the distal radius and tibia</article-title>. <source>J Bone Miner Res</source>. <year>2010</year>;<volume>25</volume>(<issue>5</issue>):<fpage>983</fpage>‐<lpage>993</lpage>.<pub-id pub-id-type="pmid">19888900</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1359/jbmr.091104</pub-id><pub-id pub-id-type="pmcid">PMC3153365</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0036">
+<string-name name-style="western">
+<surname>Vilayphiou</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boutroy</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sornay‐Rendu</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Finite element analysis performed on radius and tibia HR‐pQCT images and fragility fractures at all sites in postmenopausal women</article-title>. <source>Bone</source>. <year>2010</year>;<volume>46</volume>(<issue>4</issue>):<fpage>1030</fpage>‐<lpage>1037</lpage>.<pub-id pub-id-type="pmid">20044044</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bone.2009.12.015</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0037">
+<string-name name-style="western">
+<surname>Pistoia</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Rietbergen</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lochmuller</surname>
+<given-names>EM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lill</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eckstein</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ruegsegger</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Estimation of distal radius failure load with micro‐finite element analysis models based on three‐dimensional peripheral quantitative computed tomography images</article-title>. <source>Bone</source>. <year>2002</year>;<volume>30</volume>(<issue>6</issue>):<fpage>842</fpage>‐<lpage>848</lpage>.<pub-id pub-id-type="pmid">12052451</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s8756-3282(02)00736-6</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0038">
+<string-name name-style="western">
+<surname>Mueller</surname>
+<given-names>TL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Christen</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sandercott</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Computational finite element bone mechanics accurately predicts mechanical competence in the human radius of an elderly population</article-title>. <source>Bone</source>. <year>2011</year>;<volume>48</volume>(<issue>6</issue>):<fpage>1232</fpage>‐<lpage>1238</lpage>.<pub-id pub-id-type="pmid">21376150</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bone.2011.02.022</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0039">
+<string-name name-style="western">
+<surname>Miller</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bolognese</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lewiecki</surname>
+<given-names>EM</given-names>
+</string-name>, et al. <article-title>Effect of denosumab on bone density and turnover in postmenopausal women with low bone mass after long‐term continued, discontinued, and restarting of therapy: a randomized blinded phase 2 clinical trial</article-title>. <source>Bone</source>. <year>2008</year>;<volume>43</volume>(<issue>2</issue>):<fpage>222</fpage>‐<lpage>229</lpage>.<pub-id pub-id-type="pmid">18539106</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bone.2008.04.007</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0040">
+<string-name name-style="western">
+<surname>Brown</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dempster</surname>
+<given-names>DW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ding</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>Bone remodeling in postmenopausal women who discontinued denosumab treatment: off‐treatment biopsy study</article-title>. <source>J Bone Miner Res</source>. <year>2011</year>;<volume>26</volume>(<issue>11</issue>):<fpage>2737</fpage>‐<lpage>2744</lpage>.<pub-id pub-id-type="pmid">21735475</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jbmr.448</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0041">
+<string-name name-style="western">
+<surname>Anastasilakis</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polyzos</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gkiomisi</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Denosumab versus zoledronic acid in patients previously treated with zoledronic acid</article-title>. <source>Osteoporos Int</source>. <year>2015</year>;<volume>26</volume>(<issue>10</issue>):<fpage>2521</fpage>‐<lpage>2527</lpage>.<pub-id pub-id-type="pmid">25990355</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00198-015-3174-2</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0042">
+<string-name name-style="western">
+<surname>Miller</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pannacciulli</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>
+<given-names>JP</given-names>
+</string-name>, et al. <article-title>Denosumab or zoledronic acid in postmenopausal women with osteoporosis previously treated with oral bisphosphonates</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2016</year>;<volume>101</volume>(<issue>8</issue>):<fpage>3163</fpage>‐<lpage>3170</lpage>.<pub-id pub-id-type="pmid">27270237</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/jc.2016-1801</pub-id><pub-id pub-id-type="pmcid">PMC4971333</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0043">
+<string-name name-style="western">
+<surname>Zebaze</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ghasem‐Zadeh</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bohte</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Intracortical remodelling and porosity in the distal radius and post‐mortem femurs of women: a cross‐sectional study</article-title>. <source>Lancet</source>. <year>2010</year>;<volume>375</volume>(<issue>9727</issue>):<fpage>1729</fpage>‐<lpage>1736</lpage>.<pub-id pub-id-type="pmid">20472174</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(10)60320-0</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0044">
+<string-name name-style="western">
+<surname>Reid</surname>
+<given-names>IR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Horne</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mihov</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>Fracture prevention with zoledronate in older women with osteopenia</article-title>. <source>N Engl J Med</source>. <year>2018</year>;<volume>379</volume>(<issue>25</issue>):<fpage>2407</fpage>‐<lpage>2416</lpage>.<pub-id pub-id-type="pmid">30575489</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMoa1808082</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0045">
+<string-name name-style="western">
+<surname>Bolland</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Horne</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Briggs</surname>
+<given-names>SE</given-names>
+</string-name>, et al. <article-title>Effects of intravenous zoledronate on bone turnover and bone density persist for at least 11 years in HIV‐infected men</article-title>. <source>J Bone Miner Res</source>. <year>2019</year>;<volume>34</volume>(<issue>7</issue>):<fpage>1248</fpage>‐<lpage>1253</lpage>.<pub-id pub-id-type="pmid">30870576</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jbmr.3712</pub-id></mixed-citation></ref><ref id="jbmr4737-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="jbmr4737-cit-0046">
+<string-name name-style="western">
+<surname>Anastasilakis</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Makras</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yavropoulou</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tabacco</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Naciu</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palermo</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Denosumab discontinuation and the rebound phenomenon: a narrative review</article-title>. <source>J Clin Med</source>. <year>2021</year>;<volume>10</volume>(<issue>1</issue>):<elocation-id>152</elocation-id>.<pub-id pub-id-type="pmid">33406802</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jcm10010152</pub-id><pub-id pub-id-type="pmcid">PMC7796169</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

@@ -1,0 +1,673 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="jbmr4705" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Bone Miner Res</journal-id><journal-id journal-id-type="iso-abbrev">J Bone Miner Res</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8610640</journal-id><journal-id journal-id-type="publisher-id">JBMR</journal-id><journal-title-group><journal-title>Journal of Bone and Mineral Research</journal-title></journal-title-group><issn pub-type="ppub">0884-0431</issn><issn pub-type="epub">1523-4681</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10092421</article-id><article-id pub-id-type="pmcid-ver">PMC10092421.1</article-id><article-id pub-id-type="pmcaid">10092421</article-id><article-id pub-id-type="pmcaiid">10092421</article-id><article-id pub-id-type="pmid">36088628</article-id><article-id pub-id-type="doi">10.1002/jbmr.4705</article-id><article-id pub-id-type="publisher-id">JBMR4705</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Articles</subject></subj-group></article-categories><title-group><article-title>Multiple Vertebral Fractures After Denosumab Discontinuation: <styled-content style="fixed-case" toggle="no">FREEDOM</styled-content> and <styled-content style="fixed-case" toggle="no">FREEDOM</styled-content> Extension Trials Additional Post Hoc Analyses</article-title><alt-title alt-title-type="right-running-head">MULTIPLE VERTEBRAL FRACTURES POST‐DENOSUMAB DISCONTINUATION</alt-title><alt-title alt-title-type="left-running-head">Cosman et al.</alt-title></title-group><contrib-group><contrib id="jbmr4705-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Cosman</surname><given-names initials="F">Felicia</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4554-6616</contrib-id><xref rid="jbmr4705-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>felcosman@gmail.com</email></address></contrib><contrib id="jbmr4705-cr-0002" contrib-type="author"><name name-style="western"><surname>Huang</surname><given-names initials="S">Shuang</given-names></name><xref rid="jbmr4705-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jbmr4705-cr-0003" contrib-type="author"><name name-style="western"><surname>McDermott</surname><given-names initials="M">Michele</given-names></name><xref rid="jbmr4705-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jbmr4705-cr-0004" contrib-type="author"><name name-style="western"><surname>Cummings</surname><given-names initials="SR">Steven R.</given-names></name><xref rid="jbmr4705-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib></contrib-group><aff id="jbmr4705-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Division of Endocrinology/Department of Medicine</named-content>
+<institution>Columbia University</institution>
+<city>New York</city>
+<named-content content-type="country-part">NY</named-content>
+<country country="US">USA</country>
+</aff><aff id="jbmr4705-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Amgen Inc.</institution>
+<city>Thousand Oaks</city>
+<named-content content-type="country-part">CA</named-content>
+<country country="US">USA</country>
+</aff><aff id="jbmr4705-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">San Francisco Coordinating Center</named-content>
+<institution>California Pacific Medical Center Research Institute and University of California</institution>
+<city>San Francisco</city>
+<named-content content-type="country-part">CA</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+Address correspondence to: Felicia Cosman, MD, Columbia University College of Physicians and Surgeons, 630 W 168th St, New York, NY 10032, USA. E‐mail: <email>felcosman@gmail.com</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>12</day><month>10</month><year>2022</year></pub-date><pub-date pub-type="ppub"><month>11</month><year>2022</year></pub-date><volume>37</volume><issue seq="90">11</issue><issue-id pub-id-type="pmc-issue-id">433351</issue-id><issue-id pub-id-type="doi">10.1002/jbmr.v37.11</issue-id><fpage>2112</fpage><lpage>2120</lpage><history><date date-type="rev-recd"><day>02</day><month>9</month><year>2022</year></date><date date-type="received"><day>20</day><month>10</month><year>2021</year></date><date date-type="accepted"><day>05</day><month>9</month><year>2022</year></date></history><pub-history><event event-type="pmc-release"><date><day>12</day><month>04</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>13</day><month>04</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-08-08 05:25:18.233"><day>08</day><month>08</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2022 The Authors. <italic toggle="yes">Journal of Bone and Mineral Research</italic> published by Wiley Periodicals LLC on behalf of American Society for Bone and Mineral Research (ASBMR).</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JBMR-37-2112.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JBMR-37-2112.pdf"/><abstract><title>ABSTRACT</title><p>It is uncertain whether the risk of vertebral fracture (VF) and multiple vertebral fractures (MVFs; ≥2 VFs) after denosumab (DMAb) discontinuation is related to treatment duration. A prior analysis of Fracture Reduction Evaluation of Denosumab in Osteoporosis Every 6 Months (FREEDOM) and FREEDOM Extension trials did not find a relationship with DMAb duration and may have underreported MVF incidence because it included women who did not have radiographs. In this post hoc exploratory analysis, the crude incidence and annualized rates of VF and MVF were determined in patients with ≥7 months' follow‐up and ≥1 spine radiograph after discontinuing placebo or DMAb. A multivariate analysis was performed to identify predictors of MVF. Clinical characteristics of patients with ≥4 VFs were explored. This analysis included women who discontinued after placebo (<italic toggle="no">n</italic> = 327) or DMAb either from FREEDOM or FREEDOM Extension (<italic toggle="no">n</italic> = 425). The DMAb discontinuation group was subsequently dichotomized by treatment duration: short‐term (≤3 years; <italic toggle="no">n</italic> = 262) and long‐term (&gt;3 years; <italic toggle="no">n</italic> = 213) treatment. For any VF, exposure‐adjusted annualized rates per 100 patient‐years (95% confidence interval [CI]) were 9.4 (95% CI, 6.4–13.4) for placebo, 6.7 (95% CI, 4.2–10.1) for short‐term DMAb, and 10.7 (95% CI, 7.4–15) for long‐term DMAb. Annualized rates for MVF were 3.6 (95% CI, 1.9–6.3), 2.9 (95% CI, 1.4–5.4), and 7.5 (95% CI, 4.8–11.1), respectively. Annualized rates for ≥4 VFs were 0.59 (95% CI, 0.1–2.1), 0.57 (95% CI, 0.1–2.1), and 3.34 (95% CI, 1.7–6.0), respectively. In a multivariate regression model, DMAb duration was significantly associated with MVF risk (odds ratio 3.0; 95% CI, 1.4–6.5). Of 15 patients with ≥4 VFs, 13 had DMAb exposure (mean ± standard deviation [SD], 4.9 ± 2.2 years). The risk of MVF after DMAb discontinuation increases with increased duration of DMAb treatment. Patients transitioning off DMAb after 3 years may warrant more frequent administration of zoledronic acid or another bisphosphonate to maintain bone turnover and bone mineral density (BMD) and prevent MVF. © 2022 The Authors. <italic toggle="yes">Journal of Bone and Mineral Research</italic> published by Wiley Periodicals LLC on behalf of American Society for Bone and Mineral Research (ASBMR).</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jbmr4705-kwd-0001">OSTEOPOROSIS</kwd><kwd id="jbmr4705-kwd-0002">THERAPEUTICS</kwd><kwd id="jbmr4705-kwd-0003">ANTIRESORPTIVES</kwd><kwd id="jbmr4705-kwd-0004">CLINICAL TRIALS</kwd><kwd id="jbmr4705-kwd-0005">FRACTURE PREVENTION</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>Amgen Inc.
+</institution><institution-id institution-id-type="doi">10.13039/100002429</institution-id></institution-wrap></funding-source></award-group></funding-group><counts><fig-count count="2"/><table-count count="4"/><page-count count="9"/><word-count count="7644"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2022</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.2.7 mode:remove_FC converted:12.04.2023</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="jbmr4705-body-0001"><sec id="jbmr4705-sec-0001"><title>Introduction</title><p>Discontinuation of denosumab (DMAb) results in a rapid increase in the biochemical indices of bone turnover, which exceed baseline values within 9 months and remain elevated for up to 30 months after the last dose of DMAb.<sup>(</sup>
+<xref rid="jbmr4705-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="jbmr4705-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="jbmr4705-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+<sup>)</sup> In association, bone mineral density (BMD) is also lost rapidly and returns to baseline or below baseline levels within 1–2 years.<sup>(</sup>
+<xref rid="jbmr4705-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="jbmr4705-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="jbmr4705-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="jbmr4705-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+<sup>)</sup> The risks of a vertebral fracture (VF) and multiple vertebral fractures (MVFs; defined as ≥2 VFs) also increase rapidly over 6–18 months after the last dose of DMAb.<sup>(</sup>
+<xref rid="jbmr4705-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="jbmr4705-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jbmr4705-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="jbmr4705-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="jbmr4705-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>)</sup> A prior post hoc study of the Fracture Reduction Evaluation of Denosumab in Osteoporosis Every 6 Months (FREEDOM) and FREEDOM Extension trials estimated the risks of new or worsening VF after DMAb discontinuation.<sup>(</sup>
+<xref rid="jbmr4705-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+<sup>)</sup> In that study, the annualized rate of MVF was higher after discontinuing DMAb (4.2%) compared with discontinuing placebo (Pbo; 3.2%). Furthermore, of the women who had any VF, the proportion who developed MVF was higher in those who discontinued DMAb versus Pbo (61% versus 39%).</p><p>Several lines of evidence suggest that a longer DMAb duration is associated with a higher rebound bone turnover and higher bone loss after discontinuation.<sup>(</sup>
+<xref rid="jbmr4705-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="jbmr4705-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="jbmr4705-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="jbmr4705-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="jbmr4705-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="jbmr4705-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+<sup>)</sup> Longer DMAb treatment duration is associated with greater bone loss even when bisphosphonate treatment is administered at the time of discontinuation.<sup>(</sup>
+<xref rid="jbmr4705-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="jbmr4705-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="jbmr4705-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+<sup>)</sup> Furthermore, a longer duration of DMAb treatment has been associated with a higher number<sup>(</sup>
+<xref rid="jbmr4705-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="jbmr4705-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+<sup>)</sup> and earlier development<sup>(</sup>
+<xref rid="jbmr4705-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+<sup>)</sup> of MVFs. After a comprehensive review of these findings, a recent European position statement recommended a more intensive strategy after DMAb discontinuation in patients who have had DMAb treatment beyond 2.5 years.<sup>(</sup>
+<xref rid="jbmr4705-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+<sup>)</sup>
+</p><p>The prior post hoc study of the FREEDOM and FREEDOM Extension trials did not find a relationship between DMAb treatment duration and risk of VF or MVF after DMAb discontinuation.<sup>(</sup>
+<xref rid="jbmr4705-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+<sup>)</sup> A major limitation of this analysis was that follow‐up radiographs were not available for the majority of patients who discontinued DMAb in the extension trial. Most VFs do not produce clearly defined symptoms at the time of the event.<sup>(</sup>
+<xref rid="jbmr4705-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>)</sup> In fact, the vast majority of the radiographs (&gt;97%) taken after discontinuation of medication were obtained at routine scheduled appointments, and not for intercurrent back pain or any other clinical VF symptomatology. In the prior analysis, those women who did not undergo radiographic examination were assumed to have no VF. Therefore, the calculated fracture rates based on the results from this larger group of women without available radiographs are likely to underestimate the risk of VF and MVF.</p><p>The current post hoc analyses aimed to evaluate the rates of VF and MVF in women for whom radiographs were available and to evaluate more comprehensively the impact of DMAb treatment duration as a predictor of VF or MVF after treatment discontinuation. Another objective of these analyses was to determine if there were any clear clinical characteristics, most importantly treatment duration, which could predict the risk of ≥4 VFs. This latter category of fractures was also predefined in the prior analysis; however, treatment duration was not analyzed in that subgroup of women.</p></sec><sec id="jbmr4705-sec-0002"><title>Patients and Methods</title><sec id="jbmr4705-sec-0003"><title>Study design and patients</title><p>The study designs of the FREEDOM trial (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:clinical-trial" xlink:href="NCT00089791">NCT00089791</ext-link>) and its open‐label extension (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:clinical-trial" xlink:href="NCT00523341">NCT00523341</ext-link>) have been published previously.<sup>(</sup>
+<xref rid="jbmr4705-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="jbmr4705-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+<sup>)</sup> The original post hoc analysis of risk of VF and MVF after DMAb discontinuation included women enrolled in FREEDOM and FREEDOM Extension trials who had received at least two doses of DMAb or Pbo and subsequently discontinued treatment but presented for at least one appointment 7 or more months after the last administered dose.<sup>(</sup>
+<xref rid="jbmr4705-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+<sup>)</sup> The off‐treatment follow‐up period began 7 months after the last dose. In the current analyses, we assessed women who met the criteria for the original post hoc analysis and who also had at least one spine radiograph available after medication discontinuation. The protocol from the FREEDOM and FREEDOM Extension studies specified that radiographs be obtained at years 1, 2, 3, 5, 6, 8, and 10. All participants considered in the analyses here had at least one radiograph after treatment discontinuation and results were compared with the last on‐treatment radiograph; patients who discontinued DMAb were dichotomized into short‐term (≤3 years) or long‐term (&gt;3 years) groups based on the duration of DMAb treatment in the FREEDOM and FREEDOM Extension trials. A longer mean interval between radiographs was observed for the &gt;3 years DMAb group as no radiographs were obtained at years 4, 7, and 9. In the DMAb Discontinuation group, the median (Q1, Q3) intervals between the last on‐treatment radiograph and first off‐treatment radiograph were 12.1 (11.6, 13.4) months for the ≤3 years DMAb cohort and 24.0 (19.2, 24.9) months for the &gt;3 years DMAb cohort; for the Pbo Discontinuation group, the median (Q1, Q3) interval between the last on‐treatment and first off‐treatment radiographs was 12.0 (11.7, 12.4) months.</p><p>We defined prevalent and incident fractures as per the original FREEDOM and FREEDOM Extension trials and the prior analysis by Cummings and colleagues<sup>(</sup>
+<xref rid="jbmr4705-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jbmr4705-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+<sup>)</sup> and Bone and colleagues<sup>(</sup>
+<xref rid="jbmr4705-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+<sup>)</sup> Prevalent fracture of a vertebral body was defined as at least a semiquantitative grade 1 fracture at baseline. Prevalent fractures were reported for the cohorts considered here at both the FREEDOM baseline and at the time of treatment discontinuation. An incident off‐treatment VF was defined as a semiquantitative grade 1 increase compared to that vertebra at the time of treatment discontinuation for any vertebra between T<sub>4</sub> through L<sub>4</sub> (inclusive). This included vertebrae originally classified as normal (grade 0; new fractures) and vertebrae with at least a grade higher fracture than baseline (worsening fractures). We defined MVFs after treatment discontinuation as at least two new and/or worsening VFs during the follow‐up period. We defined incident ≥4 VFs as at least four new and/or worsening VFs during the follow‐up period.</p></sec><sec id="jbmr4705-sec-0004"><title>Statistical analyses</title><p>All analyses were conducted using SAS version 9.4 (SAS Institute, Cary, NC, USA). Crude incidence and annualized exposure‐adjusted rates of any VF and MVF were determined in women who had available spine radiographs. A multivariate logistic regression analysis was performed to identify predictors of MVF. Potential predictors of off‐treatment VF and MVF were included in multiple logistic regression models with stepwise selection procedure as reported.<sup>(</sup>
+<xref rid="jbmr4705-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+<sup>)</sup> The treatment group was included at all steps. Covariates considered included factors from FREEDOM baseline, factors associated with treatment during FREEDOM/FREEDOM Extension, and factors assessed after treatment discontinuation. The covariates from FREEDOM baseline included were prevalent VF; prior nonvertebral fracture; age; body mass index; and <italic toggle="yes">T</italic>‐scores at the lumbar spine (LS), total hip (TH), and femoral neck (FN). Covariates associated with treatment during FREEDOM/FREEDOM Extension included treatment duration; bisphosphonate use before or during FREEDOM; annualized on‐treatment TH and FN BMD percentage change; incident VF; and incident nonvertebral fracture. The covariates assessed after treatment discontinuation included age at treatment discontinuation, prevalent VF at treatment discontinuation (which included baseline VF and incident VF during FREEDOM and FREEDOM Extension), off‐treatment follow‐up duration, use of postdiscontinuation osteoporosis therapy if initiated prior to the off‐treatment VF, and annualized off‐treatment TH and FN BMD percentage change between last on‐treatment and last off‐treatment BMD measurement, if available.</p><p>Clinical characteristics of patients with ≥4 VFs were evaluated, including baseline age and prevalent VF at entry into FREEDOM, treatment duration, prevalent VF at treatment discontinuation, glucocorticoid use while on treatment, and glucocorticoid use after treatment discontinuation.</p></sec></sec><sec sec-type="results" id="jbmr4705-sec-0005"><title>Results</title><sec id="jbmr4705-sec-0006"><title>Patient disposition and characteristics</title><p>Figure <xref rid="jbmr4705-fig-0001" ref-type="fig">1</xref> shows the derivation of patients included in these analyses; the total number of patients who discontinued from Pbo was 470, and the total number who discontinued DMAb was 327 during the FREEDOM trial and 678 from the FREEDOM Extension. Of those patients, 143 from the Pbo group did not have an X‐ray after treatment discontinuation and were excluded from these analyses; 122 patients who discontinued DMAb during the FREEDOM trial and 408 who discontinued during the FREEDOM Extension study were excluded as they did not have an X‐ray. The remaining subgroups who did have an X‐ray included 327 patients who discontinued Pbo (hereafter referred to as the “Pbo Discontinuation” group), and a total of 475 patients who discontinued DMAb (referred to hereafter as the “DMAb Discontinuation” group). We subsequently dichotomized the 475 women from the DMAb Discontinuation group into those who discontinued after short‐term DMAb use (≤3 years treatment; <italic toggle="yes">n</italic> = 262) and those who discontinued after long‐term DMAb use (&gt;3 years treatment; <italic toggle="yes">n</italic> = 213).</p><fig position="float" fig-type="Fig." id="jbmr4705-fig-0001" orientation="portrait"><label>Fig. 1</label><caption><p>Patient disposition. Flow diagram shows disposition of patients from FREEDOM or its Extension through treatment discontinuation and follow‐up. The off‐treatment follow‐up period begins from the last dose plus 7 months through the end of study. DMAb = denosumab; EXT = extension; FU = follow‐up; Pbo = placebo.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JBMR-37-2112-g002.jpg"/></fig><p>In Table <xref rid="jbmr4705-tbl-0001" ref-type="table">1</xref>, the term “FREEDOM baseline characteristics” refers to characteristics of the participants at the time of enrollment into the original FREEDOM trial. In the lower half of Table <xref rid="jbmr4705-tbl-0001" ref-type="table">1</xref>, the characteristics of study participants at the time of DMAb or Pbo discontinuation are presented. Table <xref rid="jbmr4705-tbl-0001" ref-type="table">1</xref> compares the characteristics of Pbo Discontinuation participants who had X‐rays available after treatment discontinuation with those who were excluded because X‐rays were not available, both regarding baseline characteristics at entry into FREEDOM and characteristics at the time of treatment discontinuation. Table <xref rid="jbmr4705-tbl-0001" ref-type="table">1</xref> also compares the characteristics of DMAb Discontinuation participants who had radiographs available after treatment discontinuation with those who were excluded because X‐rays were not available, both regarding baseline characteristics at entry into FREEDOM and characteristics at the time of treatment discontinuation.</p><table-wrap position="float" id="jbmr4705-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Characteristics of Patients at FREEDOM Baseline and at the Time of Discontinuation</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th style="border-bottom:solid 1px #000000" align="left" valign="bottom" rowspan="1" colspan="1"/><th colspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" rowspan="1">No off‐treatment X‐ray<xref rid="jbmr4705-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th><th colspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" rowspan="1">With off‐treatment X‐ray<xref rid="jbmr4705-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Characteristic</th><th align="left" valign="bottom" rowspan="1" colspan="1">Pbo Discontinuation group (<italic toggle="yes">n</italic> = 143)</th><th align="left" valign="bottom" rowspan="1" colspan="1">DMAb Discontinuation group (<italic toggle="yes">n</italic> = 530)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Pbo Discontinuation group (<italic toggle="yes">n</italic> = 327)</th><th align="left" valign="bottom" rowspan="1" colspan="1">DMAb Discontinuation group (<italic toggle="yes">n</italic> = 475)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>Characteristics of patients at FREEDOM baseline</bold>
+</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Age at baseline (years)</td><td align="left" valign="top" rowspan="1" colspan="1">73.7 ± 5.3</td><td align="left" valign="top" rowspan="1" colspan="1">73.9 ± 5.2<xref rid="jbmr4705-note-0007" ref-type="table-fn">*</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">72.7 ± 5.1</td><td align="left" valign="top" rowspan="1" colspan="1">71.9 ± 4.8</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Baseline vertebral fracture (%)<xref rid="jbmr4705-note-0004" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">25.2</td><td align="left" valign="top" rowspan="1" colspan="1">24.2</td><td align="left" valign="top" rowspan="1" colspan="1">26.3</td><td align="left" valign="top" rowspan="1" colspan="1">24.4</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Baseline lumbar spine <italic toggle="yes">T</italic>‐score</td><td align="left" valign="top" rowspan="1" colspan="1">−2.9 ± 0.8</td><td align="left" valign="top" rowspan="1" colspan="1">−2.8 ± 0.7</td><td align="left" valign="top" rowspan="1" colspan="1">−2.8 ± 0.7</td><td align="left" valign="top" rowspan="1" colspan="1">−2.8 ± 0.7</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Baseline total hip <italic toggle="yes">T</italic>‐score</td><td align="left" valign="top" rowspan="1" colspan="1">−2.0 ± 0.8</td><td align="left" valign="top" rowspan="1" colspan="1">−2.0 ± 0.8<xref rid="jbmr4705-note-0007" ref-type="table-fn">*</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">−2.1 ± 0.9</td><td align="left" valign="top" rowspan="1" colspan="1">−1.9 ± 0.8</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>Characteristics of patients at discontinuation</bold>
+</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Overall treatment duration (months), median (IQR)</td><td align="left" valign="top" rowspan="1" colspan="1">19.8 (13.4, 25.4)</td><td align="left" valign="top" rowspan="1" colspan="1">49.8 (26.3, 73.4)</td><td align="left" valign="top" rowspan="1" colspan="1">19.8 (18.7, 30.7)</td><td align="left" valign="top" rowspan="1" colspan="1">31.2 (19.4, 70.0)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Age at discontinuation (years)</td><td align="left" valign="top" rowspan="1" colspan="1">75.5 ± 5.4</td><td align="left" valign="top" rowspan="1" colspan="1">79.4 ± 5.6<xref rid="jbmr4705-note-0007" ref-type="table-fn">*</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">74.6 ± 5.1</td><td align="left" valign="top" rowspan="1" colspan="1">76.4 ± 5.3</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Prevalent vertebral fracture at discontinuation (%)<xref rid="jbmr4705-note-0005" ref-type="table-fn">
+<sup>c</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">26.6</td><td align="left" valign="top" rowspan="1" colspan="1">28.9</td><td align="left" valign="top" rowspan="1" colspan="1">35.8<xref rid="jbmr4705-note-0007" ref-type="table-fn">
+<sup>†</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">27.8</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Prevalence of ≥4 vertebral fractures at discontinuation (%)</td><td align="left" valign="top" rowspan="1" colspan="1">0<xref rid="jbmr4705-note-0007" ref-type="table-fn">*</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">0.9<xref rid="jbmr4705-note-0007" ref-type="table-fn">*</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">0.6</td><td align="left" valign="top" rowspan="1" colspan="1">0.1</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Lumbar spine <italic toggle="yes">T</italic>‐score at discontinuation</td><td align="left" valign="top" rowspan="1" colspan="1">−2.9 ± 0.8</td><td align="left" valign="top" rowspan="1" colspan="1">−2.2 ± 0.9</td><td align="left" valign="top" rowspan="1" colspan="1">−2.8 ± 0.8</td><td align="left" valign="top" rowspan="1" colspan="1">−2.3 ± 0.9</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Total hip <italic toggle="yes">T</italic>‐score at discontinuation</td><td align="left" valign="top" rowspan="1" colspan="1">−2.1± 0.8</td><td align="left" valign="top" rowspan="1" colspan="1">−1.7 ± 0.9</td><td align="left" valign="top" rowspan="1" colspan="1">−2.2 ± 0.9</td><td align="left" valign="top" rowspan="1" colspan="1">−1.6 ± 0.9</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Median off‐treatment follow‐up time (months), median (IQR)<xref rid="jbmr4705-note-0006" ref-type="table-fn">
+<sup>d</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1.7 (0.5, 3.6)<xref rid="jbmr4705-note-0007" ref-type="table-fn">*</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1.8 (0.6, 4.6)<xref rid="jbmr4705-note-0007" ref-type="table-fn">*</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">11.5 (5.2, 17.6)</td><td align="left" valign="top" rowspan="1" colspan="1">11.4 (4.5, 23.0)</td></tr></tbody></table><table-wrap-foot id="jbmr4705-ntgp-0001"><fn id="jbmr4705-note-0001"><p>Unless otherwise noted, data are presented as mean ± SD for continuous variables and as % for categorical variables. For <italic toggle="yes">T</italic>‐score at the time of discontinuation, DXA data were taken from the last available DXA before off‐treatment start date.</p></fn><fn id="jbmr4705-note-0002"><p>DMAb = denosumab; IQR = interquartile range; Pbo = placebo; SD = standard deviation.</p></fn><fn id="jbmr4705-note-0003"><label>
+<sup>a</sup>
+</label><p>Patients with ≥7 months of follow‐up after the last dose of Pbo or DMAb.</p></fn><fn id="jbmr4705-note-0004"><label>
+<sup>b</sup>
+</label><p>Vertebral fracture confirmed by radiograph at FREEDOM baseline.</p></fn><fn id="jbmr4705-note-0005"><label>
+<sup>c</sup>
+</label><p>Vertebral fracture confirmed by radiograph any time before treatment discontinuation.</p></fn><fn id="jbmr4705-note-0006"><label>
+<sup>d</sup>B</label><p>eginning at 7 months after the last DMAb/Pbo injection.</p></fn><fn id="jbmr4705-note-0007"><label>*</label><p>
+<italic toggle="yes">p</italic> value &lt;0.05 (<sup>†</sup>
+<italic toggle="yes">p</italic> = 0.0518) between corresponding group (Pbo Discontinued without X‐ray versus with X‐ray; DMAb Discontinued without X‐ray versus with X‐ray) based on two‐sample <italic toggle="yes">t</italic> tests (for continuous variables) or Pearson chi‐square tests (for categorical variables) comparing patients with off‐treatment X‐ray to patients without off‐treatment X‐ray within each treatment group. Fisher's exact test was used for estimating the prevalence of ≥4 vertebral fractures during the on‐treatment period due to the low number of events.</p></fn></table-wrap-foot></table-wrap></sec><sec id="jbmr4705-sec-0007"><title>Comparison of Pbo discontinuation groups with and without off‐treatment X‐rays and DMAb discontinuation groups with and without off‐treatment X‐rays</title><p>When comparing baseline characteristics of participants who discontinued Pbo and did not have an X‐ray after treatment discontinuation with those who did have an X‐ray and were thus included in the analyses here, age, VF prevalence, and LS and TH <italic toggle="yes">T</italic>‐scores were not different between the respective Pbo populations. The DMAb Discontinuation participants without an X‐ray were on average older (73.9 versus 71.9 years old) and had a lower TH <italic toggle="yes">T</italic>‐score (−2.0 versus −1.9) than the DMAb Discontinuation participants who did have an X‐ray.</p><p>For comparisons of characteristics at the time of treatment discontinuation (lower half of Table <xref rid="jbmr4705-tbl-0001" ref-type="table">1</xref>), there were no significant differences between Pbo Discontinuation patients who had an X‐ray versus Pbo Discontinuation patients who were excluded because they did not have an X‐ray, although VF prevalence was higher (35.8% in the Pbo Discontinuation group with an X‐ray versus 26.6% in the Pbo Discontinuation group without X‐ray; <italic toggle="yes">p</italic> = 0.0518). Very few patients in any of the cohorts had ≥4 VFs at the time of treatment discontinuation; however, the prevalence was slightly higher in the Pbo Discontinuation cohort with an X‐ray (0.6%) versus those without (0%). The prevalence of ≥4 VFs was also slightly lower in the DMAb Discontinuation cohort with an X‐ray (0.1%) versus those without an X‐ray (0.9%). Furthermore, DMAb Discontinuation patients who did not have an X‐ray were older (79.4 versus 76.4 years old) and had a slightly lower TH <italic toggle="yes">T</italic>‐score (−1.7 versus −1.6) than the DMAb Discontinuation group with X‐rays included here.</p></sec><sec id="jbmr4705-sec-0008"><title>Comparison of Pbo and DMAb discontinuation cohorts with off‐treatment X‐rays</title><p>When comparing the two Discontinuation cohorts with available X‐rays that were included in these analyses, the Pbo Discontinuation group was slightly older and had a slightly lower TH BMD than the DMAb Discontinuation Group at FREEDOM baseline (<italic toggle="yes">p</italic> &lt; 0.05 for both).</p><p>When comparing the two discontinuation cohorts analyzed here at the time of treatment discontinuation, there were significant differences, as expected, based on treatment assignment: the DMAb Discontinuation group was slightly older, and had longer mean treatment duration, lower mean VF prevalence, and higher mean BMD levels at both the spine and hip compared with the Pbo Discontinuation group (<italic toggle="yes">p</italic> &lt; 0.05 for all except prevalence of ≥4 VFs at discontinuation).</p><p>The median off‐treatment follow‐up period (beginning 7 months after the last dose) was similar between the DMAb Discontinuation and Pbo Discontinuation groups, with X‐rays 11.5 months after DMAb discontinuation and 11.4 months after Pbo discontinuation. These treatment periods were much longer than those seen in the discontinuation cohorts without X‐rays, where follow‐up periods were &lt;2 months in both discontinuation cohorts.</p></sec><sec id="jbmr4705-sec-0009"><title>Comparison of discontinuation cohorts included in the analysis versus the full FREEDOM population</title><p>The baseline FREEDOM characteristics of the two cohorts included in the analyses here were also compared with the baseline FREEDOM characteristics of the rest of the FREEDOM population (<italic toggle="yes">N</italic> = 7006; Table <xref rid="jbmr4705-supitem-0001" ref-type="supplementary-material">S1</xref>). In the remainder of the FREEDOM population, the mean age was 72 years, VF prevalence was 23.5%, and mean LS and TH <italic toggle="yes">T</italic>‐scores were −2.8 and −1.9, respectively. There were no significant differences between the remaining FREEDOM population and the Pbo Discontinuation and DMAb Discontinuation groups included in these analyses, except that the Pbo Discontinuation group had a slightly lower baseline TH <italic toggle="yes">T</italic>‐score (−2.1; <italic toggle="yes">p</italic> &lt; 0.05).</p></sec><sec id="jbmr4705-sec-0010"><title>Comparison of short‐term and long‐term DMAb discontinuation groups</title><p>Table <xref rid="jbmr4705-tbl-0002" ref-type="table">2</xref> presents patient characteristics for the DMAb Discontinuation group after dichotomizing by treatment duration. At FREEDOM baseline, the short‐term DMAb group was 1 year older than the long‐term DMAb group (72.4 versus 71.3 years, respectively; <italic toggle="yes">p</italic> &lt; 0.05) but there were no other significant differences. Consistent with the pre‐planned dichotomous grouping, the median DMAb treatment duration was 19.8 months for the ≤3‐year (short‐term) treatment cohort and 67.7 months for the &gt;3‐year (long‐term) treatment cohort.</p><table-wrap position="float" id="jbmr4705-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Characteristics of DMAb Discontinuation Participants with X‐rays at FREEDOM Baseline and at the Time of Treatment Discontinuation Dichotomized by DMAb Duration ≤3 years versus &gt;3 years</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="char" char=" (" span="1"/><col align="char" char=" (" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th style="border-bottom:solid 1px #000000" align="left" valign="bottom" rowspan="1" colspan="1"/><th colspan="2" style="border-bottom:solid 1px #000000" align="char" valign="bottom" rowspan="1">DMAb Discontinuation group<xref rid="jbmr4705-note-0011" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Characteristic</th><th align="char" valign="bottom" rowspan="1" colspan="1">DMAb duration ≤3 years (<italic toggle="yes">n</italic> = 262)</th><th align="char" valign="bottom" rowspan="1" colspan="1">DMAb duration &gt;3 years (<italic toggle="yes">n</italic> = 213)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>Characteristics of patients at FREEDOM baseline</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Age at baseline (years)</td><td align="char" valign="top" rowspan="1" colspan="1">72.4 ± 5.0<xref rid="jbmr4705-note-0015" ref-type="table-fn">*</xref>
+</td><td align="char" valign="top" rowspan="1" colspan="1">71.3 ± 4.4</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Baseline vertebral fracture (%)<xref rid="jbmr4705-note-0012" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="char" valign="top" rowspan="1" colspan="1">24.0</td><td align="char" valign="top" rowspan="1" colspan="1">24.9</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Baseline lumbar spine <italic toggle="yes">T</italic>‐score</td><td align="char" valign="top" rowspan="1" colspan="1">−2.8 ± 0.7</td><td align="char" valign="top" rowspan="1" colspan="1">−2.8 ± 0.6</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Baseline total hip <italic toggle="yes">T</italic>‐score</td><td align="char" valign="top" rowspan="1" colspan="1">−1.9 ± 0.8</td><td align="char" valign="top" rowspan="1" colspan="1">−1.8 ± 0.9</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>Characteristics of patients at discontinuation</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Overall treatment duration (months), median (IQR)</td><td align="char" valign="top" rowspan="1" colspan="1">19.8 (18.2, 25.6)<xref rid="jbmr4705-note-0015" ref-type="table-fn">*</xref>
+</td><td align="char" valign="top" rowspan="1" colspan="1">67.7 (55.1, 85.4)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Age at discontinuation (years)</td><td align="char" valign="top" rowspan="1" colspan="1">74.9 ± 5.0<xref rid="jbmr4705-note-0015" ref-type="table-fn">*</xref>
+</td><td align="char" valign="top" rowspan="1" colspan="1">78.3 ± 4.9</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Prevalent vertebral fracture at discontinuation (%)<xref rid="jbmr4705-note-0013" ref-type="table-fn">
+<sup>c</sup>
+</xref>
+</td><td align="char" valign="top" rowspan="1" colspan="1">27.9</td><td align="char" valign="top" rowspan="1" colspan="1">27.7</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Prevalence of ≥4 vertebral fractures at discontinuation (%)</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0.5</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Lumbar spine <italic toggle="yes">T</italic>‐score at discontinuation</td><td align="char" valign="top" rowspan="1" colspan="1">−2.6 ± 0.8<xref rid="jbmr4705-note-0015" ref-type="table-fn">*</xref>
+</td><td align="char" valign="top" rowspan="1" colspan="1">−1.9 ± 0.9</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Total hip <italic toggle="yes">T</italic>‐score at discontinuation</td><td align="char" valign="top" rowspan="1" colspan="1">−1.7 ± 0.9<xref rid="jbmr4705-note-0015" ref-type="table-fn">*</xref>
+</td><td align="char" valign="top" rowspan="1" colspan="1">−1.4 ± 0.9</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Median off‐treatment follow‐up time (months), median (IQR)<xref rid="jbmr4705-note-0014" ref-type="table-fn">
+<sup>d</sup>
+</xref>
+</td><td align="char" valign="top" rowspan="1" colspan="1">14.0 (5.0, 22.2)<xref rid="jbmr4705-note-0015" ref-type="table-fn">*</xref>
+</td><td align="char" valign="top" rowspan="1" colspan="1">9.3 (2.2, 32.1)</td></tr></tbody></table><table-wrap-foot id="jbmr4705-ntgp-0002"><fn id="jbmr4705-note-0008"><p>Unless otherwise noted, data are presented as mean ± SD for continuous variables and as % for categorical variables.</p></fn><fn id="jbmr4705-note-0009"><p>DXA data were taken from the last available DXA before off‐treatment period start date.</p></fn><fn id="jbmr4705-note-0010"><p>DMAb = denosumab; IQR = interquartile range; SD = standard deviation.</p></fn><fn id="jbmr4705-note-0011"><label>
+<sup>a</sup>
+</label><p>Patients who discontinued DMAb in FREEDOM or Extension with ≥7 months of follow‐up after the last dose of DMAb and ≥1 spine X‐ray.</p></fn><fn id="jbmr4705-note-0012"><label>
+<sup>b</sup>
+</label><p>Vertebral fracture confirmed by radiograph at FREEDOM baseline.</p></fn><fn id="jbmr4705-note-0013"><label>
+<sup>c</sup>
+</label><p>Vertebral fracture confirmed by radiograph any time before treatment discontinuation.</p></fn><fn id="jbmr4705-note-0014"><label>
+<sup>d</sup>
+</label><p>Beginning at 7 months after the last DMAb injection.</p></fn><fn id="jbmr4705-note-0015"><label>*</label><p>
+<italic toggle="yes">p</italic> value &lt; 0.05 based on two‐sample <italic toggle="yes">t</italic> tests (for continuous variables) or Pearson chi‐square tests (for categorical variables) comparing the <bold>≤</bold>3‐year group to the &gt;3‐year group. Fisher's exact test was used for estimating the prevalence of ≥4 vertebral fractures during the on‐treatment period due to the low number of events.</p></fn></table-wrap-foot></table-wrap><p>At the time of discontinuation, long‐term DMAb discontinuers were older and had higher LS and TH BMD levels (<italic toggle="yes">p</italic> &lt; 0.05), consistent with the longer course of DMAb treatment prior to discontinuation. Also, at treatment discontinuation, VF prevalence was similar in the short‐term and long‐term DMAb Discontinuation groups and prevalence of ≥4 VFs was similarly very low. Median follow‐up periods after discontinuation were slightly longer in the short‐term DMAb Discontinuation group.</p></sec><sec id="jbmr4705-sec-0011"><title>Crude incidence and exposure‐adjusted annualized rates of VF, MVF, and ≥4 VFs in the Pbo discontinuation and DMAb discontinuation groups</title><p>VF rates were higher than those reported in the prior analysis.<sup>(</sup>
+<xref rid="jbmr4705-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+<sup>)</sup> For any VF, the crude incidence was 9.5% after Pbo and 11.8% after DMAb discontinuation (Table <xref rid="jbmr4705-tbl-0003" ref-type="table">3</xref>). For MVF, the crude incidence was 3.7% after Pbo and 7.2% after DMAb discontinuation. In both the original and the current analysis, the proportion of total VF that was MVF was higher after stopping DMAb (61%) compared with the proportion observed after stopping Pbo (about 39%).<sup>(</sup>
+<xref rid="jbmr4705-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+<sup>)</sup> The incidence of women with ≥4 VFs was 0.6% after Pbo discontinuation and 2.7% after DMAb discontinuation.</p><table-wrap position="float" id="jbmr4705-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Crude Incidence and Exposure‐Adjusted Annualized Rates of VF, MVF, and ≥4 VFs in the Pbo and DMAb Discontinuation Groups</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="char" char=" (" span="1"/><col align="char" char=" (" span="1"/><col align="char" char=" (" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th style="border-bottom:solid 1px #000000" align="left" valign="bottom" rowspan="1" colspan="1"/><th colspan="2" style="border-bottom:solid 1px #000000" align="char" valign="bottom" rowspan="1">Pbo Discontinuation group (<italic toggle="yes">N</italic> = 327)</th><th colspan="2" style="border-bottom:solid 1px #000000" align="char" valign="bottom" rowspan="1">DMAb Discontinuation group (<italic toggle="yes">N</italic> = 475)</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Parameter</th><th align="char" valign="bottom" rowspan="1" colspan="1">Crude incidence <italic toggle="yes">n</italic> (%)</th><th align="char" valign="bottom" rowspan="1" colspan="1">Exposure‐adjusted rate per 100 patient‐years (95% CI)</th><th align="char" valign="bottom" rowspan="1" colspan="1">Crude incidence <italic toggle="yes">n</italic> (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Exposure‐adjusted rate per 100 patient‐years (95% CI)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Vertebral fracture</td><td align="char" valign="top" rowspan="1" colspan="1">31 (9.5)</td><td align="char" valign="top" rowspan="1" colspan="1">9.4 (6.4–13.4)</td><td align="char" valign="top" rowspan="1" colspan="1">56 (11.8)</td><td align="center" valign="top" rowspan="1" colspan="1">8.7 (6.5–11.2)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Multiple vertebral fracture</td><td align="char" valign="top" rowspan="1" colspan="1">12 (3.7)</td><td align="char" valign="top" rowspan="1" colspan="1">3.6 (1.9–6.3)</td><td align="char" valign="top" rowspan="1" colspan="1">34 (7.2)</td><td align="center" valign="top" rowspan="1" colspan="1">5.1 (3.6–7.2)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">≥4 Vertebral fractures</td><td align="char" valign="top" rowspan="1" colspan="1">2 (0.6)</td><td align="char" valign="top" rowspan="1" colspan="1">0.6 (0.1–2.1)</td><td align="char" valign="top" rowspan="1" colspan="1">13 (2.7)</td><td align="center" valign="top" rowspan="1" colspan="1">1.9 (1.0–3.3)</td></tr></tbody></table><table-wrap-foot id="jbmr4705-ntgp-0003"><fn id="jbmr4705-note-0016"><p>CI = confidence interval; DMAb = denosumab; MVF = multiple vertebral fracture; <italic toggle="yes">n</italic> = number of patients with fracture; <italic toggle="yes">N</italic> = total number of patients; Pbo = placebo; VF = vertebral fracture.</p></fn></table-wrap-foot></table-wrap><p>Annualized rates for any VF (per 100 patient‐years; 95% confidence interval [CI]) were 9.4 (95% CI, 6.4–13.4) after Pbo and 8.7 (95% CI, 6.5–11.2) after DMAb discontinuation. Annualized rates for MVF were 3.6 (95% CI, 1.9–6.3) after Pbo and 5.1 (95% CI, 3.6–7.2) after DMAb discontinuation. Annualized rates for ≥4 VFs were 0.6 (95% CI, 0.1–2.1) after Pbo and 1.9 (95% CI, 1.0–3.3) after DMAb discontinuation.</p></sec><sec id="jbmr4705-sec-0012"><title>Crude incidence and exposure‐adjusted annualized rates of VF, MVF, and ≥4 VFs with DMAb discontinuation group categorized by duration ≤3 years versus &gt;3 years and by crossover versus continuous groups</title><p>In the DMAb Discontinuation group, the incidence of any VF in women who received short‐term DMAb was similar to those who received Pbo (8.4% and 9.5%, respectively); however, women who had received long‐term DMAb had a higher incidence of VF (16.0%). For MVF, in the DMAb Discontinuation group, the incidence again appeared similar between short‐term DMAb and Pbo Discontinuation groups (3.8% and 3.7%, respectively) but was greater with long‐term DMAb treatment (11.3%). This was also true for risk of ≥4 VFs; 11 of 15 of these occurred in women after long‐term DMAb exposure (incidence 5.2% after long‐term treatment).</p><p>As shown in Fig. <xref rid="jbmr4705-fig-0002" ref-type="fig">2<italic toggle="yes">A</italic>
+</xref>, estimated annualized rates (per 100 person‐years; 95% CI) for any VF were higher after more than 3 years of DMAb (10.7; 95% CI, 7.4–15.0) than for short‐term treatment (6.7; 95% CI, 4.2–10.1). Short‐term treatment did not increase MVF rates more than Pbo (3.0 [95% CI, 1.4–5.4] for short‐term treatment versus 3.6 [95% CI, 1.9–6.3] for Pbo), but treatment beyond 3 years was associated with an approximate doubling of the rate (7.5; 95% CI, 4.8–11.1) (Fig. <xref rid="jbmr4705-fig-0002" ref-type="fig">2<italic toggle="yes">B</italic>
+</xref>). The rate of occurrence of ≥4 VFs was 0.59 (95% CI, 0.1–2.1) after Pbo, 0.57 (95% CI, 0.1–2.1) after short‐term DMAb, and 3.34 (95% CI, 1.7–6.0) after long‐term DMAb exposure (Fig. <xref rid="jbmr4705-fig-0002" ref-type="fig">2<italic toggle="yes">C</italic>
+</xref>).</p><fig position="float" fig-type="Fig." id="jbmr4705-fig-0002" orientation="portrait"><label>Fig. 2</label><caption><p>Exposure‐adjusted annualized rates of (<italic toggle="yes">A</italic>) any vertebral fracture, (<italic toggle="yes">B</italic>) multiple vertebral fractures, and (<italic toggle="yes">C</italic>) ≥4 vertebral fractures in Pbo and DMAb Discontinuation groups categorized by duration ≤3 years versus &gt;3 years. Bar graphs show exposure‐adjusted annualized rates (per 100 patient‐years) of any vertebral fracture, multiple vertebral fractures, and ≥4 vertebral fractures in Pbo Discontinuation (<italic toggle="yes">n</italic> = 327), DMAb Discontinuation ≤3 years (<italic toggle="yes">n</italic> = 262), and DMAb Discontinuation &gt;3 years (<italic toggle="yes">n</italic> = 213) groups. Number in parentheses represents the number of patients with fracture. DMAb = denosumab; Pbo = placebo.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="JBMR-37-2112-g001.jpg"/></fig></sec><sec id="jbmr4705-sec-0013"><title>Predictors of off‐treatment MVF based on multivariate logistic regression model</title><p>Variables that were previously found to be predictors of MVF remained predictive of MVF in this cohort of patients with available radiographs and the effect sizes were also similar (including prevalent VF at treatment discontinuation, hip bone loss rate, and off‐treatment duration) (Table <xref rid="jbmr4705-tbl-0004" ref-type="table">4</xref>). Although treatment duration was not a predictor in the original analysis, it was found to be a predictor of MVF in this sample of participants (odds ratio: 1.2/year of DMAb treatment; 95% CI, 1.0–1.4). Among the 475 patients who discontinued DMAb, DMAb treatment duration (&gt;3 years versus ≤3 years) was found to be predictive of MVF after discontinuation (odds ratio 3.0; 95% CI, 1.4–6.5) based on logistic regression model without interaction. To further evaluate the robustness of this analysis, we performed a sensitivity analysis that included age at the beginning of the off‐treatment period as an additional covariate and found that none of the estimates changed more than 5% (Table S<xref rid="jbmr4705-supitem-0001" ref-type="supplementary-material">2</xref>).</p><table-wrap position="float" id="jbmr4705-tbl-0004" content-type="Table" orientation="portrait"><label>Table 4</label><caption><p>Significant Predictors of Off‐Treatment Multiple Vertebral Fractures Based on a Multivariate Logistic Regression Model</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Significant covariates</th><th align="center" valign="bottom" rowspan="1" colspan="1">Patients with off‐treatment X‐ray (<italic toggle="yes">n</italic> = 736)<xref rid="jbmr4705-note-0018" ref-type="table-fn">
+<sup>a</sup>
+</xref> Odds ratio (95% CI)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Prior VF (Yes versus No)<xref rid="jbmr4705-note-0019" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">3.14 (1.54–6.39)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Off‐treatment duration (per year)</td><td align="center" valign="top" rowspan="1" colspan="1">1.35 (1.08–1.68)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">On‐treatment duration (per year)</td><td align="center" valign="top" rowspan="1" colspan="1">1.20 (1.03–1.40)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Off‐treatment annualized total hip BMD loss (per 1%)<xref rid="jbmr4705-note-0020" ref-type="table-fn">
+<sup>c</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1.19 (1.08–1.32)</td></tr></tbody></table><table-wrap-foot id="jbmr4705-ntgp-0004"><fn id="jbmr4705-note-0017"><p>BMD = bone mineral density; CI = confidence interval; VF = vertebral fracture.</p></fn><fn id="jbmr4705-note-0018"><label>
+<sup>a</sup>
+</label><p>736 patients included 301 patients who discontinued placebo and 435 patients who discontinued denosumab and had available off‐treatment annualized total hip BMD change assessments.</p></fn><fn id="jbmr4705-note-0019"><label>
+<sup>b</sup>
+</label><p>“Prior VF” includes any prevalent VF confirmed by radiograph any time before treatment discontinuation.</p></fn><fn id="jbmr4705-note-0020"><label>
+<sup>c</sup>
+</label><p>“Off‐treatment annualized total hip BMD loss” was defined as annualized percent change in total hip BMD after treatment discontinuation, ie, between the last on‐treatment and off‐treatment BMD assessments.</p></fn></table-wrap-foot></table-wrap></sec><sec id="jbmr4705-sec-0014"><title>Characteristics of patients with ≥4 VFs</title><p>Of the 15 women with ≥4 VFs, 2 (0.6%) had been on Pbo and 13 (2.7%) had been on DMAb (difference <italic toggle="yes">p</italic> = 0.005 by exact binomial test) (Table <xref rid="jbmr4705-tbl-0003" ref-type="table">3</xref>). Mean ages were very similar (DMAb Discontinuation Group = 70.6 years; Pbo Discontinuation Group = 70 years). The mean DMAb treatment duration in patients who had ≥4 VFs was 4.9 ± 2.2 years. Only two of the 13 DMAb patients with ≥4 VFs had been on short‐term DMAb; both received four doses in the 2 years of DMAb treatment. At FREEDOM baseline, one of the Pbo patients had a baseline prevalent VF and six of the 13 DMAb‐treated patients had a prevalent VF. At treatment discontinuation, prevalent VF was still seen in one of two Pbo‐treated patients and in seven of 13 DMAb‐treated patients. Both Pbo‐treated patients with ≥4 VFs were treated with glucocorticoids (during the trial and after treatment discontinuation). One of the 13 patients with ≥4 VFs from the DMAb group had glucocorticoid exposure during the trial, but no glucocorticoid treatment after DMAb discontinuation. Glucocorticoid treatment included intermittent oral doses (no continuous use for &gt;6 months), one intraarticular administration, and one intravenous administration.</p></sec></sec><sec sec-type="discussion" id="jbmr4705-sec-0015"><title>Discussion</title><p>The risk of VF and MVF after DMAb discontinuation increases with the duration of treatment, and patients taking DMAb for more than 3 years have a high risk of VF (10.7 per 100 patient‐years) and MVF (7.5 per 100 patient‐years) after discontinuing DMAb. In women who had long‐term DMAb exposure (&gt;3 years), the annualized rate of MVF after discontinuation was more than twofold higher compared with those with shorter (≤3 years) DMAb exposure. Consistent with this finding, the presentation of ≥4 VFs was almost solely a function of long‐term treatment duration and one‐half of the women who sustained ≥4 VFs had no prior VF before or during DMAb treatment. The only Pbo Discontinuers who had ≥4 VFs were glucocorticoid‐treated. This analysis differs from the previously published analysis from the FREEDOM and FREEDOM Extension trials with respect to the influence of treatment duration. In the prior analysis, a large number of women who did not have X‐rays were considered to be free of fracture; this analysis included only those patients who had radiographs. Moreover, here, our focus was on treatment duration, and long‐term use was defined as more than 3 years of treatment.</p><p>In addition to the new finding that treatment duration is a predictor of MVF after DMAb discontinuation, other variables that were previously found to be predictors remained predictive in the cohort analyzed here (including prevalent VF at treatment discontinuation, hip bone loss rate, and off‐treatment duration) and effect sizes were similar. Of the other variables, such as younger age, lower body mass index (BMI), and renal insufficiency, found to contribute to MVF risk in some<sup>(</sup>
+<xref rid="jbmr4705-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+<sup>)</sup> but not all studies,<sup>(</sup>
+<xref rid="jbmr4705-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>)</sup> age and BMI were not identified as predictors in this analysis and renal insufficiency was not included in the model.</p><p>Our finding that discontinuation‐associated VF and MVF risk increase with DMAb treatment duration is consistent with prior observations. The number and/or incidence of MVF appears to be higher and earlier after a longer course of therapy.<sup>(</sup>
+<xref rid="jbmr4705-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="jbmr4705-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+<sup>)</sup> Bone turnover marker levels and bone loss rates may be greater upon discontinuation of longer duration of DMAb treatment.<sup>(</sup>
+<xref rid="jbmr4705-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="jbmr4705-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="jbmr4705-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="jbmr4705-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+<sup>)</sup> In patients treated with DMAb and aromatase inhibitor therapy, after discontinuation, risks of VF and MVF were higher in patients who stopped DMAb and VF occurred at an earlier time in patients who had longer treatment duration. A retrospective chart review of VF risk after treatment discontinuation by Burckhardt and colleagues<sup>(</sup>
+<xref rid="jbmr4705-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>)</sup> did not show an association between DMAb treatment duration and VF risk; however, that study included only clinically diagnosed VF. Furthermore, almost 20% of the patients included in that study were treated with DMAb for the breast cancer indication, not osteoporosis. Also, the mean treatment duration in our study was longer than in this retrospective study (44.6 months versus 35 months). Thus, it is possible that Burckhardt and colleagues<sup>(</sup>
+<xref rid="jbmr4705-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>)</sup> did not have a large enough number of patients with longer treatment duration to see the effect of treatment duration on VF risk after discontinuation. Most importantly, almost 70% of the women received bisphosphonates at DMAb discontinuation and bisphosphonates were very effective at minimizing VF risk after DMAb discontinuation in that population. In contrast, in our study, only 25.5% of patients who discontinued DMAb received a subsequent osteoporosis treatment, of whom 86.0% received bisphosphonates. This is consistent with other studies suggesting that the risks of VF and MVF are low in patients who receive zoledronic acid after DMAb discontinuation.<sup>(</sup>
+<xref rid="jbmr4705-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="jbmr4705-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="jbmr4705-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="jbmr4705-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+<sup>)</sup> Still the effectiveness of zoledronic acid to maintain BMD after DMAb discontinuation appears related to DMAb treatment duration.<sup>(</sup>
+<xref rid="jbmr4705-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="jbmr4705-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="jbmr4705-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+<sup>)</sup> Our findings are consistent with the recent recommendations by the European Calcified Tissue Society (ECTS) that stress the importance of DMAb treatment duration as a predictor of MVF risk after discontinuation and recommend a more intensive strategy upon withdrawal after long‐term use.<sup>(</sup>
+<xref rid="jbmr4705-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+<sup>)</sup>
+</p><p>A potential mechanism for the increased bone resorption after DMAb discontinuation could be through an increased number of osteoclast precursor cells as seen in the blood samples of a small number of women with postmenopausal osteoporosis obtained 6 months after discontinuing DMAb treatment compared with historical controls.<sup>(</sup>
+<xref rid="jbmr4705-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+<sup>)</sup> Upon DMAb discontinuation, with loss of receptor activator of nuclear factor κB ligand (RANKL) suppression, these accumulated precursor cells can develop into osteoclasts, leading to a profound increase in bone turnover.<sup>(</sup>
+<xref rid="jbmr4705-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+<sup>)</sup> In addition, recently, osteomorphs were described as an end‐stage cell derived from osteoclasts after bone resorption. The development of these distinct non‐resorbing cells is under RANKL control. With RANKL suppression, osteomorphs accumulate and with release of the suppression, the cells can be recycled back into active osteoclasts.<sup>(</sup>
+<xref rid="jbmr4705-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+<sup>)</sup> As both the accumulation of osteoclast precursors and postresorption osteomorphs might be related to DMAb duration, they both could play a role in contributing to excessive bone remodeling, bone loss, and MVF after discontinuation of more prolonged DMAb administration.</p><p>This analysis has important limitations. The FREEDOM trial was not designed to answer discontinuation questions and did not provide a long‐term Pbo group to compare with the long‐term DMAb exposure group. The subset of patients included in this study is defined by treatment discontinuation, which is a postrandomization factor, and such analysis can introduce potential bias.<sup>(</sup>
+<xref rid="jbmr4705-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="jbmr4705-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+<sup>)</sup> Using propensity score based methods to balance the treatment duration groups was not feasible because patients who did not continue into the Extension study were all categorized into the ≤3 year duration group, which could distort the propensity model. However, we accounted for confounders by utilizing a step‐wise model selection approach consistent with the original analysis presented by Cummings and colleagues<sup>(</sup>
+<xref rid="jbmr4705-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+<sup>)</sup> and performed a sensitivity analysis to confirm the robustness of this model.</p><p>Moreover, there was an additional decrease in the sample size compared with the original post hoc analysis and an even greater sample size drop in the analyses of the effect of treatment duration. We excluded patients who did not have any off‐treatment X‐rays from the analysis; thus, we cannot verify if those excluded patients had a similar probability of developing VF or MVF during the follow‐up period. The cohorts analyzed here were not identical to the patients who discontinued and were excluded because of lack of X‐rays. However, the differences seen with regard to both baseline FREEDOM characteristics and characteristics at the time of treatment discontinuation would, if anything, bias towards seeing a lower MVF risk in longer term DMAb Discontinuers versus Pbo Discontinuers. For example, the discontinuers in the Pbo group who had X‐rays were older and had lower BMD than the discontinuers from the Pbo group who did not have X‐rays. Similarly, the higher (marginally significant) prevalent VF rate at the time of treatment discontinuation in the Pbo Discontinuation group with X‐rays would predict a higher MVF risk in the Pbo group. The differences in characteristics between DMAb Discontinuers who had X‐rays versus those who were excluded (ie, younger age, higher BMD) would also predict, if anything, a lower MVF rate in those who were included. Differences in characteristics between short‐ and long‐term treated DMAb Discontinuers, such as higher spine and hip BMD in the long‐term DMAb Discontinuers would also bias towards seeing a lower MVF rate in those patients. In fact, we saw the opposite. The long‐term DMAb Discontinuers had a longer period of time between the last on‐treatment X‐ray and first off‐treatment X‐ray compared with the short‐term DMAb group. However, based on the average known rate of VF while on long‐term DMAb, the higher MVF rate in the long‐term DMAb Discontinuation group could not have been related to a longer period of time between X‐rays while DMAb treatment was ongoing.</p><p>Although the ECTS has recommended more intensive bisphosphonate treatment after discontinuation of patients who have had exposure beyond 2.5 years,<sup>(</sup>
+<xref rid="jbmr4705-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+<sup>)</sup> this guidance was not available when we prepared the analysis plan for our study. We chose 3 years as the cutoff point because it was the original length of the FREEDOM trial and is the treatment duration for most of the osteoporosis treatment studies in the literature. However, with our 3‐year cutoff, the majority of women (55.4%) actually received five denosumab injections, not six, because the cutoff was based on the amount of time on DMAb and not on the number of DMAb doses. No patients classified as “≤ 3 years use” could have had more than six DMAb treatments. Therefore, the 2.5‐year versus 3‐year cutoffs are probably very similar. The analyses here did not have the design or power to conclude that less than 3 years of DMAb is safe regarding the risk of MVF after discontinuation.</p><p>The strengths of this study include a more accurate assessment of the true rate of VF and MVF based on patients who had the required diagnostic testing for this outcome. Furthermore, the patients who had radiographs and were evaluated here had longer follow‐up periods, again likely contributing to greater accuracy in assessing rates of the specified outcomes. We have evaluated the influence of treatment duration by dichotomizing duration at ≤3 years versus &gt;3 years as well as by multivariate step‐wise regression analysis. We have performed sensitivity analyses to support the accuracy of our conclusions. We have identified treatment duration as an important factor associated with the presentation of ≥4 VFs.</p><p>Patients who are prescribed denosumab should be carefully followed up to be certain that they receive doses as scheduled or are contacted and evaluated within 1 month of the date that a dose was due. In patients who have achieved treatment goals or who have developed medical or personal reasons warranting DMAb discontinuation, treatment with an alternative osteoporosis therapy is required. Imaging to identify prevalent VF should be performed when discontinuation is being considered since this is a major risk predictor for MVF after discontinuation; however, prevalent VF at treatment discontinuation was only seen in about one‐half of the women who sustained ≥4 VFs after discontinuation. Our findings add to the growing body of literature confirming that more intensive assessment and treatment might be required in those who discontinue DMAb after more than 3 years of treatment. More frequent administration of bisphosphonates, for example, zoledronic acid every 6 months, might be needed to maintain bone turnover and BMD, and ultimately minimize the risk of MVF after discontinuation of long‐term DMAb.<sup>(</sup>
+<xref rid="jbmr4705-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="jbmr4705-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+<sup>)</sup> Zoledronic acid is the most well studied among the agents prescribed subsequent to DMAb discontinuation,<sup>(</sup>
+<xref rid="jbmr4705-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="jbmr4705-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="jbmr4705-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="jbmr4705-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+<sup>)</sup> but alendronate should be considered in clinical settings where treatment with zoledronic acid is not available or possible.<sup>(</sup>
+<xref rid="jbmr4705-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+<sup>)</sup> When possible, referral to a specialist familiar with serial measurements of bone turnover to guide therapeutic decisions might help optimize management of these patients.</p></sec><sec id="jbmr4705-sec-0020"><title>Author Contributions</title><p>
+<bold>Felicia Cosman:</bold> Conceptualization; methodology; writing – original draft; writing – review and editing. <bold>Shuang Huang:</bold> Conceptualization; formal analysis; methodology; writing – original draft; writing – review and editing. <bold>Michele McDermott:</bold> Conceptualization; methodology; writing – original draft; writing – review and editing. <bold>Steven R. Cummings:</bold> Conceptualization; methodology; writing – original draft; writing – review and editing.</p></sec><sec sec-type="COI-statement" id="jbmr4705-sec-0017"><title>Conflicts of Interest</title><p>FC has received grants/research support from Amgen and Radius Health; received consulting fees from Amgen, Radius Health, Enterabio, and Biocon; and has served on speakers' bureaus for Amgen and Radius Health. SH and MMcD are employees and stockholders of Amgen. SRC has received grants/research support and consulting fees from Amgen.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="jbmr4705-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1.</bold> FREEDOM baseline characteristics of Placebo and Denosumab Discontinuation patients with off‐treatment X‐ray who were included in this analysis, and of the remaining FREEDOM patient population.</p><p>
+<bold>Table S2.</bold> Sensitivity analysis with age at start of off‐treatment period as an additional covariate.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JBMR-37-2112-s001.pdf" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="jbmr4705-sec-0016"><title>Acknowledgments</title><p>This study was sponsored by Amgen Inc. Jidnyasa Mulekar, PhD (Cactus Life Sciences on behalf of Amgen) and Lisa Humphries, PhD (Amgen), provided medical writing support.</p><p>Authors’ roles: FC, MMcD, SH, and SRC were involved in the study conceptualization, methodology, writing of the original draft, and reviewing and editing of subsequent drafts of the manuscript. SH performed formal data analysis. All authors approved the final version of the manuscript for submission.</p></ack><sec sec-type="data-availability" id="jbmr4705-sec-0019"><title>Data Availability Statement</title><p>Qualified researchers may request data from Amgen clinical studies. Complete details are available at the following: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://wwwext.amgen.com/science/clinical%E2%80%90trials/clinical%E2%80%90data%E2%80%90transparency%E2%80%90practices/clinical%E2%80%90trial%E2%80%90data%E2%80%90sharing%E2%80%90request/" ext-link-type="uri" specific-use="software is-supplemented-by">https://wwwext.amgen.com/science/clinical‐trials/clinical‐data‐transparency‐practices/clinical‐trial‐data‐sharing‐request/</ext-link>
+</p></sec><ref-list id="jbmr4705-bibl-0001" content-type="cited-references"><title>References</title><ref id="jbmr4705-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0001">
+<string-name name-style="western">
+<surname>Miller</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bolognese</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lewiecki</surname>
+<given-names>EM</given-names>
+</string-name>, et al. <article-title>Effect of denosumab on bone density and turnover in postmenopausal women with low bone mass after long‐term continued, discontinued, and restarting of therapy: a randomized blinded phase 2 clinical trial</article-title>. <source>Bone</source>. <year>2008</year>;<volume>43</volume>(<issue>2</issue>):<fpage>222</fpage>‐<lpage>229</lpage>.<pub-id pub-id-type="pmid">18539106</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bone.2008.04.007</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0002">
+<string-name name-style="western">
+<surname>Bone</surname>
+<given-names>HG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bolognese</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yuen</surname>
+<given-names>CK</given-names>
+</string-name>, et al. <article-title>Effects of denosumab treatment and discontinuation on bone mineral density and bone turnover markers in postmenopausal women with low bone mass</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2011</year>;<volume>96</volume>(<issue>4</issue>):<fpage>972</fpage>‐<lpage>980</lpage>.<pub-id pub-id-type="pmid">21289258</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/jc.2010-1502</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0003">
+<string-name name-style="western">
+<surname>Zanchetta</surname>
+<given-names>MB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boailchuk</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Massari</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Silveira</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bogado</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zanchetta</surname>
+<given-names>JR</given-names>
+</string-name>. <article-title>Significant bone loss after stopping long‐term denosumab treatment: a post FREEDOM study</article-title>. <source>Osteoporos Int</source>. <year>2018</year>;<volume>29</volume>(<issue>1</issue>):<fpage>41</fpage>‐<lpage>47</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00198-017-4242-6</pub-id><pub-id pub-id-type="pmid">28975362</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0004">
+<string-name name-style="western">
+<surname>Popp</surname>
+<given-names>AW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Varathan</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buffat</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Senn</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Perrelet</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lippuner</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Bone mineral density changes after 1 year of denosumab discontinuation in postmenopausal women with long‐term denosumab treatment for osteoporosis</article-title>. <source>Calcif Tissue Int</source>. <year>2018</year>;<volume>103</volume>(<issue>1</issue>):<fpage>50</fpage>‐<lpage>54</lpage>.<pub-id pub-id-type="pmid">29380013</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00223-018-0394-4</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0005">
+<string-name name-style="western">
+<surname>Cummings</surname>
+<given-names>SR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferrari</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eastell</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Vertebral fractures after discontinuation of denosumab: a post hoc analysis of the randomized placebo‐controlled FREEDOM trial and its extension</article-title>. <source>J Bone Miner Res</source>. <year>2018</year>;<volume>33</volume>(<issue>2</issue>):<fpage>190</fpage>‐<lpage>198</lpage>.<pub-id pub-id-type="pmid">29105841</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jbmr.3337</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0006">
+<string-name name-style="western">
+<surname>McClung</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wagman</surname>
+<given-names>RB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miller</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lewiecki</surname>
+<given-names>EM</given-names>
+</string-name>. <article-title>Observations following discontinuation of long‐term denosumab therapy</article-title>. <source>Osteoporos Int</source>. <year>2017</year>;<volume>28</volume>(<issue>5</issue>):<fpage>1723</fpage>‐<lpage>1732</lpage>.<pub-id pub-id-type="pmid">28144701</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00198-017-3919-1</pub-id><pub-id pub-id-type="pmcid">PMC5391373</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0007">
+<string-name name-style="western">
+<surname>Anastasilakis</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Makras</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yavropoulou</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tabacco</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Naciu</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palermo</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Denosumab discontinuation and the rebound phenomenon: a narrative review</article-title>. <source>J Clin Med</source>. <year>2021</year>;<volume>10</volume>(<issue>1</issue>):<fpage>152</fpage>.<pub-id pub-id-type="pmid">33406802</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jcm10010152</pub-id><pub-id pub-id-type="pmcid">PMC7796169</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0008">
+<string-name name-style="western">
+<surname>Burckhardt</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Faouzi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buclin</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lamy</surname>
+<given-names>O</given-names>
+</string-name>, <collab collab-type="authors">the Swiss Denosumab Study Group</collab>
+. <article-title>Fractures after denosumab discontinuation: a retrospective study of 797 cases</article-title>. <source>J Bone Miner Res</source>. <year>2021</year>;<volume>36</volume>(9):<fpage>1717</fpage>‐<lpage>1728</lpage>.<pub-id pub-id-type="pmid">34009703</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jbmr.4335</pub-id><pub-id pub-id-type="pmcid">PMC8518625</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0009">
+<string-name name-style="western">
+<surname>Sølling</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harslof</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Langdahl</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Treatment with zoledronate subsequent to denosumab in osteoporosis: a randomized trial</article-title>. <source>J Bone Miner Res</source>. <year>2020</year>;<volume>35</volume>(<issue>10</issue>):<fpage>1858</fpage>‐<lpage>1870</lpage>.<pub-id pub-id-type="pmid">32459005</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jbmr.4098</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0010">
+<string-name name-style="western">
+<surname>Kondo</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Okimoto</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yoshioka</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Zoledronic acid sequential therapy could avoid disadvantages due to the discontinuation of less than 3‐year denosumab treatment</article-title>. <source>J Bone Miner Metab</source>. <year>2020</year>;<volume>38</volume>(<issue>6</issue>):<fpage>894</fpage>‐<lpage>902</lpage>.<pub-id pub-id-type="pmid">32656645</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00774-020-01126-w</pub-id><pub-id pub-id-type="pmcid">PMC7354744</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0011">
+<string-name name-style="western">
+<surname>Tsourdi</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zillikens</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meier</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Fracture risk and management of discontinuation of denosumab therapy: a systematic review and position statement by ECTS</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2021</year>;<volume>106</volume>(<issue>1</issue>):<fpage>264</fpage>‐<lpage>281</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/clinem/dgaa756</pub-id><pub-id pub-id-type="pmid">33103722</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0012">
+<string-name name-style="western">
+<surname>Everts‐Graber</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reichenbach</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gahl</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ziswiler</surname>
+<given-names>HR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Studer</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lehmann</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Risk factors for vertebral fractures and bone loss after denosumab discontinuation: a real‐world observational study</article-title>. <source>Bone</source>. <year>2021</year>;<volume>144</volume>:<elocation-id>115830</elocation-id>.<pub-id pub-id-type="pmid">33359006</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bone.2020.115830</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0013">
+<string-name name-style="western">
+<surname>Makras</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Appelman‐Dijkstra</surname>
+<given-names>NM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Papapoulos</surname>
+<given-names>SE</given-names>
+</string-name>, et al. <article-title>The duration of denosumab treatment and the efficacy of zoledronate to preserve bone mineral density after its discontinuation</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2021</year>;<volume>106</volume>(<issue>10</issue>):<fpage>e4155</fpage>‐<lpage>e4162</lpage>.<pub-id pub-id-type="pmid">33978745</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/clinem/dgab321</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0014">
+<string-name name-style="western">
+<surname>Popp</surname>
+<given-names>AW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zysset</surname>
+<given-names>PK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lippuner</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Rebound‐associated vertebral fractures after discontinuation of denosumab‐from clinic and biomechanics</article-title>. <source>Osteoporos Int</source>. <year>2016</year>;<volume>27</volume>(<issue>5</issue>):<fpage>1917</fpage>‐<lpage>1921</lpage>.<pub-id pub-id-type="pmid">26694598</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00198-015-3458-6</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0015">
+<string-name name-style="western">
+<surname>Anastasilakis</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polyzos</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Makras</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aubry‐Rozier</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaouri</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lamy</surname>
+<given-names>O</given-names>
+</string-name>. <article-title>Clinical features of 24 patients with rebound‐associated vertebral fractures after denosumab discontinuation: systematic review and additional cases</article-title>. <source>J Bone Miner Res</source>. <year>2017</year>;<volume>32</volume>(<issue>6</issue>):<fpage>1291</fpage>‐<lpage>1296</lpage>.<pub-id pub-id-type="pmid">28240371</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jbmr.3110</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0016">
+<string-name name-style="western">
+<surname>Gonzalez‐Rodriguez</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aubry‐Rozier</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stoll</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zaman</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lamy</surname>
+<given-names>O</given-names>
+</string-name>. <article-title>Sixty spontaneous vertebral fractures after denosumab discontinuation in 15 women with early‐stage breast cancer under aromatase inhibitors</article-title>. <source>Breast Cancer Res Treat</source>. <year>2020</year>;<volume>179</volume>(<issue>1</issue>):<fpage>153</fpage>‐<lpage>159</lpage>.<pub-id pub-id-type="pmid">31598815</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10549-019-05458-8</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0017">
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mao</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nieves</surname>
+<given-names>JW</given-names>
+</string-name>. <article-title>Identification of prevalent vertebral fractures using vertebral fracture assessment (VFA) in asymptomatic postmenopausal women: a systematic review and meta‐analysis</article-title>. <source>Bone</source>. <year>2020</year>;<volume>136</volume>:<elocation-id>115358</elocation-id>.<pub-id pub-id-type="pmid">32268210</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bone.2020.115358</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0018">
+<string-name name-style="western">
+<surname>Cummings</surname>
+<given-names>SR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>San Martin</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McClung</surname>
+<given-names>MR</given-names>
+</string-name>, et al. <article-title>Denosumab for prevention of fractures in postmenopausal women with osteoporosis</article-title>. <source>N Engl J Med</source>. <year>2009</year>;<volume>361</volume>(<issue>8</issue>):<fpage>756</fpage>‐<lpage>765</lpage>.<pub-id pub-id-type="pmid">19671655</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMoa0809493</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0019">
+<string-name name-style="western">
+<surname>Bone</surname>
+<given-names>HG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wagman</surname>
+<given-names>RB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brandi</surname>
+<given-names>ML</given-names>
+</string-name>, et al. <article-title>10 years of denosumab treatment in postmenopausal women with osteoporosis: results from the phase 3 randomised FREEDOM trial and open‐label extension</article-title>. <source>Lancet Diabetes Endocrinol</source>. <year>2017</year>;<volume>5</volume>(<issue>7</issue>):<fpage>513</fpage>‐<lpage>523</lpage>.<pub-id pub-id-type="pmid">28546097</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2213-8587(17)30138-9</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0020">
+<string-name name-style="western">
+<surname>Sølling</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harsløf</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Langdahl</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Treatment with zoledronate subsequent to denosumab in osteoporosis: a randomized trial.</article-title>
+<source>J Bone Miner Res</source>. 2020;<volume>35</volume>(10):1858‐1870.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jbmr.4098</pub-id><pub-id pub-id-type="pmid">32459005</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0021">
+<string-name name-style="western">
+<surname>Sølling</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harsløf</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Langdahl</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Treatment with zoledronate subsequent to denosumab in osteoporosis: a 2‐year randomized study</article-title>. <source>J Bone Miner Res</source>. <year>2021</year>;<volume>36</volume>(<issue>7</issue>):<fpage>1245</fpage>‐<lpage>1254</lpage>.<pub-id pub-id-type="pmid">33813753</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jbmr.4305</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0022">
+<string-name name-style="western">
+<surname>Fontalis</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gossiel</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schini</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walsh</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eastell</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>The effect of denosumab treatment on osteoclast precursor cells in postmenopausal osteoporosis</article-title>. <source>Bone Rep</source>. <year>2020</year>;<volume>13</volume>:<fpage>100457</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bone.2016.08.010</pub-id><pub-id pub-id-type="pmid">27535783</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0023">
+<string-name name-style="western">
+<surname>McDonald</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khoo</surname>
+<given-names>WH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ng</surname>
+<given-names>PY</given-names>
+</string-name>, et al. <article-title>Osteoclasts recycle via osteomorphs during RANKL‐stimulated bone resorption</article-title>. <source>Cell</source>. <year>2021</year>;<volume>184</volume>(<issue>5</issue>):<fpage>1330</fpage>‐<lpage>1347.e13</lpage>.<pub-id pub-id-type="pmid">33636130</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2021.02.002</pub-id><pub-id pub-id-type="pmcid">PMC7938889</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0024">
+<string-name name-style="western">
+<surname>Desai</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pieper</surname>
+<given-names>KS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mahaffey</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Challenges and solutions to pre‐ and post‐randomization subgroup analyses</article-title>. <source>Curr Cardiol Rep</source>. <year>2014</year>;<volume>16</volume>(<issue>10</issue>):<fpage>531</fpage>.<pub-id pub-id-type="pmid">25135344</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11886-014-0531-2</pub-id><pub-id pub-id-type="pmcid">PMC4200313</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0025">
+<string-name name-style="western">
+<surname>Yusuf</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wittes</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Probstfield</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tyroler</surname>
+<given-names>HA</given-names>
+</string-name>. <article-title>Analysis and interpretation of treatment effects in subgroups of patients in randomized clinical trials</article-title>. <source>JAMA</source>. <year>1991</year>;<volume>266</volume>(<issue>1</issue>):<fpage>93</fpage>‐<lpage>98</lpage>.<pub-id pub-id-type="pmid">2046134</pub-id></mixed-citation></ref><ref id="jbmr4705-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jbmr4705-cit-0026">
+<string-name name-style="western">
+<surname>Kendler</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chines</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clark</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>Bone mineral density after transitioning from denosumab to alendronate</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2020</year>;<volume>105</volume>(<issue>3</issue>):<fpage>e255</fpage>‐<lpage>e264</lpage>.<pub-id pub-id-type="pmid">31665314</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/clinem/dgz095</pub-id><pub-id pub-id-type="pmcid">PMC7112973</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>
