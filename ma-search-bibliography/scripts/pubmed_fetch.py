@@ -40,8 +40,18 @@ def extract_year(pubdate: Dict[str, Any]) -> str:
 def format_authors(author_list: List[Dict[str, Any]]) -> str:
     if not author_list:
         return ""
-    names = []
+    # Bookshelf records can hold several AuthorList elements (authors, editors), so an
+    # entry may itself be a list; flatten one level and skip anything without .get().
+    flat: List[Any] = []
     for author in author_list:
+        if isinstance(author, list):
+            flat.extend(author)
+        else:
+            flat.append(author)
+    names = []
+    for author in flat:
+        if not hasattr(author, "get"):
+            continue
         last = author.get("LastName")
         initials = author.get("Initials")
         if last and initials:
