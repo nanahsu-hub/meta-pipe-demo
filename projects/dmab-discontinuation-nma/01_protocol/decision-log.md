@@ -41,3 +41,10 @@
 - Analysis type stays `nma_candidate`; pairwise (ZOL vs comparator, with timing as subgroup/meta-regression) is the
   pre-specified fallback if the network is disconnected at the screening gate.
 - Discussion must state how this review differs from the three ongoing NMAs.
+
+## 2026-12-19 — Stage 03 title/abstract screening (PubMed round-01)
+- Dual AI review (claude backend, 2 independent passes): 472 records, agreement 98.5%, **kappa 0.883**.
+- 7 disagreements and 5 agreed-"maybe" reviews/protocols adjudicated by a third (AI) reviewer under the protocol
+  (reviews and protocols excluded, listed for reference-list checking). Final: **24 to full text**, 448 excluded.
+- Reference lists to hand-search: PMIDs 43208028, 42700089, 43140585, 38654732, 37016189, 32492050.
+- Stage assertions: 03 PASS; 02 FAIL by design until Scopus is run via run_multi_db_search.py + search_audit.py.

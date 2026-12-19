@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-19T07:46:32+00:00", "step": "title/abstract screening, reviewer 1", "backend": "claude", "model": "haiku", "n_records": 472, "output": "/home/user/meta-pipe-demo/projects/dmab-discontinuation-nma/03_screening/round-01/decisions.csv", "note": ""}
+{"timestamp": "2026-12-19T07:55:34+00:00", "step": "title/abstract screening, reviewer 2", "backend": "claude", "model": "haiku", "n_records": 472, "output": "/home/user/meta-pipe-demo/projects/dmab-discontinuation-nma/03_screening/round-01/decisions.csv", "note": ""}
