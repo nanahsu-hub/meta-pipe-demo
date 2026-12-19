@@ -1,0 +1,10 @@
+claim_id,outcome,effect_measure,estimate,ci_lower,ci_upper,p_value,i2,figure_ref,table_ref,r_script,citation_keys
+C01,CTX 12-mo window: ZOL_DELAY vs ZOL6,ROM,1.19,0.81,1.75,NA,NA (k=1),,Table 2,06_analysis/practice_analysis.R,ferrari2026
+C02,CTX 24-mo window: DMAB_CONT vs ZOL6,ROM,0.78,0.59,1.05,NA,NA (k=1),Figure 2,Table 2,06_analysis/practice_analysis.R,lee2024
+C03,CTX 24-mo window: ZOL_DELAY vs ZOL6,ROM,1.02,0.74,1.42,NA,NA (k=1),Figure 2,Table 2,06_analysis/practice_analysis.R,ferrari2026
+C04,CTX 24-mo window: ZOL_DELAY vs DMAB_CONT (indirect),ROM,1.30,0.84,2.01,NA,NA (indirect),Figure 2,Table 2,06_analysis/practice_analysis.R,lee2024;ferrari2026
+C05,LS BMD % change: ZOL6 minus DMAB_CONT,MD (pp),-2.34,-4.33,-0.34,NA,NA (k=1),,Table 2,06_analysis/practice_analysis.R,lee2024
+C06,TH BMD % change: ZOL6 minus DMAB_CONT,MD (pp),-0.88,-1.79,0.03,NA,NA (k=1),,Table 2,06_analysis/practice_analysis.R,lee2024
+C07,Vertebral fracture: ZOL6 vs DMAB_CONT,RR,2.36,0.13,44.25,NA,NA (k=1),,Table 3,06_analysis/practice_analysis.R,lee2024
+C08,Sensitivity (Luo/Wan): DMAB_CONT vs ZOL6,ROM,0.79,0.58,1.07,NA,NA,,Supp Table S3,06_analysis/practice_analysis.R,lee2024
+C09,Sensitivity excl. quasi-RCT: DMAB_CONT vs ZOL6,ROM,0.78,0.59,1.05,NA,NA,,Supp Table S3,06_analysis/practice_analysis.R,lee2024
