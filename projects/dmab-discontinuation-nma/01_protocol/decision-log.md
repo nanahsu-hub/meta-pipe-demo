@@ -48,3 +48,15 @@
   (reviews and protocols excluded, listed for reference-list checking). Final: **24 to full text**, 448 excluded.
 - Reference lists to hand-search: PMIDs 43208028, 42700089, 43140585, 38654732, 37016189, 32492050.
 - Stage assertions: 03 PASS; 02 FAIL by design until Scopus is run via run_multi_db_search.py + search_audit.py.
+
+## 2026-12-19 — Stage 04b full-text screening, batch 1 (10 PMC full texts)
+- 10 full texts from PubMed Central (JATS XML → text, tables kept); 14 PDFs pending (8 open access, 6 library).
+- ai_screen.py extended: reads .txt/.md full texts directly; manifest retrieval_status=pending defers a record
+  (not screened, not counted as not-retrieved).
+- Dual AI full-text review: 1 include (39527056 Lee 2024 DST RCT), 8 excluded (4 after third-reviewer code
+  adjudication: S1/P1), 1 pending: **42366269 Ferrari 2026** — labelled randomised but allocation was
+  "sequential allocation 1:1:1 according to the enrollment sequence" (quasi-randomised) plus a self-allocated
+  OBS-BPs group. Awaiting user decision on quasi-randomised trials (protocol not yet registered, so an amendment
+  is still prospective).
+- Note: CARD sub-study (41143157) excluded C1 (alendronate vs raloxifene; raloxifene is not a node). The main CARD
+  papers (37798320, 39112628) will likely fail the same rule → the ORAL_BP node may have no eligible trial.

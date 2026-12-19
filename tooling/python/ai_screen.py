@@ -114,7 +114,11 @@ def screen_fulltext_one(
     Returns dict with decision, reason, confidence, exclusion_code.
     """
     pdf_text = ""
-    if pdf_path and pdf_path.exists():
+    if pdf_path and pdf_path.exists() and pdf_path.suffix.lower() in (".txt", ".md"):
+        # Full text already in plain text (e.g. converted from PubMed Central JATS XML).
+        print(f"   (Reading text from {pdf_path.name}...)")
+        pdf_text = pdf_path.read_text(encoding="utf-8", errors="replace")
+    elif pdf_path and pdf_path.exists():
         print(f"   (Extracting text from {pdf_path.name}...)")
         try:
             # The module is extract_pdf_text.py and the function is
@@ -798,6 +802,7 @@ def run_fulltext_screening(args, project_path: Path) -> None:
     # avoids spending a web search per record on paper we know is unavailable.
     NOT_RETRIEVABLE = {"unavailable", "registry_only", "pdf_invalid"}
     skipped_unretrieved = 0
+    skipped_pending = 0
     records = []
     unretrieved = []
     for m in manifest_records:
@@ -805,6 +810,13 @@ def run_fulltext_screening(args, project_path: Path) -> None:
         if not rid:
             continue
         status = (m.get("retrieval_status") or "").strip()
+        if status == "pending":
+            # Retrieval still in progress: neither screened nor counted as not retrieved.
+            # Any decision already on disk is kept so a later run does not lose it.
+            if rid in existing:
+                records.append(existing[rid])
+            skipped_pending += 1
+            continue
         if status in NOT_RETRIEVABLE:
             row = existing.get(rid) or {k: "" for k in ft_fieldnames}
             row.update(
@@ -840,6 +852,8 @@ def run_fulltext_screening(args, project_path: Path) -> None:
                 }
             )
 
+    if skipped_pending:
+        print(f"{skipped_pending} records with retrieval_status=pending deferred (not screened yet)")
     if skipped_unretrieved:
         print(
             f"{skipped_unretrieved} records marked not_retrieved (no full text to assess); "
